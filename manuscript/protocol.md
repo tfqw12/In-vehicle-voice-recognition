@@ -1,0 +1,5 @@
+# Stage 6 protocol, frozen before decoding
+
+Primary pair on official Eval1: hard_025 and raw_all_03, frozen at 862a1b1. Use the first complete eligible session in archive order as a feasibility pilot, both participants, up to eight evenly selected 20 s nominal conversation windows, two absent controls per target. Use Dev preparation rules, enrollment from reserved DA solo speech, DX01C01 input. Check IDs and file hashes against Dev, require matching reference tracks and no reference truncation. Report pooled counts, never a pilot confidence interval. Reserve Eval2. Do not tune from this pilot. Exclude incomplete archives from full-set claims.
+
+Additional exploratory screen: combine the hard, standard fallback and sensitive fallback waveforms using intersection, union and 200 ms edge extension. Use the same 66 calibration items. Shortlist only if CER strictly beats both fallbacks with no higher D, absent or silence output than standard fallback. No pilot substitution or automatic default change. Keep all negative results.
