@@ -40,3 +40,21 @@ $PYTHON -m scripts.target_benchmark.timing --items 12
 主评测集由四位说话人构成，来自两对独立交谈者。说话人数量有限，报告同时提供按会话和按说话人对的配对 bootstrap。该结果适合作为可复现基线和失败分析起点。
 
 门控阈值只在开发集选择。评测集只使用冻结阈值。注册变化实验只使用每会话前两个长窗口。
+
+## Stage-1 分析复现
+
+已有 `results/local/target_speaker_v1/tasks.json` 和 `predictions.json` 时，CPU 分析可直接执行。
+
+```bash
+python scripts/target_benchmark/stage1_analysis.py
+```
+
+该命令写入独立 Eval1/Eval2 清单、冻结阈值协议、音频质量表、SIR/重叠分层表、5 个随机种子 bootstrap 表、P50/P95 延迟显存表，以及全窗口、片段掩码和不确定回退路由结果。
+
+时间扩展需要使用项目虚拟环境中的正确 Transformers 版本，并在本机 CUDA 环境中执行。
+
+```bash
+.venv/Scripts/python.exe scripts/target_benchmark/time_extension.py --batch-size 4
+```
+
+0 ms 版本复用已有 `target_vad` 预测。100、200、300 ms 版本重新生成目标 VAD 掩码并运行 ASR。新增中间文件和预测位于忽略的 `results/local/target_speaker_v1/stage1_extension/`。

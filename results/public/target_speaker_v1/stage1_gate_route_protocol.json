@@ -1,0 +1,14 @@
+{
+  "full_window_threshold_seconds": 0.1,
+  "segment_candidate": "cached target_vad transcript after 2-second/0.5-second sliding target activity mask",
+  "uncertain_fallback_candidates_seconds": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "selected_margin_seconds": 0.05,
+  "selection": "development conversation CER"
+}

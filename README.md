@@ -48,7 +48,14 @@ bash scripts/setup_target_benchmark.sh
 PYTHON=.runtime/target-benchmark-env/bin/python bash scripts/run_target_benchmark.sh
 ```
 
-源代码和权重下载与数据准备分开。`assets --download` 仅取得固定版本模型和上游源码。推理阶段使用本地模型。质量评测支持内容缓存与中断续跑。
+源代码和权重下载与数据准备分开。`assets --download` 仅取得固定版本模型和上游源码。推理阶段使用本地模型。质量评测支持内容缓存与中断续跑。Stage-1 分析可以在已有质量缓存基础上重建独立评测清单、冻结协议、音频质量指标、SIR/重叠分层、5 个 bootstrap seed 敏感性和计时显存表。
+
+```bash
+python scripts/target_benchmark/stage1_analysis.py
+.venv/Scripts/python.exe scripts/target_benchmark/time_extension.py --batch-size 4
+```
+
+Stage-1 公开结果包括 `stage1_eval1_manifest.csv`、`stage1_eval2_manifest.csv`、`stage1_frozen_protocol.json`、`stage1_audio_quality.csv`、`stage1_sir_overlap_strata.csv`、`stage1_time_extension_summary.csv`、`stage1_gate_routes.csv`、`stage1_bootstrap_sensitivity.csv`、`stage1_timing_memory.csv` 和 `stage1_report.md`。
 
 ## 结果与复现文件
 

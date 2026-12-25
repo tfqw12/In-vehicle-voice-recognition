@@ -1,0 +1,14 @@
+{
+  "sir_edges_dev_p10_p50_p90": [
+    -6.669516621081512,
+    2.7755575615628914e-17,
+    6.669516621081515
+  ],
+  "sir_definition": "far-field target-only/competitor-only power ratio",
+  "overlap_bins": [
+    "zero",
+    "gt0_le25",
+    "gt25_le50",
+    "gt50"
+  ]
+}

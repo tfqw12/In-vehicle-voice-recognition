@@ -1,0 +1,74 @@
+{
+  "version": "target_speaker_stage1",
+  "base_version": "target_speaker_v1",
+  "config_sha256": "397f82b95ca9d120b8e13c583469415ea2ae6257203269bb7e269db651a39c92",
+  "data_protocol_sha256": "137937deeba8e5cd797c38e55bfe9b1241d8f05b0a085c5898ca92cd9c5baae3",
+  "thresholds_sha256": "8eb329ce766ddfa8e9f2092de6a6cf50d3679af769bb677e52060b69ec0db7ed",
+  "manifest_sha256": "795f72c25a241272cb6832ce1f9375c7345c7208bca23819750a6ec724a983df",
+  "development": {
+    "speakers": [
+      "P0247",
+      "P0248"
+    ],
+    "sessions": [
+      "001",
+      "002",
+      "011",
+      "012",
+      "013",
+      "018"
+    ]
+  },
+  "evaluation": {
+    "eval1": {
+      "speakers": [
+        "P0181",
+        "P0182"
+      ],
+      "sessions": [
+        "003",
+        "004",
+        "005",
+        "008",
+        "014",
+        "016"
+      ],
+      "examples": 132
+    },
+    "eval2": {
+      "speakers": [
+        "P0111",
+        "P0112"
+      ],
+      "sessions": [
+        "006",
+        "007",
+        "009",
+        "010",
+        "015",
+        "017"
+      ],
+      "examples": 132
+    }
+  },
+  "registration_policy": "Reserve at least 90 seconds, extending to obtain 6 seconds of solo speech for every session speaker; assessment starts afterwards",
+  "sampling_policy": "Evenly spaced complete-annotation conversation windows, per-target absent controls, synthetic zero silence",
+  "frozen_thresholds": {
+    "speaker_gate": 0.0,
+    "target_vad": 0.1,
+    "wesep_verify": 0.1
+  },
+  "threshold_selection": "development positive-class F1 with candidate grid frozen before evaluation scoring",
+  "metrics_policy": {
+    "si_sdr": "zero-mean scale-invariant SDR against target nearfield proxy",
+    "sdr": "unscaled waveform SDR against target nearfield proxy",
+    "segmental_snr": "1-second frames, target-active frames only, clipped to [-20,40] dB",
+    "energy": "label-conditioned far-field waveform power, target and competitor exclusive regions",
+    "sir_proxy": "far-field power ratio on target-only and competitor-only labeled regions, used for strata"
+  },
+  "known_limitations": [
+    "Nearfield recordings are reference proxies and may contain crosstalk.",
+    "SIR proxy is label-conditioned far-field energy and is not a calibrated physical source SIR.",
+    "Eval1 and Eval2 are independent speaker-pair subsets within AISHELL-5 Dev, not official AISHELL-5 split names."
+  ]
+}
