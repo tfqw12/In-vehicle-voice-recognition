@@ -11,6 +11,8 @@ from scripts.target_benchmark.protocol import (assign_splits,choose_threshold,co
 from scripts.target_benchmark.frontends import gate_intervals,score_features
 from scripts.target_benchmark.analyze import metrics,paired_bootstrap,retained_fraction
 from scripts.target_benchmark.run import audio_key
+from scripts.target_benchmark.retention_damage import retention_bucket, retained_seconds
+from scripts.target_benchmark.presence_gate import activity_seconds
 
 
 class TargetProtocolTest(unittest.TestCase):
@@ -94,6 +96,16 @@ class TargetProtocolTest(unittest.TestCase):
     def test_retention_empty_region(self):self.assertIsNone(retained_fraction([[0,1]],[]))
 
     def test_retention_overlap(self):self.assertEqual(retained_fraction([[0,1]],[[0,2]]),.5)
+
+    def test_retention_damage_buckets(self):
+        self.assertEqual(retention_bucket(0.0), "zero")
+        self.assertEqual(retention_bucket(0.5), "gt0_le50")
+        self.assertEqual(retention_bucket(0.9), "gt50_le90")
+        self.assertEqual(retention_bucket(0.91), "gt90")
+        self.assertAlmostEqual(retained_seconds([[0, 1], [2, 3]], 0.5, 2.5), 1.0)
+
+    def test_presence_activity_seconds(self):
+        self.assertAlmostEqual(activity_seconds([[0, 0.2], [1.0, 1.5]]), 0.7)
 
     def test_paired_bootstrap_rejects_ids(self):
         with self.assertRaises(ValueError):paired_bootstrap([{'source_id':'a'}],[{'source_id':'b'}],'session')

@@ -11,8 +11,10 @@
 - 近场输入和人工目标时间掩码诊断。
 - 目标缺席、合成静音、切换目标和四种注册条件。
 - 低能量、短话语、重叠与边界相关的替换和删除归因。
+- WeSep 与 `wesep_verify` 的目标语音保留损伤分层。
+- 基于目标活动时长的简单目标存在性门控。
 
-[实验结果](results/public/target_speaker_v1/report.md) 保存当前基准结果。[协议说明](docs/BENCHMARK_PROTOCOL.md) 解释划分、参考、阈值和统计口径。[复现说明](docs/REPRODUCIBILITY.md) 提供安装与运行步骤。[开源说明](docs/OPEN_SOURCE_CHECKLIST.md) 记录发布范围。
+[实验结果](results/public/target_speaker_v1/report.md) 保存当前基准结果。[保留损伤报告](results/public/target_speaker_v1/retention_damage_report.md) 分析提取后验证造成的目标语音保留变化。[存在性门控报告](results/public/target_speaker_v1/presence_gate_report.md) 给出阈值选择和门控前后对比。[协议说明](docs/BENCHMARK_PROTOCOL.md) 解释划分、参考、阈值和统计口径。[复现说明](docs/REPRODUCIBILITY.md) 提供安装与运行步骤。[开源说明](docs/OPEN_SOURCE_CHECKLIST.md) 记录发布范围。
 
 ## 数据协议
 
@@ -53,6 +55,13 @@ PYTHON=.runtime/target-benchmark-env/bin/python bash scripts/run_target_benchmar
 配置保存在 `configs/target_speaker_v1.json`。模型与上游源码哈希保存在 `configs/target_speaker_assets.json`。公开指标位于 `results/public/target_speaker_v1/`。原始录音、参考文本、识别文本、embedding 与缓存位于忽略的本地目录。
 
 质量实验记录批量吞吐，端到端计时使用独立的 batch 1、前端缓存关闭流程。注册 embedding 预先计算，加载与注册准备耗时单独记录。滑窗方法使用离线上下文。
+
+保留损伤和存在性门控实验复用 `results/local/target_speaker_v1/tasks.json`、`predictions.json` 和已有公开逐话语指标，不重新运行 WeSep 或 ASR。可使用以下命令重建新分析文件。
+
+```bash
+python scripts/target_benchmark/retention_damage.py
+python scripts/target_benchmark/presence_gate.py
+```
 
 ## 发布范围
 
