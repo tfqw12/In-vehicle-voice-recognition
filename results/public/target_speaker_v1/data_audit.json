@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "examples_checked": 396,
+  "enrollments_checked": 36,
+  "target_switch_windows": 144,
+  "speaker_counts": {
+    "development": 2,
+    "evaluation": 4
+  },
+  "example_counts": {
+    "development/conversation": 96,
+    "development/target_absent": 24,
+    "development/synthetic_silence": 12,
+    "evaluation/conversation": 192,
+    "evaluation/target_absent": 48,
+    "evaluation/synthetic_silence": 24
+  },
+  "config_sha256": "397f82b95ca9d120b8e13c583469415ea2ae6257203269bb7e269db651a39c92",
+  "manifest_sha256": "9f27fe596023ac76281314c09af51ab9effb1111435ffbbd7e4102878ccbce42",
+  "archive_rehashed": true,
+  "checks": [
+    "speaker-disjoint subsets",
+    "reserved enrollment intervals",
+    "cross-session source isolation",
+    "farfield and nearfield crop equality",
+    "target reference concatenation",
+    "audio and enrollment hashes",
+    "absent and synthetic-silence labels",
+    "paired target switching"
+  ]
+}

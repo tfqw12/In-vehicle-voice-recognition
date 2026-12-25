@@ -1,0 +1,9 @@
+{
+  "relative_energy_low_threshold_db": -4.748891631328949,
+  "threshold_source": "Development utterance Q25",
+  "short_threshold_seconds": 1.0,
+  "boundary_seconds": 0.3,
+  "reference_source": "Mapped original nearfield labels",
+  "attribution": "Reference-character edit alignment mapped to complete annotated utterances. No within-utterance error timestamps.",
+  "energy": "Nearfield utterance RMS relative to same-session reserved enrollment RMS. Crosstalk remains possible."
+}

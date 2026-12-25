@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "components": [
+    {
+      "component": "WeSep",
+      "commit": "4c899c49c300a83f9cfd0d06a4acde7894abae0c",
+      "python_files_checked": 54
+    },
+    {
+      "component": "WeSpeaker",
+      "commit": "58071902625ae6b072befda2932a38e9b38d5f26",
+      "python_files_checked": 83
+    },
+    {
+      "component": "Qwen3-ASR",
+      "revision": "7f1569a48a89f3e3f4dc3a5c9d28bddd903bc76c",
+      "files_sha256": {
+        "chat_template.jinja": "f50e6b694fbf4a683206e37869990d68333fe95d285730f084c838a34b0d98c2",
+        "config.json": "9eecf6f1b383e343889c2e6010e632590fa57d4bc678e151c7d6a160a0dfb04a",
+        "generation_config.json": "9939fc9388b79bd70757f938b87381e817173d6a6158f5af6506c0b73e775c3c",
+        "model.safetensors": "d3f212dd20abecd315d830bc54ae3865e56ebfc3276484e57b771288ba27fd35",
+        "processor_config.json": "bc0b230081b44e629dd5b9045b78495615c1831b4b9f4cffe97bd37e82a6156a",
+        "tokenizer.json": "fe1fad59be22a41ee293363fcf95fdedbc7c93f3b49270b1d2e18bd1399a7a05",
+        "tokenizer_config.json": "945e980986de2ca7768f3326bfdbb4fbea3406f972b8ae0be233089f2b253c11"
+      }
+    },
+    {
+      "component": "WeSep checkpoint",
+      "files_sha256": {
+        "avg_model.pt": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+        "config.yaml": "3bd99d6029a837f9db4a6e57e2cd7bf2f9af226dc3be95ae9862d34af628530d"
+      },
+      "archive_sha256": "a129b8247e47a2a2fe7407768c69a55c0f97433ba1016c943e9afa1ad2414ffb"
+    }
+  ],
+  "download_requested": false,
+  "dataset_downloaded": false
+}

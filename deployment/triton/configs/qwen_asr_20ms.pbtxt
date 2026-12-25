@@ -1,0 +1,14 @@
+name: "qwen_asr"
+backend: "python"
+max_batch_size: 4
+input [
+  { name: "AUDIO" data_type: TYPE_FP32 dims: [-1] allow_ragged_batch: true },
+  { name: "LANGUAGE" data_type: TYPE_STRING dims: [1] },
+  { name: "CONTEXT" data_type: TYPE_STRING dims: [1] }
+]
+output [
+  { name: "TEXT" data_type: TYPE_STRING dims: [1] },
+  { name: "DETAILS" data_type: TYPE_STRING dims: [1] }
+]
+instance_group [{ count: 1 kind: KIND_CPU }]
+dynamic_batching { preferred_batch_size: [2, 4] max_queue_delay_microseconds: 20000 }

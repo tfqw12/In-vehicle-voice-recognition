@@ -1,0 +1,7 @@
+# Additional packages used by the ASR encoder deployment experiment.
+onnx==1.18.0
+onnxruntime-gpu==1.22.0
+# Native TensorRT bindings and runtime libraries, installed from NVIDIA/PyPI.
+tensorrt-cu12-bindings==10.13.3.9.post1
+tensorrt-cu12-libs==10.13.3.9.post1
+tensorrt-cu12==10.13.3.9.post1

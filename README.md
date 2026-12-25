@@ -1,0 +1,69 @@
+# Reproducible In-Car Target-Speaker ASR Baselines
+
+面向单卡消费级 GPU 的车内目标说话人转写基准。当前版本围绕简单方法、失败分析与可复现协议展开，使用 Qwen3-ASR-0.6B、WeSep BSRNN + ECAPA 和 Silero VAD。
+
+## 评测内容
+
+- 原始远场音频与通用 VAD。
+- 分段声纹余弦阈值门控。
+- 2 秒滑窗、0.5 秒步长的目标活动筛选。
+- WeSep 目标提取与提取后声纹验证。
+- 近场输入和人工目标时间掩码诊断。
+- 目标缺席、合成静音、切换目标和四种注册条件。
+- 低能量、短话语、重叠与边界相关的替换和删除归因。
+
+[实验结果](results/public/target_speaker_v1/report.md) 保存当前基准结果。[协议说明](docs/BENCHMARK_PROTOCOL.md) 解释划分、参考、阈值和统计口径。[复现说明](docs/REPRODUCIBILITY.md) 提供安装与运行步骤。[开源说明](docs/OPEN_SOURCE_CHECKLIST.md) 记录发布范围。
+
+## 数据协议
+
+完整 AISHELL-5 Dev 共 18 个会话，约 3.93 小时远场录音，来自 6 位说话人。此前使用的 P0247/P0248 所在 6 个会话归入开发集，其余 12 个会话、4 位说话人归入内部评测集。
+
+每会话选取 8 个完整标注长对话窗口，并分别指定两位目标，共 288 个长对话目标样本。另有 72 个真实竞争者独讲控制与 36 个合成静音控制。所有会话单独保留注册区间。
+
+目标参考统一来自映射后的原始近场 TextGrid。远场 TextGrid 的内容差异保存在清点记录中。该划分使用官方 Dev 内部子集，评测说话人覆盖两对独立交谈者。
+
+## CPU 快速检查
+
+```bash
+python -m pip install -r requirements-benchmark-cpu.txt
+python -m unittest discover -s tests -p 'test_target_benchmark*.py'
+python -m unittest discover -s tests -p 'test_metrics.py'
+```
+
+这些检查使用合成测试数据，覆盖评分、注册、划分和门控逻辑。
+
+## GPU 完整复现
+
+推荐 Linux 或 WSL、Python 3.12 和 CUDA 版 PyTorch。当前实验硬件为 RTX 4060 Ti 8 GB。
+
+```bash
+bash scripts/setup_target_benchmark.sh
+```
+
+从数据提供方取得 AISHELL-5 Dev，将 `Dev.tar.gz` 放在项目根目录。已有本地归档可直接复用。归档哈希见 `results/public/target_speaker_v1/inventory.json`。
+
+```bash
+PYTHON=.runtime/target-benchmark-env/bin/python bash scripts/run_target_benchmark.sh
+```
+
+源代码和权重下载与数据准备分开。`assets --download` 仅取得固定版本模型和上游源码。推理阶段使用本地模型。质量评测支持内容缓存与中断续跑。
+
+## 结果与复现文件
+
+配置保存在 `configs/target_speaker_v1.json`。模型与上游源码哈希保存在 `configs/target_speaker_assets.json`。公开指标位于 `results/public/target_speaker_v1/`。原始录音、参考文本、识别文本、embedding 与缓存位于忽略的本地目录。
+
+质量实验记录批量吞吐，端到端计时使用独立的 batch 1、前端缓存关闭流程。注册 embedding 预先计算，加载与注册准备耗时单独记录。滑窗方法使用离线上下文。
+
+## 发布范围
+
+`python -m scripts.target_benchmark.release` 生成经过检查的独立发布目录和压缩包。发布目录采用文件白名单，保留代码、配置、文本无关指标、测试和文档。
+
+原有部署与探索记录继续保留在工作区。开源快照聚焦当前目标说话人基准。
+
+训练、多随机种子、车载词表更新、目标存在概率校准与大显存实验留待后续。
+
+## 许可与引用
+
+项目原始代码采用 Apache-2.0。数据与上游组件的归属和许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。AISHELL-5 Dev 的 OpenSLR 159 目录标注 CC BY-SA 4.0。
+
+软件引用元数据见 `CITATION.cff`。使用基准时也请引用数据集、识别模型与提取模型的原论文。

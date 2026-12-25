@@ -1,0 +1,11 @@
+# Core versions used by the reproduction on 2026-12-22.
+# Install CUDA PyTorch separately, see README.md.
+transformers==5.13.0
+accelerate==1.12.0
+huggingface-hub==1.33.0
+numpy==2.2.6
+soundfile==0.14.0
+librosa==0.11.0
+requests==2.32.3
+tokenizers==0.22.2
+safetensors==0.8.0

@@ -1,0 +1,324 @@
+[
+  {
+    "split": "development",
+    "method": "vad",
+    "clusters": 6,
+    "difference": -0.1203883495145631,
+    "ci95": [
+      -0.1684386110453367,
+      -0.08211256022595126
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "development",
+    "method": "vad",
+    "clusters": 1,
+    "difference": -0.1203883495145631,
+    "ci95": null
+  },
+  {
+    "split": "development",
+    "method": "speaker_gate",
+    "clusters": 6,
+    "difference": -0.1272923408845739,
+    "ci95": [
+      -0.17201627486437612,
+      -0.09151524286558689
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "development",
+    "method": "speaker_gate",
+    "clusters": 1,
+    "difference": -0.1272923408845739,
+    "ci95": null
+  },
+  {
+    "split": "development",
+    "method": "target_vad",
+    "clusters": 6,
+    "difference": -0.1807982740021575,
+    "ci95": [
+      -0.22815423226100845,
+      -0.13590351066121042
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "development",
+    "method": "target_vad",
+    "clusters": 1,
+    "difference": -0.1807982740021575,
+    "ci95": null
+  },
+  {
+    "split": "development",
+    "method": "wesep",
+    "clusters": 6,
+    "difference": -0.19201725997842503,
+    "ci95": [
+      -0.25219564854345505,
+      -0.14068469900798744
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "development",
+    "method": "wesep",
+    "clusters": 1,
+    "difference": -0.19201725997842503,
+    "ci95": null
+  },
+  {
+    "split": "development",
+    "method": "wesep_verify",
+    "clusters": 6,
+    "difference": -0.34261057173678533,
+    "ci95": [
+      -0.40617688348151615,
+      -0.2896054591490871
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "development",
+    "method": "wesep_verify",
+    "clusters": 1,
+    "difference": -0.34261057173678533,
+    "ci95": null
+  },
+  {
+    "split": "development",
+    "method": "nearfield",
+    "clusters": 6,
+    "difference": -0.6189859762675297,
+    "ci95": [
+      -0.6965089864468423,
+      -0.5549242424242424
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "development",
+    "method": "nearfield",
+    "clusters": 1,
+    "difference": -0.6189859762675297,
+    "ci95": null
+  },
+  {
+    "split": "development",
+    "method": "oracle_activity",
+    "clusters": 6,
+    "difference": -0.5637540453074433,
+    "ci95": [
+      -0.6157882728724617,
+      -0.5046748831279217
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "development",
+    "method": "oracle_activity",
+    "clusters": 1,
+    "difference": -0.5637540453074433,
+    "ci95": null
+  },
+  {
+    "split": "evaluation",
+    "method": "vad",
+    "clusters": 12,
+    "difference": -0.10304702495201536,
+    "ci95": [
+      -0.13890314621080305,
+      -0.0663905022207038
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "vad",
+    "clusters": 2,
+    "difference": -0.10304702495201536,
+    "ci95": [
+      -0.11675933280381255,
+      -0.09168677341522263
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "speaker_gate",
+    "clusters": 12,
+    "difference": -0.13531669865642995,
+    "ci95": [
+      -0.18937821395448287,
+      -0.08772394905584184
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "speaker_gate",
+    "clusters": 2,
+    "difference": -0.13531669865642995,
+    "ci95": [
+      -0.1452072822987497,
+      -0.12337834259994705
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "target_vad",
+    "clusters": 12,
+    "difference": -0.3189779270633397,
+    "ci95": [
+      -0.41497671284102366,
+      -0.2303161871950164
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "target_vad",
+    "clusters": 2,
+    "difference": -0.3189779270633397,
+    "ci95": [
+      -0.41653871463040143,
+      -0.20121789780248875
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "wesep",
+    "clusters": 12,
+    "difference": -0.32701535508637236,
+    "ci95": [
+      -0.4723073315412464,
+      -0.15868086565289996
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "wesep",
+    "clusters": 2,
+    "difference": -0.32701535508637236,
+    "ci95": [
+      -0.5472691379688528,
+      -0.06115965051628276
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "wesep_verify",
+    "clusters": 12,
+    "difference": -0.5013195777351248,
+    "ci95": [
+      -0.6208615543773439,
+      -0.36511751274792725
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "wesep_verify",
+    "clusters": 2,
+    "difference": -0.5013195777351248,
+    "ci95": [
+      -0.6725159026102215,
+      -0.2946783161239079
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "nearfield",
+    "clusters": 12,
+    "difference": -0.6583493282149712,
+    "ci95": [
+      -0.7367875977064692,
+      -0.5706478830586454
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "nearfield",
+    "clusters": 2,
+    "difference": -0.6583493282149712,
+    "ci95": [
+      -0.704527402700556,
+      -0.620092125466111
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "oracle_activity",
+    "clusters": 12,
+    "difference": -0.8071017274472169,
+    "ci95": [
+      -0.8719475946055991,
+      -0.7319608832594201
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus raw, negative is improvement"
+  },
+  {
+    "split": "evaluation",
+    "method": "oracle_activity",
+    "clusters": 2,
+    "difference": -0.8071017274472169,
+    "ci95": [
+      -0.8462382101338013,
+      -0.7598623245962404
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus raw, negative is improvement"
+  }
+]

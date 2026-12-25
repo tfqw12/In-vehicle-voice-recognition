@@ -1,0 +1,1627 @@
+{
+  "archive": "Dev.tar.gz",
+  "archive_sha256": "e0a4c9f0e4351c6cd93507720923034f07a100ed45c8162b483cc6681b24e6dc",
+  "archive_bytes": 1916430826,
+  "members": [
+    {
+      "member": "Dev/018/DA01.TextGrid",
+      "bytes": 37317,
+      "selected": true
+    },
+    {
+      "member": "Dev/018/DA01.wav",
+      "bytes": 24212376,
+      "selected": true
+    },
+    {
+      "member": "Dev/018/DA03.TextGrid",
+      "bytes": 45202,
+      "selected": true
+    },
+    {
+      "member": "Dev/018/DA03.wav",
+      "bytes": 24212376,
+      "selected": true
+    },
+    {
+      "member": "Dev/018/DX01C01.TextGrid",
+      "bytes": 82393,
+      "selected": true
+    },
+    {
+      "member": "Dev/018/DX01C01.wav",
+      "bytes": 24212376,
+      "selected": true
+    },
+    {
+      "member": "Dev/018/DX02C01.TextGrid",
+      "bytes": 82393,
+      "selected": false
+    },
+    {
+      "member": "Dev/018/DX02C01.wav",
+      "bytes": 24212376,
+      "selected": false
+    },
+    {
+      "member": "Dev/018/DX03C01.TextGrid",
+      "bytes": 82393,
+      "selected": false
+    },
+    {
+      "member": "Dev/018/DX03C01.wav",
+      "bytes": 24212376,
+      "selected": false
+    },
+    {
+      "member": "Dev/018/DX04C01.TextGrid",
+      "bytes": 82393,
+      "selected": false
+    },
+    {
+      "member": "Dev/018/DX04C01.wav",
+      "bytes": 24212376,
+      "selected": false
+    },
+    {
+      "member": "Dev/018/DX05C01.wav",
+      "bytes": 24212376,
+      "selected": false
+    },
+    {
+      "member": "Dev/018/DX06C01.wav",
+      "bytes": 24212376,
+      "selected": false
+    },
+    {
+      "member": "Dev/017/DA02.TextGrid",
+      "bytes": 26818,
+      "selected": true
+    },
+    {
+      "member": "Dev/017/DA02.wav",
+      "bytes": 25378242,
+      "selected": true
+    },
+    {
+      "member": "Dev/017/DA03.TextGrid",
+      "bytes": 32414,
+      "selected": true
+    },
+    {
+      "member": "Dev/017/DA03.wav",
+      "bytes": 25378242,
+      "selected": true
+    },
+    {
+      "member": "Dev/017/DX01C01.TextGrid",
+      "bytes": 57701,
+      "selected": true
+    },
+    {
+      "member": "Dev/017/DX01C01.wav",
+      "bytes": 25378242,
+      "selected": true
+    },
+    {
+      "member": "Dev/017/DX02C01.TextGrid",
+      "bytes": 57701,
+      "selected": false
+    },
+    {
+      "member": "Dev/017/DX02C01.wav",
+      "bytes": 25378242,
+      "selected": false
+    },
+    {
+      "member": "Dev/017/DX03C01.TextGrid",
+      "bytes": 57698,
+      "selected": false
+    },
+    {
+      "member": "Dev/017/DX03C01.wav",
+      "bytes": 25378242,
+      "selected": false
+    },
+    {
+      "member": "Dev/017/DX04C01.TextGrid",
+      "bytes": 57701,
+      "selected": false
+    },
+    {
+      "member": "Dev/017/DX04C01.wav",
+      "bytes": 25378242,
+      "selected": false
+    },
+    {
+      "member": "Dev/016/DA01.TextGrid",
+      "bytes": 22080,
+      "selected": true
+    },
+    {
+      "member": "Dev/016/DA01.wav",
+      "bytes": 21878444,
+      "selected": true
+    },
+    {
+      "member": "Dev/016/DA03.TextGrid",
+      "bytes": 31191,
+      "selected": true
+    },
+    {
+      "member": "Dev/016/DA03.wav",
+      "bytes": 21878444,
+      "selected": true
+    },
+    {
+      "member": "Dev/016/DX01C01.TextGrid",
+      "bytes": 53150,
+      "selected": true
+    },
+    {
+      "member": "Dev/016/DX01C01.wav",
+      "bytes": 21878444,
+      "selected": true
+    },
+    {
+      "member": "Dev/016/DX02C01.TextGrid",
+      "bytes": 53150,
+      "selected": false
+    },
+    {
+      "member": "Dev/016/DX02C01.wav",
+      "bytes": 21878444,
+      "selected": false
+    },
+    {
+      "member": "Dev/016/DX03C01.TextGrid",
+      "bytes": 53150,
+      "selected": false
+    },
+    {
+      "member": "Dev/016/DX03C01.wav",
+      "bytes": 21878444,
+      "selected": false
+    },
+    {
+      "member": "Dev/016/DX04C01.TextGrid",
+      "bytes": 53150,
+      "selected": false
+    },
+    {
+      "member": "Dev/016/DX04C01.wav",
+      "bytes": 21878444,
+      "selected": false
+    },
+    {
+      "member": "Dev/015/DA01.TextGrid",
+      "bytes": 51518,
+      "selected": true
+    },
+    {
+      "member": "Dev/015/DA01.wav",
+      "bytes": 23852312,
+      "selected": true
+    },
+    {
+      "member": "Dev/015/DA03.TextGrid",
+      "bytes": 33152,
+      "selected": true
+    },
+    {
+      "member": "Dev/015/DA03.wav",
+      "bytes": 23852312,
+      "selected": true
+    },
+    {
+      "member": "Dev/015/DX01C01.TextGrid",
+      "bytes": 84544,
+      "selected": true
+    },
+    {
+      "member": "Dev/015/DX01C01.wav",
+      "bytes": 23852312,
+      "selected": true
+    },
+    {
+      "member": "Dev/015/DX02C01.TextGrid",
+      "bytes": 84544,
+      "selected": false
+    },
+    {
+      "member": "Dev/015/DX02C01.wav",
+      "bytes": 23852312,
+      "selected": false
+    },
+    {
+      "member": "Dev/015/DX03C01.TextGrid",
+      "bytes": 84544,
+      "selected": false
+    },
+    {
+      "member": "Dev/015/DX03C01.wav",
+      "bytes": 23852312,
+      "selected": false
+    },
+    {
+      "member": "Dev/015/DX04C01.TextGrid",
+      "bytes": 84544,
+      "selected": false
+    },
+    {
+      "member": "Dev/015/DX04C01.wav",
+      "bytes": 23852312,
+      "selected": false
+    },
+    {
+      "member": "Dev/014/DA01.TextGrid",
+      "bytes": 27449,
+      "selected": true
+    },
+    {
+      "member": "Dev/014/DA01.wav",
+      "bytes": 23094732,
+      "selected": true
+    },
+    {
+      "member": "Dev/014/DA03.TextGrid",
+      "bytes": 35009,
+      "selected": true
+    },
+    {
+      "member": "Dev/014/DA03.wav",
+      "bytes": 23094732,
+      "selected": true
+    },
+    {
+      "member": "Dev/014/DX01C01.TextGrid",
+      "bytes": 62335,
+      "selected": true
+    },
+    {
+      "member": "Dev/014/DX01C01.wav",
+      "bytes": 23094732,
+      "selected": true
+    },
+    {
+      "member": "Dev/014/DX02C01.TextGrid",
+      "bytes": 62335,
+      "selected": false
+    },
+    {
+      "member": "Dev/014/DX02C01.wav",
+      "bytes": 23094732,
+      "selected": false
+    },
+    {
+      "member": "Dev/014/DX03C01.TextGrid",
+      "bytes": 62335,
+      "selected": false
+    },
+    {
+      "member": "Dev/014/DX03C01.wav",
+      "bytes": 23094732,
+      "selected": false
+    },
+    {
+      "member": "Dev/014/DX04C01.TextGrid",
+      "bytes": 62335,
+      "selected": false
+    },
+    {
+      "member": "Dev/014/DX04C01.wav",
+      "bytes": 23094732,
+      "selected": false
+    },
+    {
+      "member": "Dev/013/DA01.TextGrid",
+      "bytes": 24765,
+      "selected": true
+    },
+    {
+      "member": "Dev/013/DA01.wav",
+      "bytes": 22948056,
+      "selected": true
+    },
+    {
+      "member": "Dev/013/DA03.TextGrid",
+      "bytes": 25127,
+      "selected": true
+    },
+    {
+      "member": "Dev/013/DA03.wav",
+      "bytes": 22948056,
+      "selected": true
+    },
+    {
+      "member": "Dev/013/DX01C01.TextGrid",
+      "bytes": 49766,
+      "selected": true
+    },
+    {
+      "member": "Dev/013/DX01C01.wav",
+      "bytes": 22948056,
+      "selected": true
+    },
+    {
+      "member": "Dev/013/DX02C01.TextGrid",
+      "bytes": 49766,
+      "selected": false
+    },
+    {
+      "member": "Dev/013/DX02C01.wav",
+      "bytes": 22948056,
+      "selected": false
+    },
+    {
+      "member": "Dev/013/DX03C01.TextGrid",
+      "bytes": 49766,
+      "selected": false
+    },
+    {
+      "member": "Dev/013/DX03C01.wav",
+      "bytes": 22948056,
+      "selected": false
+    },
+    {
+      "member": "Dev/013/DX04C01.TextGrid",
+      "bytes": 49766,
+      "selected": false
+    },
+    {
+      "member": "Dev/013/DX04C01.wav",
+      "bytes": 22948056,
+      "selected": false
+    },
+    {
+      "member": "Dev/012/DA03.TextGrid",
+      "bytes": 31842,
+      "selected": true
+    },
+    {
+      "member": "Dev/012/DA03.wav",
+      "bytes": 31140204,
+      "selected": true
+    },
+    {
+      "member": "Dev/012/DA04.TextGrid",
+      "bytes": 29048,
+      "selected": true
+    },
+    {
+      "member": "Dev/012/DA04.wav",
+      "bytes": 31140204,
+      "selected": true
+    },
+    {
+      "member": "Dev/012/DX01C01.TextGrid",
+      "bytes": 56924,
+      "selected": true
+    },
+    {
+      "member": "Dev/012/DX01C01.wav",
+      "bytes": 31140204,
+      "selected": true
+    },
+    {
+      "member": "Dev/012/DX02C01.TextGrid",
+      "bytes": 56924,
+      "selected": false
+    },
+    {
+      "member": "Dev/012/DX02C01.wav",
+      "bytes": 31140204,
+      "selected": false
+    },
+    {
+      "member": "Dev/012/DX03C01.TextGrid",
+      "bytes": 56924,
+      "selected": false
+    },
+    {
+      "member": "Dev/012/DX03C01.wav",
+      "bytes": 31140204,
+      "selected": false
+    },
+    {
+      "member": "Dev/012/DX04C01.TextGrid",
+      "bytes": 56924,
+      "selected": false
+    },
+    {
+      "member": "Dev/012/DX04C01.wav",
+      "bytes": 31140204,
+      "selected": false
+    },
+    {
+      "member": "Dev/012/DX05C01.wav",
+      "bytes": 31140204,
+      "selected": false
+    },
+    {
+      "member": "Dev/012/DX06C01.wav",
+      "bytes": 31140204,
+      "selected": false
+    },
+    {
+      "member": "Dev/011/DA01.TextGrid",
+      "bytes": 24270,
+      "selected": true
+    },
+    {
+      "member": "Dev/011/DA01.wav",
+      "bytes": 15164460,
+      "selected": true
+    },
+    {
+      "member": "Dev/011/DA03.TextGrid",
+      "bytes": 22277,
+      "selected": true
+    },
+    {
+      "member": "Dev/011/DA03.wav",
+      "bytes": 15164460,
+      "selected": true
+    },
+    {
+      "member": "Dev/011/DX01C01.TextGrid",
+      "bytes": 46424,
+      "selected": true
+    },
+    {
+      "member": "Dev/011/DX01C01.wav",
+      "bytes": 15164460,
+      "selected": true
+    },
+    {
+      "member": "Dev/011/DX02C01.TextGrid",
+      "bytes": 46424,
+      "selected": false
+    },
+    {
+      "member": "Dev/011/DX02C01.wav",
+      "bytes": 15164460,
+      "selected": false
+    },
+    {
+      "member": "Dev/011/DX03C01.TextGrid",
+      "bytes": 46424,
+      "selected": false
+    },
+    {
+      "member": "Dev/011/DX03C01.wav",
+      "bytes": 15164460,
+      "selected": false
+    },
+    {
+      "member": "Dev/011/DX04C01.TextGrid",
+      "bytes": 46424,
+      "selected": false
+    },
+    {
+      "member": "Dev/011/DX04C01.wav",
+      "bytes": 15164460,
+      "selected": false
+    },
+    {
+      "member": "Dev/010/DA02.TextGrid",
+      "bytes": 27511,
+      "selected": true
+    },
+    {
+      "member": "Dev/010/DA02.wav",
+      "bytes": 21358892,
+      "selected": true
+    },
+    {
+      "member": "Dev/010/DA03.TextGrid",
+      "bytes": 20733,
+      "selected": true
+    },
+    {
+      "member": "Dev/010/DA03.wav",
+      "bytes": 21358892,
+      "selected": true
+    },
+    {
+      "member": "Dev/010/DX01C01.TextGrid",
+      "bytes": 46122,
+      "selected": true
+    },
+    {
+      "member": "Dev/010/DX01C01.wav",
+      "bytes": 21358892,
+      "selected": true
+    },
+    {
+      "member": "Dev/010/DX02C01.TextGrid",
+      "bytes": 46122,
+      "selected": false
+    },
+    {
+      "member": "Dev/010/DX02C01.wav",
+      "bytes": 21358892,
+      "selected": false
+    },
+    {
+      "member": "Dev/010/DX03C01.TextGrid",
+      "bytes": 46122,
+      "selected": false
+    },
+    {
+      "member": "Dev/010/DX03C01.wav",
+      "bytes": 21358892,
+      "selected": false
+    },
+    {
+      "member": "Dev/010/DX04C01.TextGrid",
+      "bytes": 46122,
+      "selected": false
+    },
+    {
+      "member": "Dev/010/DX04C01.wav",
+      "bytes": 21358892,
+      "selected": false
+    },
+    {
+      "member": "Dev/009/DA02.TextGrid",
+      "bytes": 55317,
+      "selected": true
+    },
+    {
+      "member": "Dev/009/DA02.wav",
+      "bytes": 29079682,
+      "selected": true
+    },
+    {
+      "member": "Dev/009/DA03.TextGrid",
+      "bytes": 26335,
+      "selected": true
+    },
+    {
+      "member": "Dev/009/DA03.wav",
+      "bytes": 29079682,
+      "selected": true
+    },
+    {
+      "member": "Dev/009/DX01C01.TextGrid",
+      "bytes": 81525,
+      "selected": true
+    },
+    {
+      "member": "Dev/009/DX01C01.wav",
+      "bytes": 29079682,
+      "selected": true
+    },
+    {
+      "member": "Dev/009/DX02C01.TextGrid",
+      "bytes": 81525,
+      "selected": false
+    },
+    {
+      "member": "Dev/009/DX02C01.wav",
+      "bytes": 29079682,
+      "selected": false
+    },
+    {
+      "member": "Dev/009/DX03C01.TextGrid",
+      "bytes": 81525,
+      "selected": false
+    },
+    {
+      "member": "Dev/009/DX03C01.wav",
+      "bytes": 29079682,
+      "selected": false
+    },
+    {
+      "member": "Dev/009/DX04C01.TextGrid",
+      "bytes": 81525,
+      "selected": false
+    },
+    {
+      "member": "Dev/009/DX04C01.wav",
+      "bytes": 29079682,
+      "selected": false
+    },
+    {
+      "member": "Dev/009/DX05C01.wav",
+      "bytes": 29079682,
+      "selected": false
+    },
+    {
+      "member": "Dev/009/DX06C01.wav",
+      "bytes": 29079682,
+      "selected": false
+    },
+    {
+      "member": "Dev/008/DA03.TextGrid",
+      "bytes": 37558,
+      "selected": true
+    },
+    {
+      "member": "Dev/008/DA03.wav",
+      "bytes": 30308802,
+      "selected": true
+    },
+    {
+      "member": "Dev/008/DA04.TextGrid",
+      "bytes": 27398,
+      "selected": true
+    },
+    {
+      "member": "Dev/008/DA04.wav",
+      "bytes": 30308802,
+      "selected": true
+    },
+    {
+      "member": "Dev/008/DX01C01.TextGrid",
+      "bytes": 61627,
+      "selected": true
+    },
+    {
+      "member": "Dev/008/DX01C01.wav",
+      "bytes": 30308802,
+      "selected": true
+    },
+    {
+      "member": "Dev/008/DX02C01.TextGrid",
+      "bytes": 61627,
+      "selected": false
+    },
+    {
+      "member": "Dev/008/DX02C01.wav",
+      "bytes": 30308802,
+      "selected": false
+    },
+    {
+      "member": "Dev/008/DX03C01.TextGrid",
+      "bytes": 61627,
+      "selected": false
+    },
+    {
+      "member": "Dev/008/DX03C01.wav",
+      "bytes": 30308802,
+      "selected": false
+    },
+    {
+      "member": "Dev/008/DX04C01.TextGrid",
+      "bytes": 61627,
+      "selected": false
+    },
+    {
+      "member": "Dev/008/DX04C01.wav",
+      "bytes": 30308802,
+      "selected": false
+    },
+    {
+      "member": "Dev/008/DX05C01.wav",
+      "bytes": 30308802,
+      "selected": false
+    },
+    {
+      "member": "Dev/008/DX06C01.wav",
+      "bytes": 30308802,
+      "selected": false
+    },
+    {
+      "member": "Dev/007/DA01.TextGrid",
+      "bytes": 24828,
+      "selected": true
+    },
+    {
+      "member": "Dev/007/DA01.wav",
+      "bytes": 20847192,
+      "selected": true
+    },
+    {
+      "member": "Dev/007/DA03.TextGrid",
+      "bytes": 17156,
+      "selected": true
+    },
+    {
+      "member": "Dev/007/DA03.wav",
+      "bytes": 20847192,
+      "selected": true
+    },
+    {
+      "member": "Dev/007/DX01C01.TextGrid",
+      "bytes": 41858,
+      "selected": true
+    },
+    {
+      "member": "Dev/007/DX01C01.wav",
+      "bytes": 20847192,
+      "selected": true
+    },
+    {
+      "member": "Dev/007/DX02C01.TextGrid",
+      "bytes": 41858,
+      "selected": false
+    },
+    {
+      "member": "Dev/007/DX02C01.wav",
+      "bytes": 20847192,
+      "selected": false
+    },
+    {
+      "member": "Dev/007/DX03C01.TextGrid",
+      "bytes": 41858,
+      "selected": false
+    },
+    {
+      "member": "Dev/007/DX03C01.wav",
+      "bytes": 20847192,
+      "selected": false
+    },
+    {
+      "member": "Dev/007/DX04C01.TextGrid",
+      "bytes": 41858,
+      "selected": false
+    },
+    {
+      "member": "Dev/007/DX04C01.wav",
+      "bytes": 20847192,
+      "selected": false
+    },
+    {
+      "member": "Dev/007/DX05C01.wav",
+      "bytes": 20847192,
+      "selected": false
+    },
+    {
+      "member": "Dev/007/DX06C01.wav",
+      "bytes": 20847192,
+      "selected": false
+    },
+    {
+      "member": "Dev/006/DA01.TextGrid",
+      "bytes": 52216,
+      "selected": true
+    },
+    {
+      "member": "Dev/006/DA01.wav",
+      "bytes": 45896556,
+      "selected": true
+    },
+    {
+      "member": "Dev/006/DA03.TextGrid",
+      "bytes": 53571,
+      "selected": true
+    },
+    {
+      "member": "Dev/006/DA03.wav",
+      "bytes": 45896556,
+      "selected": true
+    },
+    {
+      "member": "Dev/006/DX01C01.TextGrid",
+      "bytes": 105663,
+      "selected": true
+    },
+    {
+      "member": "Dev/006/DX01C01.wav",
+      "bytes": 45896556,
+      "selected": true
+    },
+    {
+      "member": "Dev/006/DX02C01.TextGrid",
+      "bytes": 105663,
+      "selected": false
+    },
+    {
+      "member": "Dev/006/DX02C01.wav",
+      "bytes": 45896556,
+      "selected": false
+    },
+    {
+      "member": "Dev/006/DX03C01.TextGrid",
+      "bytes": 105663,
+      "selected": false
+    },
+    {
+      "member": "Dev/006/DX03C01.wav",
+      "bytes": 45896556,
+      "selected": false
+    },
+    {
+      "member": "Dev/006/DX04C01.TextGrid",
+      "bytes": 105663,
+      "selected": false
+    },
+    {
+      "member": "Dev/006/DX04C01.wav",
+      "bytes": 45896556,
+      "selected": false
+    },
+    {
+      "member": "Dev/005/DA03.TextGrid",
+      "bytes": 23084,
+      "selected": true
+    },
+    {
+      "member": "Dev/005/DA03.wav",
+      "bytes": 14862828,
+      "selected": true
+    },
+    {
+      "member": "Dev/005/DA04.TextGrid",
+      "bytes": 15562,
+      "selected": true
+    },
+    {
+      "member": "Dev/005/DA04.wav",
+      "bytes": 14862828,
+      "selected": true
+    },
+    {
+      "member": "Dev/005/DX01C01.TextGrid",
+      "bytes": 38523,
+      "selected": true
+    },
+    {
+      "member": "Dev/005/DX01C01.wav",
+      "bytes": 14862828,
+      "selected": true
+    },
+    {
+      "member": "Dev/005/DX02C01.TextGrid",
+      "bytes": 38523,
+      "selected": false
+    },
+    {
+      "member": "Dev/005/DX02C01.wav",
+      "bytes": 14862828,
+      "selected": false
+    },
+    {
+      "member": "Dev/005/DX03C01.TextGrid",
+      "bytes": 38523,
+      "selected": false
+    },
+    {
+      "member": "Dev/005/DX03C01.wav",
+      "bytes": 14862828,
+      "selected": false
+    },
+    {
+      "member": "Dev/005/DX04C01.TextGrid",
+      "bytes": 38523,
+      "selected": false
+    },
+    {
+      "member": "Dev/005/DX04C01.wav",
+      "bytes": 14862828,
+      "selected": false
+    },
+    {
+      "member": "Dev/004/DA01.TextGrid",
+      "bytes": 22230,
+      "selected": true
+    },
+    {
+      "member": "Dev/004/DA01.wav",
+      "bytes": 22522668,
+      "selected": true
+    },
+    {
+      "member": "Dev/004/DA03.TextGrid",
+      "bytes": 32570,
+      "selected": true
+    },
+    {
+      "member": "Dev/004/DA03.wav",
+      "bytes": 22522668,
+      "selected": true
+    },
+    {
+      "member": "Dev/004/DX01C01.TextGrid",
+      "bytes": 54677,
+      "selected": true
+    },
+    {
+      "member": "Dev/004/DX01C01.wav",
+      "bytes": 22522668,
+      "selected": true
+    },
+    {
+      "member": "Dev/004/DX02C01.TextGrid",
+      "bytes": 54677,
+      "selected": false
+    },
+    {
+      "member": "Dev/004/DX02C01.wav",
+      "bytes": 22522668,
+      "selected": false
+    },
+    {
+      "member": "Dev/004/DX03C01.TextGrid",
+      "bytes": 54677,
+      "selected": false
+    },
+    {
+      "member": "Dev/004/DX03C01.wav",
+      "bytes": 22522668,
+      "selected": false
+    },
+    {
+      "member": "Dev/004/DX04C01.TextGrid",
+      "bytes": 54677,
+      "selected": false
+    },
+    {
+      "member": "Dev/004/DX04C01.wav",
+      "bytes": 22522668,
+      "selected": false
+    },
+    {
+      "member": "Dev/004/DX05C01.wav",
+      "bytes": 22522668,
+      "selected": false
+    },
+    {
+      "member": "Dev/004/DX06C01.wav",
+      "bytes": 22522668,
+      "selected": false
+    },
+    {
+      "member": "Dev/003/DA03.TextGrid",
+      "bytes": 46943,
+      "selected": true
+    },
+    {
+      "member": "Dev/003/DA03.wav",
+      "bytes": 34910252,
+      "selected": true
+    },
+    {
+      "member": "Dev/003/DA04.TextGrid",
+      "bytes": 31095,
+      "selected": true
+    },
+    {
+      "member": "Dev/003/DA04.wav",
+      "bytes": 34910252,
+      "selected": true
+    },
+    {
+      "member": "Dev/003/DX01C01.TextGrid",
+      "bytes": 76314,
+      "selected": true
+    },
+    {
+      "member": "Dev/003/DX01C01.wav",
+      "bytes": 34910252,
+      "selected": true
+    },
+    {
+      "member": "Dev/003/DX02C01.TextGrid",
+      "bytes": 76314,
+      "selected": false
+    },
+    {
+      "member": "Dev/003/DX02C01.wav",
+      "bytes": 34910252,
+      "selected": false
+    },
+    {
+      "member": "Dev/003/DX03C01.TextGrid",
+      "bytes": 76314,
+      "selected": false
+    },
+    {
+      "member": "Dev/003/DX03C01.wav",
+      "bytes": 34910252,
+      "selected": false
+    },
+    {
+      "member": "Dev/003/DX04C01.TextGrid",
+      "bytes": 76314,
+      "selected": false
+    },
+    {
+      "member": "Dev/003/DX04C01.wav",
+      "bytes": 34910252,
+      "selected": false
+    },
+    {
+      "member": "Dev/002/DA03.TextGrid",
+      "bytes": 27592,
+      "selected": true
+    },
+    {
+      "member": "Dev/002/DA03.wav",
+      "bytes": 22971628,
+      "selected": true
+    },
+    {
+      "member": "Dev/002/DA04.TextGrid",
+      "bytes": 23378,
+      "selected": true
+    },
+    {
+      "member": "Dev/002/DA04.wav",
+      "bytes": 22971628,
+      "selected": true
+    },
+    {
+      "member": "Dev/002/DX01C01.TextGrid",
+      "bytes": 50058,
+      "selected": true
+    },
+    {
+      "member": "Dev/002/DX01C01.wav",
+      "bytes": 22971628,
+      "selected": true
+    },
+    {
+      "member": "Dev/002/DX02C01.TextGrid",
+      "bytes": 50058,
+      "selected": false
+    },
+    {
+      "member": "Dev/002/DX02C01.wav",
+      "bytes": 22971628,
+      "selected": false
+    },
+    {
+      "member": "Dev/002/DX03C01.TextGrid",
+      "bytes": 50058,
+      "selected": false
+    },
+    {
+      "member": "Dev/002/DX03C01.wav",
+      "bytes": 22971628,
+      "selected": false
+    },
+    {
+      "member": "Dev/002/DX04C01.TextGrid",
+      "bytes": 50058,
+      "selected": false
+    },
+    {
+      "member": "Dev/002/DX04C01.wav",
+      "bytes": 22971628,
+      "selected": false
+    },
+    {
+      "member": "Dev/001/DA03.TextGrid",
+      "bytes": 34946,
+      "selected": true
+    },
+    {
+      "member": "Dev/001/DA03.wav",
+      "bytes": 22106092,
+      "selected": true
+    },
+    {
+      "member": "Dev/001/DA04.TextGrid",
+      "bytes": 28070,
+      "selected": true
+    },
+    {
+      "member": "Dev/001/DA04.wav",
+      "bytes": 22106092,
+      "selected": true
+    },
+    {
+      "member": "Dev/001/DX01C01.TextGrid",
+      "bytes": 62893,
+      "selected": true
+    },
+    {
+      "member": "Dev/001/DX01C01.wav",
+      "bytes": 22106092,
+      "selected": true
+    },
+    {
+      "member": "Dev/001/DX02C01.TextGrid",
+      "bytes": 62893,
+      "selected": false
+    },
+    {
+      "member": "Dev/001/DX02C01.wav",
+      "bytes": 22106092,
+      "selected": false
+    },
+    {
+      "member": "Dev/001/DX03C01.TextGrid",
+      "bytes": 62893,
+      "selected": false
+    },
+    {
+      "member": "Dev/001/DX03C01.wav",
+      "bytes": 22106092,
+      "selected": false
+    },
+    {
+      "member": "Dev/001/DX04C01.TextGrid",
+      "bytes": 62893,
+      "selected": false
+    },
+    {
+      "member": "Dev/001/DX04C01.wav",
+      "bytes": 22106092,
+      "selected": false
+    }
+  ],
+  "sessions": [
+    {
+      "session": "001",
+      "speakers": [
+        "P0247",
+        "P0248"
+      ],
+      "nearfield_channels": {
+        "P0248": "DA03",
+        "P0247": "DA04"
+      },
+      "duration_seconds": 690.814,
+      "label_crosscheck": [
+        {
+          "channel": "DA03",
+          "speaker": "P0248",
+          "nearfield_utterances": 136,
+          "farfield_matches": 136
+        },
+        {
+          "channel": "DA04",
+          "speaker": "P0247",
+          "nearfield_utterances": 100,
+          "farfield_matches": 100
+        }
+      ]
+    },
+    {
+      "session": "002",
+      "speakers": [
+        "P0247",
+        "P0248"
+      ],
+      "nearfield_channels": {
+        "P0248": "DA03",
+        "P0247": "DA04"
+      },
+      "duration_seconds": 717.862,
+      "label_crosscheck": [
+        {
+          "channel": "DA03",
+          "speaker": "P0248",
+          "nearfield_utterances": 99,
+          "farfield_matches": 97
+        },
+        {
+          "channel": "DA04",
+          "speaker": "P0247",
+          "nearfield_utterances": 83,
+          "farfield_matches": 82
+        }
+      ]
+    },
+    {
+      "session": "003",
+      "speakers": [
+        "P0181",
+        "P0182"
+      ],
+      "nearfield_channels": {
+        "P0182": "DA03",
+        "P0181": "DA04"
+      },
+      "duration_seconds": 1090.944,
+      "label_crosscheck": [
+        {
+          "channel": "DA03",
+          "speaker": "P0182",
+          "nearfield_utterances": 172,
+          "farfield_matches": 167
+        },
+        {
+          "channel": "DA04",
+          "speaker": "P0181",
+          "nearfield_utterances": 122,
+          "farfield_matches": 120
+        }
+      ]
+    },
+    {
+      "session": "004",
+      "speakers": [
+        "P0181",
+        "P0182"
+      ],
+      "nearfield_channels": {
+        "P0181": "DA01",
+        "P0182": "DA03"
+      },
+      "duration_seconds": 703.832,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0181",
+          "nearfield_utterances": 88,
+          "farfield_matches": 88
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0182",
+          "nearfield_utterances": 122,
+          "farfield_matches": 122
+        }
+      ]
+    },
+    {
+      "session": "005",
+      "speakers": [
+        "P0181",
+        "P0182"
+      ],
+      "nearfield_channels": {
+        "P0182": "DA03",
+        "P0181": "DA04"
+      },
+      "duration_seconds": 464.462,
+      "label_crosscheck": [
+        {
+          "channel": "DA03",
+          "speaker": "P0182",
+          "nearfield_utterances": 85,
+          "farfield_matches": 85
+        },
+        {
+          "channel": "DA04",
+          "speaker": "P0181",
+          "nearfield_utterances": 61,
+          "farfield_matches": 61
+        }
+      ]
+    },
+    {
+      "session": "006",
+      "speakers": [
+        "P0111",
+        "P0112"
+      ],
+      "nearfield_channels": {
+        "P0111": "DA01",
+        "P0112": "DA03"
+      },
+      "duration_seconds": 1434.266,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0111",
+          "nearfield_utterances": 198,
+          "farfield_matches": 198
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0112",
+          "nearfield_utterances": 196,
+          "farfield_matches": 196
+        }
+      ]
+    },
+    {
+      "session": "007",
+      "speakers": [
+        "P0111",
+        "P0112"
+      ],
+      "nearfield_channels": {
+        "P0111": "DA01",
+        "P0112": "DA03"
+      },
+      "duration_seconds": 651.473375,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0111",
+          "nearfield_utterances": 80,
+          "farfield_matches": 80
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0112",
+          "nearfield_utterances": 66,
+          "farfield_matches": 66
+        }
+      ]
+    },
+    {
+      "session": "008",
+      "speakers": [
+        "P0181",
+        "P0182"
+      ],
+      "nearfield_channels": {
+        "P0182": "DA03",
+        "P0181": "DA04"
+      },
+      "duration_seconds": 947.1486875,
+      "label_crosscheck": [
+        {
+          "channel": "DA03",
+          "speaker": "P0182",
+          "nearfield_utterances": 127,
+          "farfield_matches": 119
+        },
+        {
+          "channel": "DA04",
+          "speaker": "P0181",
+          "nearfield_utterances": 103,
+          "farfield_matches": 98
+        }
+      ]
+    },
+    {
+      "session": "009",
+      "speakers": [
+        "P0111",
+        "P0112"
+      ],
+      "nearfield_channels": {
+        "P0111": "DA02",
+        "P0112": "DA03"
+      },
+      "duration_seconds": 908.7386875,
+      "label_crosscheck": [
+        {
+          "channel": "DA02",
+          "speaker": "P0111",
+          "nearfield_utterances": 207,
+          "farfield_matches": 207
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0112",
+          "nearfield_utterances": 105,
+          "farfield_matches": 105
+        }
+      ]
+    },
+    {
+      "session": "010",
+      "speakers": [
+        "P0111",
+        "P0112"
+      ],
+      "nearfield_channels": {
+        "P0111": "DA02",
+        "P0112": "DA03"
+      },
+      "duration_seconds": 667.464,
+      "label_crosscheck": [
+        {
+          "channel": "DA02",
+          "speaker": "P0111",
+          "nearfield_utterances": 101,
+          "farfield_matches": 97
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0112",
+          "nearfield_utterances": 80,
+          "farfield_matches": 75
+        }
+      ]
+    },
+    {
+      "session": "011",
+      "speakers": [
+        "P0247",
+        "P0248"
+      ],
+      "nearfield_channels": {
+        "P0247": "DA01",
+        "P0248": "DA03"
+      },
+      "duration_seconds": 473.888,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0247",
+          "nearfield_utterances": 89,
+          "farfield_matches": 89
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0248",
+          "nearfield_utterances": 84,
+          "farfield_matches": 84
+        }
+      ]
+    },
+    {
+      "session": "012",
+      "speakers": [
+        "P0247",
+        "P0248"
+      ],
+      "nearfield_channels": {
+        "P0248": "DA03",
+        "P0247": "DA04"
+      },
+      "duration_seconds": 973.13,
+      "label_crosscheck": [
+        {
+          "channel": "DA03",
+          "speaker": "P0248",
+          "nearfield_utterances": 118,
+          "farfield_matches": 112
+        },
+        {
+          "channel": "DA04",
+          "speaker": "P0247",
+          "nearfield_utterances": 100,
+          "farfield_matches": 90
+        }
+      ]
+    },
+    {
+      "session": "013",
+      "speakers": [
+        "P0247",
+        "P0248"
+      ],
+      "nearfield_channels": {
+        "P0247": "DA01",
+        "P0248": "DA03"
+      },
+      "duration_seconds": 717.125375,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0247",
+          "nearfield_utterances": 86,
+          "farfield_matches": 86
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0248",
+          "nearfield_utterances": 98,
+          "farfield_matches": 98
+        }
+      ]
+    },
+    {
+      "session": "014",
+      "speakers": [
+        "P0181",
+        "P0182"
+      ],
+      "nearfield_channels": {
+        "P0181": "DA01",
+        "P0182": "DA03"
+      },
+      "duration_seconds": 721.709,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0181",
+          "nearfield_utterances": 106,
+          "farfield_matches": 106
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0182",
+          "nearfield_utterances": 130,
+          "farfield_matches": 130
+        }
+      ]
+    },
+    {
+      "session": "015",
+      "speakers": [
+        "P0111",
+        "P0112"
+      ],
+      "nearfield_channels": {
+        "P0111": "DA01",
+        "P0112": "DA03"
+      },
+      "duration_seconds": 745.383375,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0111",
+          "nearfield_utterances": 196,
+          "farfield_matches": 196
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0112",
+          "nearfield_utterances": 130,
+          "farfield_matches": 130
+        }
+      ]
+    },
+    {
+      "session": "016",
+      "speakers": [
+        "P0181",
+        "P0182"
+      ],
+      "nearfield_channels": {
+        "P0181": "DA01",
+        "P0182": "DA03"
+      },
+      "duration_seconds": 683.7,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0181",
+          "nearfield_utterances": 89,
+          "farfield_matches": 89
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0182",
+          "nearfield_utterances": 118,
+          "farfield_matches": 118
+        }
+      ]
+    },
+    {
+      "session": "017",
+      "speakers": [
+        "P0111",
+        "P0112"
+      ],
+      "nearfield_channels": {
+        "P0111": "DA02",
+        "P0112": "DA03"
+      },
+      "duration_seconds": 793.0686875,
+      "label_crosscheck": [
+        {
+          "channel": "DA02",
+          "speaker": "P0111",
+          "nearfield_utterances": 106,
+          "farfield_matches": 103
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0112",
+          "nearfield_utterances": 115,
+          "farfield_matches": 111
+        }
+      ]
+    },
+    {
+      "session": "018",
+      "speakers": [
+        "P0247",
+        "P0248"
+      ],
+      "nearfield_channels": {
+        "P0247": "DA01",
+        "P0248": "DA03"
+      },
+      "duration_seconds": 756.635375,
+      "label_crosscheck": [
+        {
+          "channel": "DA01",
+          "speaker": "P0247",
+          "nearfield_utterances": 133,
+          "farfield_matches": 133
+        },
+        {
+          "channel": "DA03",
+          "speaker": "P0248",
+          "nearfield_utterances": 173,
+          "farfield_matches": 173
+        }
+      ]
+    }
+  ],
+  "session_count": 18,
+  "unique_speakers": [
+    "P0111",
+    "P0112",
+    "P0181",
+    "P0182",
+    "P0247",
+    "P0248"
+  ],
+  "unique_farfield_seconds": 14141.6445625
+}

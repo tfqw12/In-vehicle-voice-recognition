@@ -1,0 +1,84 @@
+.venv/
+models/
+upstream/
+__pycache__/
+*.pyc
+artifacts/
+
+# Generated experiment outputs. Only the reviewed, text-free public benchmark results are tracked.
+/results/*
+!/results/public/
+/results/public/*
+!/results/public/target_speaker_v1/
+!/results/public/target_speaker_v1/**
+
+# User recordings, downloaded corpora, and generated mixtures.
+*.mp3
+*.wav
+data/*.tar.gz
+data/*.tar.gz.parts/
+data/fleurs_parts/
+.runtime/
+
+# Retrieved raw speech labels and temporary remote archive metadata.
+data/aishell5_dev_pilot/raw/
+results/triton/next_stage_sources/
+
+# Local car-speech evaluation crops and original labels.
+data/aishell5_car_eval_*/
+
+# Generated licensed near-field speech crops for local driver-target evaluation.
+results/triton/car_driver_target_20261224/nearfield_crops/
+
+# Local datasets, recordings, generated speech and inference caches.
+/Dev.tar.gz
+/data/
+/results/local/
+/results/triton/
+/research/
+/.runtime_inventory.py
+*.tar.gz
+*.zip
+*.pt
+*.safetensors
+*.npz
+*.TextGrid
+*.log
+.env
+.env.*
+*.pem
+*.key
+# Publish only the reviewed release snapshot created by the release utility.
+
+# Legacy exploratory notes and scripts outside the target-speaker benchmark release.
+/CAR_ASR_RESULTS.md
+/CHUNKING_AND_CAR_ASR.md
+/CUSTOM_AUDIO.md
+/DEPLOYMENT.md
+/DEPLOYMENT_RESULTS.md
+/ENGLISH_AND_CONTEXT.md
+/EXPERIMENT_PLAN.md
+/LOCAL_EXPERIMENTS_200_TRITON.md
+/MUSIC_ROBUSTNESS.md
+/RESULTS.md
+/SIR5_CONTEXT_AND_CORPUS.md
+/SPEECH_INTERFERENCE.md
+/run_bilingual.ps1
+/run_deployment.ps1
+/run_experiments.ps1
+/scripts/*.py
+/scripts/*.html
+!/scripts/evaluate.py
+!/scripts/prepare_aishell5_car.py
+!/scripts/compare_audio.py
+!/scripts/prepare_bilingual.py
+!/scripts/score_extended.py
+!/scripts/run_target_benchmark.sh
+!/scripts/setup_target_benchmark.sh
+!/scripts/target_benchmark/
+!/scripts/target_benchmark/**
+/tests/*.py
+!/tests/test_metrics.py
+!/tests/test_target_benchmark.py
+!/tests/test_target_benchmark_release.py
+/scripts/target_benchmark/__pycache__/

@@ -1,0 +1,139 @@
+{
+  "config_sha256": "397f82b95ca9d120b8e13c583469415ea2ae6257203269bb7e269db651a39c92",
+  "protocol_sha256": "137937deeba8e5cd797c38e55bfe9b1241d8f05b0a085c5898ca92cd9c5baae3",
+  "model_sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5",
+  "methods": {
+    "speaker_gate": {
+      "selected": 0.0,
+      "selection_metric": "development window positive-class F1",
+      "candidates": [
+        {
+          "threshold": 0.0,
+          "f1": 0.7318840579710145
+        },
+        {
+          "threshold": 0.1,
+          "f1": 0.7195467422096318
+        },
+        {
+          "threshold": 0.2,
+          "f1": 0.6994727592267135
+        },
+        {
+          "threshold": 0.3,
+          "f1": 0.5995717344753747
+        },
+        {
+          "threshold": 0.4,
+          "f1": 0.4213197969543147
+        },
+        {
+          "threshold": 0.5,
+          "f1": 0.17857142857142858
+        },
+        {
+          "threshold": 0.6,
+          "f1": 0.012987012987012988
+        },
+        {
+          "threshold": 0.7,
+          "f1": 0.0
+        },
+        {
+          "threshold": 0.8,
+          "f1": 0.0
+        }
+      ],
+      "examples": 546
+    },
+    "target_vad": {
+      "selected": 0.1,
+      "selection_metric": "development window positive-class F1",
+      "candidates": [
+        {
+          "threshold": 0.0,
+          "f1": 0.7497683039851715
+        },
+        {
+          "threshold": 0.1,
+          "f1": 0.7629553617239611
+        },
+        {
+          "threshold": 0.2,
+          "f1": 0.7453337551407783
+        },
+        {
+          "threshold": 0.3,
+          "f1": 0.6186708860759493
+        },
+        {
+          "threshold": 0.4,
+          "f1": 0.39007782101167315
+        },
+        {
+          "threshold": 0.5,
+          "f1": 0.11818703384968446
+        },
+        {
+          "threshold": 0.6,
+          "f1": 0.00850546780072904
+        },
+        {
+          "threshold": 0.7,
+          "f1": 0.0
+        },
+        {
+          "threshold": 0.8,
+          "f1": 0.0
+        }
+      ],
+      "examples": 2774
+    },
+    "wesep_verify": {
+      "selected": 0.1,
+      "selection_metric": "development window positive-class F1",
+      "candidates": [
+        {
+          "threshold": 0.0,
+          "f1": 0.8081116441343218
+        },
+        {
+          "threshold": 0.1,
+          "f1": 0.810365705982078
+        },
+        {
+          "threshold": 0.2,
+          "f1": 0.7700751010976314
+        },
+        {
+          "threshold": 0.3,
+          "f1": 0.6390041493775933
+        },
+        {
+          "threshold": 0.4,
+          "f1": 0.39112227805695143
+        },
+        {
+          "threshold": 0.5,
+          "f1": 0.12174766813942071
+        },
+        {
+          "threshold": 0.6,
+          "f1": 0.008328995314940135
+        },
+        {
+          "threshold": 0.7,
+          "f1": 0.0
+        },
+        {
+          "threshold": 0.8,
+          "f1": 0.0
+        }
+      ],
+      "examples": 2859
+    }
+  },
+  "fit_split": "development",
+  "interpretation": "Simple cosine threshold selection. No probability calibration or model training.",
+  "metadata_correction": "Removed zero-length enrollment provenance spans. Waveforms, labels, splits and selected thresholds unchanged."
+}

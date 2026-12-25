@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and the upstream models and dataset when using the benchmark."
+title: "Reproducible In-Car Target-Speaker ASR Baselines"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: Apache-2.0
+authors:
+  - name: "Target-Speaker Benchmark Contributors"
