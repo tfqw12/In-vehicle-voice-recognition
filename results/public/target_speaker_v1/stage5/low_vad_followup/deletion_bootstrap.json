@@ -1,0 +1,642 @@
+[
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "all",
+    "seed": 42,
+    "clusters": 12,
+    "difference": -0.12236084452975048,
+    "ci95": [
+      -0.15550932008310395,
+      -0.09269048282814268
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "all",
+    "seed": 123,
+    "clusters": 12,
+    "difference": -0.12236084452975048,
+    "ci95": [
+      -0.1568264486119949,
+      -0.09218405818133339
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "all",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": -0.12236084452975048,
+    "ci95": [
+      -0.15847399758328418,
+      -0.0918993458435994
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "all",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": -0.12236084452975048,
+    "ci95": [
+      -0.1574240675054444,
+      -0.09221921861151137
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "all",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": -0.12236084452975048,
+    "ci95": [
+      -0.15671268115043785,
+      -0.09343113654820809
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "short_le_1s",
+    "seed": 42,
+    "clusters": 12,
+    "difference": -0.14942528735632185,
+    "ci95": [
+      -0.24000686498855833,
+      -0.05615269136719611
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "short_le_1s",
+    "seed": 123,
+    "clusters": 12,
+    "difference": -0.14942528735632185,
+    "ci95": [
+      -0.24378775764036958,
+      -0.05687473016349752
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "short_le_1s",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": -0.14942528735632185,
+    "ci95": [
+      -0.24505140103146805,
+      -0.05446877267031593
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "short_le_1s",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": -0.14942528735632185,
+    "ci95": [
+      -0.24452238793911385,
+      -0.05863791423001951
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "short_le_1s",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": -0.14942528735632185,
+    "ci95": [
+      -0.24284415523397856,
+      -0.05752177047697136
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "energy_le_dev_q25",
+    "seed": 42,
+    "clusters": 11,
+    "difference": -0.11764705882352941,
+    "ci95": [
+      -0.24219341856060606,
+      0.016005405405405376
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "energy_le_dev_q25",
+    "seed": 123,
+    "clusters": 11,
+    "difference": -0.11764705882352941,
+    "ci95": [
+      -0.23894619686193605,
+      0.01132369761879991
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "energy_le_dev_q25",
+    "seed": 2026,
+    "clusters": 11,
+    "difference": -0.11764705882352941,
+    "ci95": [
+      -0.237451971266288,
+      0.012251275510204046
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "energy_le_dev_q25",
+    "seed": 3407,
+    "clusters": 11,
+    "difference": -0.11764705882352941,
+    "ci95": [
+      -0.23952095808383234,
+      0.009566613162118548
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "energy_le_dev_q25",
+    "seed": 7777,
+    "clusters": 11,
+    "difference": -0.11764705882352941,
+    "ci95": [
+      -0.24313372137845965,
+      0.012513586956521666
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 42,
+    "clusters": 12,
+    "difference": -0.15503875968992248,
+    "ci95": [
+      -0.23227387203242492,
+      -0.09243861000669185
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 123,
+    "clusters": 12,
+    "difference": -0.15503875968992248,
+    "ci95": [
+      -0.2360382394325873,
+      -0.09298763163876056
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": -0.15503875968992248,
+    "ci95": [
+      -0.2388617808900994,
+      -0.09362548345412479
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": -0.15503875968992248,
+    "ci95": [
+      -0.23625575152937747,
+      -0.09295584316711078
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": -0.15503875968992248,
+    "ci95": [
+      -0.23668582158267856,
+      -0.0962578866479724
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "all",
+    "seed": 42,
+    "clusters": 12,
+    "difference": -0.09524952015355087,
+    "ci95": [
+      -0.1296795369296749,
+      -0.061374110824842495
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "all",
+    "seed": 123,
+    "clusters": 12,
+    "difference": -0.09524952015355087,
+    "ci95": [
+      -0.13079197338682594,
+      -0.060414712404113065
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "all",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": -0.09524952015355087,
+    "ci95": [
+      -0.13315809282617772,
+      -0.06068710601601763
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "all",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": -0.09524952015355087,
+    "ci95": [
+      -0.13163478030225437,
+      -0.061564459703557214
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "all",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": -0.09524952015355087,
+    "ci95": [
+      -0.13056277303346217,
+      -0.06363517471620501
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "short_le_1s",
+    "seed": 42,
+    "clusters": 12,
+    "difference": -0.05459770114942529,
+    "ci95": [
+      -0.1752762886597938,
+      0.04851200458382244
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "short_le_1s",
+    "seed": 123,
+    "clusters": 12,
+    "difference": -0.05459770114942529,
+    "ci95": [
+      -0.17501488095238094,
+      0.04958864242672984
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "short_le_1s",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": -0.05459770114942529,
+    "ci95": [
+      -0.1783468887800098,
+      0.052635921486885506
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "short_le_1s",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": -0.05459770114942529,
+    "ci95": [
+      -0.1796896945224719,
+      0.050669841269841254
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "short_le_1s",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": -0.05459770114942529,
+    "ci95": [
+      -0.18303604181951577,
+      0.049851612735271875
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "energy_le_dev_q25",
+    "seed": 42,
+    "clusters": 11,
+    "difference": -0.08144796380090498,
+    "ci95": [
+      -0.2130581613508443,
+      0.07578671328671313
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "energy_le_dev_q25",
+    "seed": 123,
+    "clusters": 11,
+    "difference": -0.08144796380090498,
+    "ci95": [
+      -0.20580246913580247,
+      0.06767235886325983
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "energy_le_dev_q25",
+    "seed": 2026,
+    "clusters": 11,
+    "difference": -0.08144796380090498,
+    "ci95": [
+      -0.20521656835989086,
+      0.06944962686567162
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "energy_le_dev_q25",
+    "seed": 3407,
+    "clusters": 11,
+    "difference": -0.08144796380090498,
+    "ci95": [
+      -0.206549952482775,
+      0.07080432645034411
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "energy_le_dev_q25",
+    "seed": 7777,
+    "clusters": 11,
+    "difference": -0.08144796380090498,
+    "ci95": [
+      -0.2126720901126408,
+      0.06569944653886257
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 42,
+    "clusters": 12,
+    "difference": -0.12170542635658915,
+    "ci95": [
+      -0.19941159258387336,
+      -0.05724790987266463
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 123,
+    "clusters": 12,
+    "difference": -0.12170542635658915,
+    "ci95": [
+      -0.2006188201291481,
+      -0.053804009086902374
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": -0.12170542635658915,
+    "ci95": [
+      -0.20465151636925805,
+      -0.055617598269932844
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": -0.12170542635658915,
+    "ci95": [
+      -0.1995545515019263,
+      -0.053185548071680605
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "stratum": "overlap_boundary_le_300ms",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": -0.12170542635658915,
+    "ci95": [
+      -0.20284341011462262,
+      -0.0586083408247501
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original",
+    "metric": "D/reference difference"
+  }
+]

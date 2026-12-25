@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checks": {
+    "selection_provenance": true,
+    "selection_recomputed": true,
+    "development_coverage": true,
+    "evaluation_coverage": true,
+    "all_waveforms_recomputed": true,
+    "controls_exactly_reproduced": true,
+    "zero_guard_valid": true,
+    "hard_kept_samples_immutable": true,
+    "public_counts_recomputed": true,
+    "novel_evaluation_matches_selection": true
+  },
+  "task_counts": {
+    "development": 528,
+    "evaluation": 912
+  },
+  "new_evaluation_tasks": 0,
+  "development_predictions_sha256": "876482d19b9cc8d72b4d0e4e16fbd8e70fda3119e07d15b18c93c41d851e0856",
+  "evaluation_predictions_sha256": "e77cdccee61eae4e7965f285e2e94bb8a7b103847e369d07b4995fdd7225d6f3",
+  "selection_sha256": "da055eedc554315445c0a961f475c775173b273f0f2b06846c00ad4cf69b1aad"
+}

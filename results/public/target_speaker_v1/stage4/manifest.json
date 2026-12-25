@@ -4,7 +4,7 @@
     "configs/target_speaker_stage4.json": "6dc005ce29940be1b5d311d43654b1a3eac3dde84be98a97782bfd578af2251a",
     "configs/target_speaker_stage4_soft.json": "77e9a8ed11a698992fa9a93562d6b4568916b25225bb3760ef259b1c797f959b",
     "docs/STAGE4_PROTOCOL.md": "ef624168b5d443bf5012485fae12a9e65c5c6b73e05f98a9e2ec1776d4eb0ce3",
-    "docs/APPLIED_ACOUSTICS_CHECK.md": "a6b2b1a7f76bd6c7c416682108bba4cc229adcad4f2ea830e2888979b260f33f",
+    "docs/APPLIED_ACOUSTICS_CHECK.md": "6a589cfcdbb71a8fb92d729c90196fb2373f5915dacf30e23104c2e72ea7ded4",
     "scripts/run_target_stage4.sh": "faaa80795c1c34be43c1fe4f51b1c25db789fd03ba107695fbb584f2dcdc415a",
     "tests/test_target_benchmark_stage4.py": "5150a50b20f643b3b502153946e1918309beae493df67f5364ea4d60b8e913c4",
     "scripts/target_benchmark/stage4.py": "efc763b3e1e89b12ce58b41eee2124601bcb0828599a7dc1daba374aff6b3c28",

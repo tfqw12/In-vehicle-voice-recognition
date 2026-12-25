@@ -67,3 +67,14 @@ Six development-only soft-attenuation candidates followed this analysis. Uniform
 The paired runtime study used twelve session windows and batch one. The stronger hard gate had P50 2.361 seconds, P95 6.057 seconds, RTF 0.122, allocated peak about 4.61 GiB and reserved peak about 6.85 GiB. Disk read, uncached features, extraction, routing and ASR were included, with enrollment prepared separately. Existing local 8-GB hardware remains adequate for these experiments.
 
 These findings add a reproducible operating-point study and interpretable failure analysis. Submission validation should prioritize independent identities and acoustic conditions, upstream deletion, and a second extraction architecture. Author-guide access remains pending after repeated official-page HTTP 403 responses.
+
+
+## Stage 5 原始音频回退与删除机制
+
+本轮新增局部 VAD 岛声纹重算、有限支持修补、原始混合音频回退与低阈值 VAD 共四组开发筛选。候选扩展的顺序、负结果、选择规则及后续 S+D 与实际波形恢复约束均在配置和协议中保留。
+
+冻结后的主表、配对统计、短语音与低能量误差、局部波形恢复、目标缺席、注册失配和本机成本统一见 [第五阶段研究决策](STAGE5_DECISION.md)。无文本公开实验总表位于 `results/public/target_speaker_v1/stage5/experiment_table.csv`。
+
+本轮仍使用官方 AISHELL-5 Dev 内部划分，评测覆盖两个身份对，先前已多次查看。后续论文确认优先补充独立身份、独立环境或替代提取器。当前规则和局部特征实验沿用本机 8 GB 显卡，更多显存的租用决策随实际模型与测量成本重新评估。
+
+Applied Acoustics、Digital Signal Processing、Speech Communication 官方作者指南的重试和更正记录见 [指南访问记录](JOURNAL_AUTHOR_GUIDES.md)。具体投稿格式与费用继续等待官方正文核验。

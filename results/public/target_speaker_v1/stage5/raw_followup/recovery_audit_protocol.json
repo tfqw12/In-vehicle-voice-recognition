@@ -1,0 +1,5 @@
+{
+  "comparator": "hard_025",
+  "waveform_test": "Exact samples within annotated target utterance interval.",
+  "interpretation": "A full-window ASR text can change in a locally unchanged interval when other audio changes. Edit-alignment shifts can also move S and D between utterances. Recovery cohorts separate these effects from local nonzero-sample restoration."
+}

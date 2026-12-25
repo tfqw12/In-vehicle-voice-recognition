@@ -119,3 +119,15 @@ python scripts/target_benchmark/presence_gate.py
 ```bash
 PYTHON=python bash scripts/run_target_stage4.sh
 ```
+
+
+## 第五阶段的删除缓解与层级诊断
+
+新增局部 VAD 岛声纹重算、有限边缘与间隙恢复、原始混合音频回退，以及低 VAD 阈值对照。全部候选先在开发校准会话筛选，再冻结做适应性内部验证。已有方法和默认部署参数保留。
+
+- [实验协议](docs/STAGE5_PROTOCOL.md)
+- [结果与研究推进决策](docs/STAGE5_DECISION.md)
+- [实验总表](results/public/target_speaker_v1/stage5/experiment_table.csv)
+- [三期刊作者指南访问记录](docs/JOURNAL_AUTHOR_GUIDES.md)
+
+已有前三阶段与第四阶段本地依赖时，执行 `PYTHON=python bash scripts/run_target_stage5.sh`。公开结果提供逐任务无文本指标、短语音与低能量 S/D/I、波形恢复归因、目标缺席、注册失配、五种 bootstrap 种子、P50/P95 和显存表。所有语音、文本、声纹与模型缓存继续保存在本地忽略目录。

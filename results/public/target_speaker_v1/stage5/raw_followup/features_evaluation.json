@@ -1,0 +1,10 @@
+{
+  "phase": "evaluation",
+  "tasks": 456,
+  "fresh_tasks": 456,
+  "wall_seconds": 66.56557158299998,
+  "feature_signature": "779b45534c3c468838b0de09e400b00ac3c5131506ddae20b37de38ef38c7166",
+  "peak_allocated_mb": 6457.77783203125,
+  "peak_reserved_mb": 6482.0,
+  "gpu": "NVIDIA GeForce RTX 4060 Ti"
+}

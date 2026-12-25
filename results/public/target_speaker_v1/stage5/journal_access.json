@@ -1,0 +1,40 @@
+{
+  "checked_date": "2026-12-25",
+  "web_tool": "Returned no usable body or source text on repeated attempts.",
+  "http_attempts": [
+    {
+      "url": "https://www.sciencedirect.com/journal/applied-acoustics/publish/guide-for-authors",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.sciencedirect.com/journal/digital-signal-processing/publish/guide-for-authors",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.sciencedirect.com/journal/speech-communication/publish/guide-for-authors",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://legacyfileshare.elsevier.com/promis_misc/author-info-pack-0003-682X.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://legacyfileshare.elsevier.com/promis_misc/author-info-pack-1051-2004.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://legacyfileshare.elsevier.com/promis_misc/author-info-pack-0167-6393.pdf",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.elsevier.com/journals/digital-signal-processing/1051-2004/guide-for-authors",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "url": "https://www.elsevier.com/journals/speech-communication/0167-6393/guide-for-authors",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "verification_status": "Author-guide full text remains unverified.",
+  "correction": "A progress update prematurely reported successful retrieval with unsupported citations. That update and its journal-specific claims were withdrawn."
+}

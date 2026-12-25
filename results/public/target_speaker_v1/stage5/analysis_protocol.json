@@ -1,0 +1,9 @@
+{
+  "low_energy_dev_q25_relative_db": -4.748891631328949,
+  "attribution": "Text alignment assigns S/D/I to annotated utterances. No ASR word-time alignment. Empty-reference errors remain in full-window metrics.",
+  "gain": "Output and saved unverified extraction share gain. Retention on target-only intervals is a waveform-preservation diagnostic including residual crosstalk.",
+  "sir": "Mixture target-only versus competitor-only energy proxy using frozen dev edges. Delay and mixture-channel calibrated overlap SIR remains separate.",
+  "sample_activity": "Restored seconds accumulate across target tasks, including different target identities on shared recordings.",
+  "scope": "Adaptive follow-up after Stage-4 internal inspection. Development calibration alone selects candidates. Fresh independent confirmation pending.",
+  "selection": null
+}

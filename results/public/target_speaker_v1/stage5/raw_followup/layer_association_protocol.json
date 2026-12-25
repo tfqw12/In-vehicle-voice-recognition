@@ -1,0 +1,13 @@
+{
+  "identity_threshold": 0.3,
+  "coverage_threshold": 0.1,
+  "order": [
+    "raw VAD support",
+    "local raw identity-approved support",
+    "verified parent zero",
+    "output zero",
+    "nonzero output"
+  ],
+  "interpretation": "Hierarchical association using annotation intervals. Deletions use utterance text alignment. Categories locate inspection priorities and share context with competitor speech.",
+  "gains": "Raw fallback peak match preserves relative raw amplitude. Parent and raw mixture are distinct sources."
+}

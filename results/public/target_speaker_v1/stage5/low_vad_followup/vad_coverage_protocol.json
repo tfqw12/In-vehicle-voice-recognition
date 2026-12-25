@@ -1,0 +1,6 @@
+{
+  "scope": "Development calibration, same-session enrollment only.",
+  "identity_cosine": 0.3,
+  "settings": "Default .5 uses 150ms minimum speech and 150ms minimum silence. Lower thresholds use 80ms and 100ms. Padding remains 80ms.",
+  "interpretation": "Joint VAD proposal sensitivity. Overlapping target and competitor speech can contribute to coverage."
+}

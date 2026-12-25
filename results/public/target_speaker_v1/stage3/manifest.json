@@ -3,7 +3,7 @@
   "sources": {
     "configs/target_speaker_stage3.json": "2f22f8aef1df3f05f74d6e76e8bbeabf492138bf1908a09297aa8cff7dc7de73",
     "docs/STAGE3_PROTOCOL.md": "6a4f335581417ded1bc7f803d63d83ac82ccfca558cd954084d633376c6dcc4d",
-    "docs/MANUSCRIPT_EVIDENCE.md": "056633646653b5b4f1d8c2b4bad84c911f050e94d7f237e7c1e3cd7962dd10ad",
+    "docs/MANUSCRIPT_EVIDENCE.md": "93cb7cf5fb1e4d4368073371127d8b778adc6b5cf829e5802e67d3e3afe585b8",
     "scripts/run_target_stage3.sh": "8659afcabc4172af43442c529cb4c8ffeeb54332adda75aa678ae4ff08916a71",
     "scripts/target_benchmark/stage2.py": "3e0b727ce0274f56a7aad852a823a6e6d6ce91d6a0a5827ec1608f36dde5fb9d",
     "scripts/target_benchmark/stage3.py": "e0b9168096e2a651c512cf8c899421cad4026decb3818fd06b782dedc7b387f8",

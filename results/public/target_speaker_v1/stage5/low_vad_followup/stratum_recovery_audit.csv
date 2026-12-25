@@ -1,0 +1,12 @@
+phase,method,stratum,cohort,utterances,reference_units,delta_deletions,delta_substitutions,delta_s_plus_d,restored_seconds,zero_utterances_recovered
+development,vad15_all_30,all,local_waveform_recovered,52,1463,-244,119,-125,81.2218125,9
+development,vad15_all_30,all,local_waveform_unchanged,82,727,-24,22,-2,0.0,0
+development,vad15_all_30,low_energy,local_waveform_recovered,4,53,-26,26,0,5.7269375,3
+development,vad15_all_30,low_energy,local_waveform_unchanged,33,250,-3,2,-1,0.0,0
+development,vad15_all_30,short_le_1s,local_waveform_unchanged,26,68,-8,8,0,0.0,0
+evaluation,vad15_all_30,all,local_waveform_recovered,361,6297,-899,187,-712,295.6936875,64
+evaluation,vad15_all_30,all,local_waveform_unchanged,280,2039,-121,98,-23,0.0,0
+evaluation,vad15_all_30,low_energy,local_waveform_recovered,13,107,-25,-1,-26,11.3079375,7
+evaluation,vad15_all_30,low_energy,local_waveform_unchanged,34,114,-1,3,2,0.0,0
+evaluation,vad15_all_30,short_le_1s,local_waveform_recovered,36,100,-35,13,-22,12.3053125,16
+evaluation,vad15_all_30,short_le_1s,local_waveform_unchanged,103,248,-17,18,1,0.0,0

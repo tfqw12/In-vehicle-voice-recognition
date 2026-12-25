@@ -1,0 +1,145 @@
+{
+  "rescue": "raw_all_03",
+  "evaluate_variants": [
+    "cosine_original",
+    "hard_025",
+    "raw_all_03"
+  ],
+  "trials": [
+    {
+      "method": "cosine_original",
+      "eligible": false,
+      "checks": {
+        "total_d": true,
+        "short_d": true,
+        "low_d": true,
+        "stratum_improvement": true,
+        "cer": false,
+        "absent": true,
+        "silence": true
+      },
+      "objective": 0.6772831050228311,
+      "preserves_original_deletions": true
+    },
+    {
+      "method": "hard_025",
+      "eligible": false,
+      "checks": {
+        "total_d": false,
+        "short_d": true,
+        "low_d": true,
+        "stratum_improvement": false,
+        "cer": true,
+        "absent": true,
+        "silence": true
+      },
+      "objective": 0.6676940639269406,
+      "preserves_original_deletions": false
+    },
+    {
+      "method": "raw_short_02",
+      "eligible": false,
+      "checks": {
+        "total_d": true,
+        "short_d": true,
+        "low_d": false,
+        "stratum_improvement": false,
+        "cer": true,
+        "absent": true,
+        "silence": true
+      },
+      "objective": 0.6649543378995434,
+      "preserves_original_deletions": false
+    },
+    {
+      "method": "raw_short_03",
+      "eligible": false,
+      "checks": {
+        "total_d": true,
+        "short_d": true,
+        "low_d": true,
+        "stratum_improvement": false,
+        "cer": true,
+        "absent": true,
+        "silence": true
+      },
+      "objective": 0.6676940639269406,
+      "preserves_original_deletions": false
+    },
+    {
+      "method": "raw_all_02",
+      "eligible": false,
+      "checks": {
+        "total_d": true,
+        "short_d": true,
+        "low_d": true,
+        "stratum_improvement": true,
+        "cer": false,
+        "absent": false,
+        "silence": true
+      },
+      "objective": 0.7042808219178082,
+      "preserves_original_deletions": true
+    },
+    {
+      "method": "raw_all_03",
+      "eligible": true,
+      "checks": {
+        "total_d": true,
+        "short_d": true,
+        "low_d": true,
+        "stratum_improvement": true,
+        "cer": true,
+        "absent": true,
+        "silence": true
+      },
+      "objective": 0.6658675799086757,
+      "preserves_original_deletions": false
+    },
+    {
+      "method": "raw_missing_short_02",
+      "eligible": false,
+      "checks": {
+        "total_d": true,
+        "short_d": false,
+        "low_d": false,
+        "stratum_improvement": false,
+        "cer": true,
+        "absent": true,
+        "silence": true
+      },
+      "objective": 0.6649543378995434,
+      "preserves_original_deletions": false
+    },
+    {
+      "method": "raw_missing_all_02",
+      "eligible": false,
+      "checks": {
+        "total_d": true,
+        "short_d": true,
+        "low_d": true,
+        "stratum_improvement": true,
+        "cer": false,
+        "absent": true,
+        "silence": true
+      },
+      "objective": 0.6836757990867579,
+      "preserves_original_deletions": false
+    }
+  ],
+  "provenance": {
+    "config_sha256": "bb232c7500cafc678b2c8d1021fddfce13d9e438b2b29dcabf0ac5699af82591",
+    "dataset_signature": "36251824aac8d905c809818f6a1d42d69d530d8ebf292de42e24a4221a6a0ee9",
+    "frames_sha256": "8f87b5545314ddd9f5dacad5cff56b7d5197820c8f17198bd3e7cf955db8dc72",
+    "source_sha256": "efc763b3e1e89b12ce58b41eee2124601bcb0828599a7dc1daba374aff6b3c28",
+    "routing_dependencies_sha256": {
+      "stage3.py": "e0b9168096e2a651c512cf8c899421cad4026decb3818fd06b782dedc7b387f8",
+      "stage1_analysis.py": "c9074cf0a8642322695823a1a0772ea8995482f87027ca392700864eb3633730",
+      "protocol.py": "d159e2b6f12853ef6dd7380f62b5b1c0dbfc35819e004e73705a79d4a4d97c10"
+    },
+    "parent_tasks_sha256": "2d81cd439eabacac443a20200464aa8446532d2466ddac4549616cd7fde4b983",
+    "parent_thresholds_sha256": "8eb329ce766ddfa8e9f2092de6a6cf50d3679af769bb677e52060b69ec0db7ed"
+  },
+  "feature_signature": "779b45534c3c468838b0de09e400b00ac3c5131506ddae20b37de38ef38c7166",
+  "scope": "Adaptive development-only raw-mixture fallback after extracted-VAD rescue failed short/low-energy constraints. Selected rule alone may receive internal evaluation."
+}

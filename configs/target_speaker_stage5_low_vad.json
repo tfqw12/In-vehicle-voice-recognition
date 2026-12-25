@@ -1,0 +1,113 @@
+{
+  "version": "stage5_low_vad_followup_v1",
+  "base_config": "configs/target_speaker_v1.json",
+  "stage2_config": "configs/target_speaker_stage2.json",
+  "stage3_config": "configs/target_speaker_stage3.json",
+  "local_dir": "results/local/target_speaker_v1/stage5/low_vad_followup",
+  "public_dir": "results/public/target_speaker_v1/stage5/low_vad_followup",
+  "calibration_sessions": [
+    "002",
+    "012",
+    "013"
+  ],
+  "bootstrap_seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+  ],
+  "anchor_cosine": 0.3,
+  "active_fraction": 0.05,
+  "maximum_island_seconds": 1.5,
+  "nearby_anchor_seconds": 0.75,
+  "low_energy_drop_db": 6.0,
+  "selection": {
+    "cer_allowance": 0.005,
+    "absent_allowance": 0.05,
+    "absent_weight": 0.05,
+    "silence_weight": 0.01,
+    "baseline": "hard_025",
+    "require_total_deletion_reduction": true,
+    "require_short_or_low_improvement": true,
+    "require_stratum_s_plus_d_reduction": true,
+    "require_actual_short_or_low_recovery": true
+  },
+  "scope": "Development-adaptive VAD sensitivity follow-up. Proposed after waveform audit found deletion-to-substitution shifts without low-energy signal recovery.",
+  "island_max_seconds": 3.0,
+  "minimum_embedding_seconds": 0.4,
+  "short_island_seconds": 1.5,
+  "raw_min_cosine": 0.1,
+  "control_config": "configs/target_speaker_stage4.json",
+  "variants": [
+    {
+      "name": "cosine_original",
+      "scope": "control",
+      "threshold": 0.2,
+      "source": "parent"
+    },
+    {
+      "name": "hard_025",
+      "scope": "control",
+      "threshold": 0.25,
+      "source": "parent"
+    },
+    {
+      "name": "vad25_all_20",
+      "scope": "all",
+      "threshold": 0.2,
+      "missing_only": false,
+      "vad_threshold": 0.25,
+      "gain": "peak_match"
+    },
+    {
+      "name": "vad25_all_30",
+      "scope": "all",
+      "threshold": 0.3,
+      "missing_only": false,
+      "vad_threshold": 0.25,
+      "gain": "peak_match"
+    },
+    {
+      "name": "vad25_short_20",
+      "scope": "short",
+      "threshold": 0.2,
+      "missing_only": false,
+      "vad_threshold": 0.25,
+      "gain": "peak_match"
+    },
+    {
+      "name": "vad15_all_20",
+      "scope": "all",
+      "threshold": 0.2,
+      "missing_only": false,
+      "vad_threshold": 0.15,
+      "gain": "peak_match"
+    },
+    {
+      "name": "vad15_all_30",
+      "scope": "all",
+      "threshold": 0.3,
+      "missing_only": false,
+      "vad_threshold": 0.15,
+      "gain": "peak_match"
+    },
+    {
+      "name": "vad15_short_20",
+      "scope": "short",
+      "threshold": 0.2,
+      "missing_only": false,
+      "vad_threshold": 0.15,
+      "gain": "peak_match"
+    }
+  ],
+  "feature_origin_config": "configs/target_speaker_stage5.json",
+  "maximum_extracted_vad_fraction": 0.1,
+  "vad_thresholds": [
+    0.25,
+    0.15
+  ],
+  "min_speech_duration_ms": 80,
+  "min_silence_duration_ms": 100,
+  "speech_pad_ms": 80
+}

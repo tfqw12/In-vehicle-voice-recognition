@@ -1,0 +1,48 @@
+{
+  "stop_new_candidate_search": true,
+  "start_manuscript_structure": true,
+  "independent_confirmation_pending": true,
+  "rent_larger_gpu_now": false,
+  "reason": "Development-selected raw fallback improves adaptive internal CER and short/low-energy deletion. Local memory measured below the installed 8GiB capacity. Freeze methods and prioritize independent validation plus paper evidence.",
+  "scope": "Official AISHELL-5 Dev internal subsets. Two evaluation speaker pairs. Repeated inspection and sequential development expansion disclosed.",
+  "bootstrap": [
+    {
+      "method": "raw_all_03",
+      "all_five_cer_intervals_negative": true,
+      "seed42": {
+        "method": "raw_all_03",
+        "baseline": "hard_025",
+        "seed": 42,
+        "clusters": 12,
+        "difference": -0.03262955854126679,
+        "ci95": [
+          -0.053995790940021035,
+          -0.013088412331079425
+        ],
+        "replicates": 2000,
+        "unit": "session",
+        "direction": "raw_all_03 minus hard_025"
+      }
+    },
+    {
+      "method": "vad15_all_30",
+      "all_five_cer_intervals_negative": false,
+      "seed42": {
+        "method": "vad15_all_30",
+        "baseline": "hard_025",
+        "seed": 42,
+        "clusters": 12,
+        "difference": -0.014875239923224568,
+        "ci95": [
+          -0.040271613595116315,
+          0.009289887318116941
+        ],
+        "replicates": 2000,
+        "unit": "session",
+        "direction": "vad15_all_30 minus hard_025"
+      }
+    }
+  ],
+  "default_parameters_changed": false,
+  "author_guides": "Official full text remains unverified after 403 and empty-body retries."
+}

@@ -1,0 +1,133 @@
+{
+  "provenance": {
+    "config_sha256": "5324ce8ce41fb52f6d48f4ebbd92daff870d8e9faf0258ae562adae0c5cf19ef",
+    "dataset_signature": "36251824aac8d905c809818f6a1d42d69d530d8ebf292de42e24a4221a6a0ee9",
+    "frames_sha256": "8f87b5545314ddd9f5dacad5cff56b7d5197820c8f17198bd3e7cf955db8dc72",
+    "source_sha256": "efc763b3e1e89b12ce58b41eee2124601bcb0828599a7dc1daba374aff6b3c28",
+    "routing_dependencies_sha256": {
+      "stage3.py": "e0b9168096e2a651c512cf8c899421cad4026decb3818fd06b782dedc7b387f8",
+      "stage1_analysis.py": "c9074cf0a8642322695823a1a0772ea8995482f87027ca392700864eb3633730",
+      "protocol.py": "d159e2b6f12853ef6dd7380f62b5b1c0dbfc35819e004e73705a79d4a4d97c10"
+    },
+    "parent_tasks_sha256": "2d81cd439eabacac443a20200464aa8446532d2466ddac4549616cd7fde4b983",
+    "parent_thresholds_sha256": "8eb329ce766ddfa8e9f2092de6a6cf50d3679af769bb677e52060b69ec0db7ed"
+  },
+  "feature_signature": "31c35cb2f00b4c1e147b56d4b3e7cfc26954860b6bded8c2a06454d8710a96f7",
+  "config": {
+    "version": "stage5_low_vad_followup_v1",
+    "base_config": "configs/target_speaker_v1.json",
+    "stage2_config": "configs/target_speaker_stage2.json",
+    "stage3_config": "configs/target_speaker_stage3.json",
+    "local_dir": "results/local/target_speaker_v1/stage5/low_vad_followup",
+    "public_dir": "results/public/target_speaker_v1/stage5/low_vad_followup",
+    "calibration_sessions": [
+      "002",
+      "012",
+      "013"
+    ],
+    "bootstrap_seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      7777
+    ],
+    "anchor_cosine": 0.3,
+    "active_fraction": 0.05,
+    "maximum_island_seconds": 1.5,
+    "nearby_anchor_seconds": 0.75,
+    "low_energy_drop_db": 6.0,
+    "selection": {
+      "cer_allowance": 0.005,
+      "absent_allowance": 0.05,
+      "absent_weight": 0.05,
+      "silence_weight": 0.01,
+      "baseline": "hard_025",
+      "require_total_deletion_reduction": true,
+      "require_short_or_low_improvement": true,
+      "require_stratum_s_plus_d_reduction": true,
+      "require_actual_short_or_low_recovery": true
+    },
+    "scope": "Development-adaptive VAD sensitivity follow-up. Proposed after waveform audit found deletion-to-substitution shifts without low-energy signal recovery.",
+    "island_max_seconds": 3.0,
+    "minimum_embedding_seconds": 0.4,
+    "short_island_seconds": 1.5,
+    "raw_min_cosine": 0.1,
+    "control_config": "configs/target_speaker_stage4.json",
+    "variants": [
+      {
+        "name": "cosine_original",
+        "scope": "control",
+        "threshold": 0.2,
+        "source": "parent"
+      },
+      {
+        "name": "hard_025",
+        "scope": "control",
+        "threshold": 0.25,
+        "source": "parent"
+      },
+      {
+        "name": "vad25_all_20",
+        "scope": "all",
+        "threshold": 0.2,
+        "missing_only": false,
+        "vad_threshold": 0.25,
+        "gain": "peak_match"
+      },
+      {
+        "name": "vad25_all_30",
+        "scope": "all",
+        "threshold": 0.3,
+        "missing_only": false,
+        "vad_threshold": 0.25,
+        "gain": "peak_match"
+      },
+      {
+        "name": "vad25_short_20",
+        "scope": "short",
+        "threshold": 0.2,
+        "missing_only": false,
+        "vad_threshold": 0.25,
+        "gain": "peak_match"
+      },
+      {
+        "name": "vad15_all_20",
+        "scope": "all",
+        "threshold": 0.2,
+        "missing_only": false,
+        "vad_threshold": 0.15,
+        "gain": "peak_match"
+      },
+      {
+        "name": "vad15_all_30",
+        "scope": "all",
+        "threshold": 0.3,
+        "missing_only": false,
+        "vad_threshold": 0.15,
+        "gain": "peak_match"
+      },
+      {
+        "name": "vad15_short_20",
+        "scope": "short",
+        "threshold": 0.2,
+        "missing_only": false,
+        "vad_threshold": 0.15,
+        "gain": "peak_match"
+      }
+    ],
+    "feature_origin_config": "configs/target_speaker_stage5.json",
+    "maximum_extracted_vad_fraction": 0.1,
+    "vad_thresholds": [
+      0.25,
+      0.15
+    ],
+    "min_speech_duration_ms": 80,
+    "min_silence_duration_ms": 100,
+    "speech_pad_ms": 80,
+    "low_vad_source_sha256": "e13f38c8f2dcdb37c09aea3ed8440151de13e8dc411cfe59346b63de9ef4dcfd",
+    "raw_router_sha256": "e7aec38571f3be1a19698df239ab9b98bed9dd4ab0664cefedf5861a4a3b13cc"
+  },
+  "history": "Proposed from development layer audit while earlier raw fallback internal inference was pending. Stratum S+D and actual restored target-interval samples added before any low-VAD ASR.",
+  "gain": "Raw peak-matched fallback. Existing hard-kept samples immutable. VAD thresholds .25/.15 and 80ms speech minimum jointly vary from the default proposal settings."
+}

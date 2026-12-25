@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "gpu": "NVIDIA GeForce RTX 4060 Ti",
+      "fresh_unique_inputs": 3,
+      "model_load_seconds": 7.707106874999994,
+      "run_wall_seconds": 7.515680795999998,
+      "peak_allocated_mb": 2400.63330078125,
+      "peak_reserved_mb": 2768.0
+    }
+  ],
+  "total_fresh_unique_inputs": 3,
+  "scope": "Feature preparation, batch-four ASR quality inference and fresh end-to-end timing are separate measurements."
+}

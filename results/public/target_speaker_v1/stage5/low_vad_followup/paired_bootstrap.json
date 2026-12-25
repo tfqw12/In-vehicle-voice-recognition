@@ -1,0 +1,142 @@
+[
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "seed": 42,
+    "clusters": 12,
+    "difference": -0.014875239923224568,
+    "ci95": [
+      -0.040271613595116315,
+      0.009289887318116941
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "seed": 123,
+    "clusters": 12,
+    "difference": -0.014875239923224568,
+    "ci95": [
+      -0.039659126499516244,
+      0.009233243349633005
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": -0.014875239923224568,
+    "ci95": [
+      -0.04004557368298024,
+      0.00913813916285075
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": -0.014875239923224568,
+    "ci95": [
+      -0.04009556545800589,
+      0.009606584781491472
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "hard_025",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": -0.014875239923224568,
+    "ci95": [
+      -0.03937846906873475,
+      0.009251241884925649
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus hard_025"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "seed": 42,
+    "clusters": 12,
+    "difference": -0.04630518234165067,
+    "ci95": [
+      -0.09403150159742207,
+      -0.002876735113870938
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "seed": 123,
+    "clusters": 12,
+    "difference": -0.04630518234165067,
+    "ci95": [
+      -0.0913706186122802,
+      -0.003711420620935862
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": -0.04630518234165067,
+    "ci95": [
+      -0.09116723316837116,
+      -0.0026976258039465364
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": -0.04630518234165067,
+    "ci95": [
+      -0.09036283977098838,
+      -0.004446683571552999
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original"
+  },
+  {
+    "method": "vad15_all_30",
+    "baseline": "cosine_original",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": -0.04630518234165067,
+    "ci95": [
+      -0.09140076763845406,
+      -0.002245305347394173
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "vad15_all_30 minus cosine_original"
+  }
+]
