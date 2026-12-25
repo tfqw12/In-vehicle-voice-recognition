@@ -4,3 +4,7 @@ Primary pair on official Eval1: hard_025 and raw_all_03, frozen at 862a1b1. Use 
 
 Additional exploratory screen: combine the hard, standard fallback and sensitive fallback waveforms using intersection, union and 200 ms edge extension. Use the same 66 calibration items. Shortlist only if CER strictly beats both fallbacks with no higher D, absent or silence output than standard fallback. No pilot substitution or automatic default change. Keep all negative results.
 Additional negative control, frozen before ASR. Use the lexicographically last 48 wav paths in the Mandarin FLEURS test archive. Cycle through the six Dev enrollments in sorted speaker order using each first session. Compare hard and standard fallback. Report nonempty output and characters per minute. The two corpora lack a common identity key. Treat absence as a proxy and keep these results separate from in-car validation.
+
+## Post-pilot short enrollment sensitivity
+
+The original pilot yielded just seven characters because P0128 required almost the entire session for six seconds of isolated enrollment. Preserve that result. With the same frozen methods, use one second of enrollment for both participants from the first 90 seconds. Apply the same window and absent-control sampling rules before the original pilot starts, retaining only whole annotated utterances. Keep this within-session follow-up separate from the original pilot, internal validation and any future confirmation set. No optimization, significance testing or method promotion from this analysis.
