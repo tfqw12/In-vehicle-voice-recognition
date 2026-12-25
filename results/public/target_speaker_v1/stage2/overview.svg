@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760">
+<rect width="1180" height="760" fill="#f7f8fb"/>
+<style>text{font-family:Arial,sans-serif;fill:#203147}.title{font-size:24px;font-weight:700}.sub{font-size:13px;fill:#627185}.axis{font-size:12px}</style>
+<text x="42" y="46" class="title">Local target-speaker routing study</text>
+<text x="42" y="72" class="sub">AISHELL-5 Dev internal speaker-disjoint evaluation • fixed primary seed 42</text>
+<rect x="26" y="96" width="1128" height="360" rx="12" fill="white"/>
+<text x="48" y="126" font-size="17" font-weight="700">Conversation character error rate</text>
+<line x1="78" x2="1118" y1="396.0" y2="396.0" stroke="#e9edf3"/>
+<text x="42" y="400.0" class="axis">0%</text>
+<line x1="78" x2="1118" y1="357.6666666666667" y2="357.6666666666667" stroke="#e9edf3"/>
+<text x="42" y="361.6666666666667" class="axis">20%</text>
+<line x1="78" x2="1118" y1="319.3333333333333" y2="319.3333333333333" stroke="#e9edf3"/>
+<text x="42" y="323.3333333333333" class="axis">40%</text>
+<line x1="78" x2="1118" y1="281.0" y2="281.0" stroke="#e9edf3"/>
+<text x="42" y="285.0" class="axis">60%</text>
+<line x1="78" x2="1118" y1="242.66666666666666" y2="242.66666666666666" stroke="#e9edf3"/>
+<text x="42" y="246.66666666666666" class="axis">80%</text>
+<line x1="78" x2="1118" y1="204.33333333333331" y2="204.33333333333331" stroke="#e9edf3"/>
+<text x="42" y="208.33333333333331" class="axis">100%</text>
+<line x1="78" x2="1118" y1="166.0" y2="166.0" stroke="#e9edf3"/>
+<text x="42" y="170.0" class="axis">120%</text>
+<rect x="98" y="237.8255229017739" width="36" height="158.1744770982261" rx="3" fill="#65758b"/>
+<text x="116" y="229.8255229017739" font-size="11" text-anchor="middle">82.5</text>
+<rect x="146" y="233.8166093019151" width="36" height="162.1833906980849" rx="3" fill="#aa8a51"/>
+<text x="164" y="225.8166093019151" font-size="11" text-anchor="middle">84.6</text>
+<rect x="194" y="225.59579913511607" width="36" height="170.40420086488393" rx="3" fill="#d48e35"/>
+<text x="212" y="217.59579913511607" font-size="11" text-anchor="middle">88.9</text>
+<rect x="242" y="237.8255229017739" width="36" height="158.1744770982261" rx="3" fill="#148b8b"/>
+<text x="260" y="229.8255229017739" font-size="11" text-anchor="middle">82.5</text>
+<rect x="290" y="194.2349307210308" width="36" height="201.7650692789692" rx="3" fill="#6e65b5"/>
+<text x="308" y="186.2349307210308" font-size="11" text-anchor="middle">105.3</text>
+<rect x="338" y="224.63163004147913" width="36" height="171.36836995852087" rx="3" fill="#c35d67"/>
+<text x="356" y="216.63163004147913" font-size="11" text-anchor="middle">89.4</text>
+<text x="238" y="425" font-size="13" text-anchor="middle">internal eval1</text>
+<rect x="448" y="302.37383929224245" width="36" height="93.62616070775756" rx="3" fill="#65758b"/>
+<text x="466" y="294.37383929224245" font-size="11" text-anchor="middle">48.8</text>
+<rect x="496" y="302.45792205893105" width="36" height="93.54207794106894" rx="3" fill="#aa8a51"/>
+<text x="514" y="294.45792205893105" font-size="11" text-anchor="middle">48.8</text>
+<rect x="544" y="254.40462089639541" width="36" height="141.59537910360459" rx="3" fill="#d48e35"/>
+<text x="562" y="246.40462089639541" font-size="11" text-anchor="middle">73.9</text>
+<rect x="592" y="302.37383929224245" width="36" height="93.62616070775756" rx="3" fill="#148b8b"/>
+<text x="610" y="294.37383929224245" font-size="11" text-anchor="middle">48.8</text>
+<rect x="640" y="284.96870658770194" width="36" height="111.03129341229803" rx="3" fill="#6e65b5"/>
+<text x="658" y="276.96870658770194" font-size="11" text-anchor="middle">57.9</text>
+<rect x="688" y="291.98961760620017" width="36" height="104.01038239379982" rx="3" fill="#c35d67"/>
+<text x="706" y="283.98961760620017" font-size="11" text-anchor="middle">54.3</text>
+<text x="588" y="425" font-size="13" text-anchor="middle">internal eval2</text>
+<rect x="798" y="273.1273192578375" width="36" height="122.87268074216252" rx="3" fill="#65758b"/>
+<text x="816" y="265.1273192578375" font-size="11" text-anchor="middle">64.1</text>
+<rect x="846" y="271.3568857965451" width="36" height="124.6431142034549" rx="3" fill="#aa8a51"/>
+<text x="864" y="263.3568857965451" font-size="11" text-anchor="middle">65.0</text>
+<rect x="894" y="241.35148752399232" width="36" height="154.64851247600768" rx="3" fill="#d48e35"/>
+<text x="912" y="233.35148752399232" font-size="11" text-anchor="middle">80.7</text>
+<rect x="942" y="273.1273192578375" width="36" height="122.87268074216252" rx="3" fill="#148b8b"/>
+<text x="960" y="265.1273192578375" font-size="11" text-anchor="middle">64.1</text>
+<rect x="990" y="243.857685540627" width="36" height="152.142314459373" rx="3" fill="#6e65b5"/>
+<text x="1008" y="235.857685540627" font-size="11" text-anchor="middle">79.4</text>
+<rect x="1038" y="261.4700495841331" width="36" height="134.52995041586692" rx="3" fill="#c35d67"/>
+<text x="1056" y="253.4700495841331" font-size="11" text-anchor="middle">70.2</text>
+<text x="938" y="425" font-size="13" text-anchor="middle">evaluation</text>
+<rect x="45" y="475" width="12" height="12" rx="2" fill="#65758b"/>
+<text x="65" y="486" font-size="12">WeSep + verify</text>
+<rect x="230" y="475" width="12" height="12" rx="2" fill="#aa8a51"/>
+<text x="250" y="486" font-size="12">Duration gate</text>
+<rect x="415" y="475" width="12" height="12" rx="2" fill="#d48e35"/>
+<text x="435" y="486" font-size="12">Gain VAD</text>
+<rect x="600" y="475" width="12" height="12" rx="2" fill="#148b8b"/>
+<text x="620" y="486" font-size="12">Window model</text>
+<rect x="785" y="475" width="12" height="12" rx="2" fill="#6e65b5"/>
+<text x="805" y="486" font-size="12">Activity mask</text>
+<rect x="970" y="475" width="12" height="12" rx="2" fill="#c35d67"/>
+<text x="990" y="486" font-size="12">Segment router</text>
+<rect x="26" y="512" width="1128" height="212" rx="12" fill="white"/>
+<text x="48" y="543" font-size="17" font-weight="700">Window presence calibration</text>
+<line x1="315" y1="694" x2="440" y2="569" stroke="#b9c3d2" stroke-dasharray="4 4"/>
+<path d="M 315 569 V 694 H 440" fill="none" stroke="#8c99ab"/>
+<circle cx="335.6819511950016" cy="694.0" r="3.5" fill="#148b8b"/>
+<circle cx="371.62932991981506" cy="631.5" r="3.5" fill="#148b8b"/>
+<circle cx="383.5510262846947" cy="619.0" r="3.5" fill="#148b8b"/>
+<circle cx="395.18749952316284" cy="610.6666666666666" r="3.5" fill="#148b8b"/>
+<circle cx="407.79463440179825" cy="606.5" r="3.5" fill="#148b8b"/>
+<circle cx="420.0567403435707" cy="582.8888888888889" r="3.5" fill="#148b8b"/>
+<circle cx="434.3709447979927" cy="569.0" r="3.5" fill="#148b8b"/>
+<polyline points="335.6819511950016,694.0 371.62932991981506,631.5 383.5510262846947,619.0 395.18749952316284,610.6666666666666 407.79463440179825,606.5 420.0567403435707,582.8888888888889 434.3709447979927,569.0" stroke="#148b8b" stroke-width="1.7" fill="none"/>
+<text x="377.5" y="714" font-size="12" text-anchor="middle">calibration</text>
+<line x1="595" y1="694" x2="720" y2="569" stroke="#b9c3d2" stroke-dasharray="4 4"/>
+<path d="M 595 569 V 694 H 720" fill="none" stroke="#8c99ab"/>
+<circle cx="615.6819530576468" cy="678.375" r="3.5" fill="#148b8b"/>
+<circle cx="653.1735223531723" cy="694.0" r="3.5" fill="#148b8b"/>
+<circle cx="662.2300904989243" cy="694.0" r="3.5" fill="#148b8b"/>
+<circle cx="677.2576433420181" cy="644.0" r="3.5" fill="#148b8b"/>
+<circle cx="688.6723574995995" cy="606.5" r="3.5" fill="#148b8b"/>
+<circle cx="701.60719871521" cy="604.7142857142857" r="3.5" fill="#148b8b"/>
+<circle cx="715.5339878797531" cy="570.984126984127" r="3.5" fill="#148b8b"/>
+<polyline points="615.6819530576468,678.375 653.1735223531723,694.0 662.2300904989243,694.0 677.2576433420181,644.0 688.6723574995995,606.5 701.60719871521,604.7142857142857 715.5339878797531,570.984126984127" stroke="#148b8b" stroke-width="1.7" fill="none"/>
+<text x="657.5" y="714" font-size="12" text-anchor="middle">internal eval1</text>
+<line x1="875" y1="694" x2="1000" y2="569" stroke="#b9c3d2" stroke-dasharray="4 4"/>
+<path d="M 875 569 V 694 H 1000" fill="none" stroke="#8c99ab"/>
+<circle cx="895.6819511950016" cy="694.0" r="3.5" fill="#148b8b"/>
+<circle cx="933.2413636147976" cy="694.0" r="3.5" fill="#148b8b"/>
+<circle cx="943.6938017606735" cy="681.5" r="3.5" fill="#148b8b"/>
+<circle cx="957.5637057423592" cy="665.1538461538462" r="3.5" fill="#148b8b"/>
+<circle cx="966.8888300657272" cy="604.7142857142857" r="3.5" fill="#148b8b"/>
+<circle cx="980.1641032099724" cy="569.0" r="3.5" fill="#148b8b"/>
+<circle cx="996.5648800134659" cy="569.0" r="3.5" fill="#148b8b"/>
+<polyline points="895.6819511950016,694.0 933.2413636147976,694.0 943.6938017606735,681.5 957.5637057423592,665.1538461538462 966.8888300657272,604.7142857142857 980.1641032099724,569.0 996.5648800134659,569.0" stroke="#148b8b" stroke-width="1.7" fill="none"/>
+<text x="937.5" y="714" font-size="12" text-anchor="middle">internal eval2</text>
+<text x="48" y="579" font-size="12">Predicted probability vs. observed presence</text>
+<text x="48" y="601" font-size="12">10 equal-width bins, nonempty bins shown</text>
+<text x="48" y="623" font-size="12">Diagonal indicates agreement</text>
+<text x="42" y="748" class="sub">Offline context • two evaluation speaker pairs • historical label-dependent gate result withdrawn</text>
+</svg>

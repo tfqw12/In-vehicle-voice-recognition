@@ -27,19 +27,22 @@ The 0 ms setting is retained as the frozen baseline. The 100 ms extension improv
 
 ## Gate routing
 
-The full-window route uses `wesep_verify` when retained target activity is at least 0.10 s and emits empty text otherwise. The segment-mask candidate uses the cached 2 s / 0.5 s target-VAD transcript under the same activity threshold. The uncertainty fallback margin selected on development is 0.05 s and falls back to `wesep` inside the band.
+Corrected on 2026-12-25. The previous 60.86% evaluation CER is withdrawn. Routing previously used an annotation-dependent retained fraction. It now uses the union duration of predicted target-VAD intervals.
 
 | route | development CER | evaluation CER |
 |---|---:|---:|
-| full_window_wesep_verify | 0.6891 | 0.6086 |
-| segment_mask_target_vad | 0.8311 | 0.7807 |
-| uncertain_fallback_margin_0.05 | 0.6874 | 0.6086 |
+| full_window_wesep_verify | 0.7040 | 0.6503 |
+| segment_mask_target_vad | 0.8464 | 0.8238 |
+| uncertain_fallback_margin_0.1 | 0.6943 | 0.6516 |
 
-The full-window route reduces evaluation CER from the un-gated `wesep_verify` value of about 0.6411 to 0.6086 while suppressing windows below the frozen activity threshold. The segment-mask candidate reaches 0.7807 on the same evaluation set. The fallback route matches full-window evaluation CER under this cache because few windows fall inside the selected uncertainty band.
+The corrected full-window gate reaches 65.03% evaluation CER. Its control-set behavior is reported in Stage 2. The fallback margin selected on development is 0.10 seconds.
 
 ## Timing and memory
 
 See `stage1_timing_memory.csv`. The existing batch-1 timing workload reports P50/P95 end-to-end latency and peak allocated/reserved memory for all six frontends. The largest peak allocated value is about 6.66 GiB for speaker-gated and target-VAD paths, which fits the current RTX 4060 Ti 8 GB setup.
+
+
+> Acoustic audit. Historical SI-SDR, SDR and segmental SNR use an unaligned nearfield proxy with channel mismatch. Historical extraction energy comparisons include peak normalization. Stage-2 routing attenuation uses the same-gain WeSep output as its parent and exclusive activity regions.
 
 ## Interpretation and limitations
 

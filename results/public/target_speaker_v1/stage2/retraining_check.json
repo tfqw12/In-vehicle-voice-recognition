@@ -1,0 +1,7 @@
+{
+  "frame_exactly_equal": false,
+  "window_exactly_equal": false,
+  "frame_max_absolute_difference": 0.0022774338722229004,
+  "window_max_absolute_difference": 0.006098031997680664,
+  "scope": "Previous versus current fixed-seed local model predictions after source audit."
+}

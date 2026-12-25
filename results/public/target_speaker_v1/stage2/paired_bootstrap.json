@@ -1,0 +1,562 @@
+[
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 42,
+    "clusters": 12,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0014949531001849769,
+      0.02396939364000044
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 123,
+    "clusters": 12,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.001740615810826373,
+      0.024609678733803996
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0015580618498192693,
+      0.024034101290658107
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0015644174314207897,
+      0.024184023138614275
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0012923667722895985,
+      0.024778128816823716
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 42,
+    "clusters": 2,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0004386926957666155,
+      0.020916070955785016
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 123,
+    "clusters": 2,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0004386926957666155,
+      0.020916070955785016
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 2026,
+    "clusters": 2,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0004386926957666155,
+      0.020916070955785016
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 3407,
+    "clusters": 2,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0004386926957666155,
+      0.020916070955785016
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "valid_simple_gate",
+    "baseline": "wesep_verify",
+    "seed": 7777,
+    "clusters": 2,
+    "difference": 0.00923704414587332,
+    "ci95": [
+      -0.0004386926957666155,
+      0.020916070955785016
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 42,
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 123,
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 42,
+    "clusters": 2,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 123,
+    "clusters": 2,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 2026,
+    "clusters": 2,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 3407,
+    "clusters": 2,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "calibrated_window",
+    "baseline": "wesep_verify",
+    "seed": 7777,
+    "clusters": 2,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 42,
+    "clusters": 12,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.10496133073249715,
+      0.20264004916910816
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 123,
+    "clusters": 12,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.10338484535535983,
+      0.20375629718290053
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.10588513932730803,
+      0.20455619227152072
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.10512105247708381,
+      0.20344369891029424
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.10562356829974838,
+      0.203473294704554
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 42,
+    "clusters": 2,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.0908093880236894,
+      0.22742917659518136
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 123,
+    "clusters": 2,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.0908093880236894,
+      0.22742917659518136
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 2026,
+    "clusters": 2,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.0908093880236894,
+      0.22742917659518136
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 3407,
+    "clusters": 2,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.0908093880236894,
+      0.22742917659518136
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_mlp",
+    "baseline": "wesep_verify",
+    "seed": 7777,
+    "clusters": 2,
+    "difference": 0.15271113243761997,
+    "ci95": [
+      0.0908093880236894,
+      0.22742917659518136
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 42,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.040072005461092,
+      0.0835300765347593
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 123,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.0394697790497019,
+      0.08321692196790392
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.04045709966488644,
+      0.08449394218254516
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.039806358725760535,
+      0.08317706045398139
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.04111489502778661,
+      0.08301505708463112
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 42,
+    "clusters": 2,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.05417854792717701,
+      0.06883770187979878
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 123,
+    "clusters": 2,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.05417854792717701,
+      0.06883770187979878
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 2026,
+    "clusters": 2,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.05417854792717701,
+      0.06883770187979878
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 3407,
+    "clusters": 2,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.05417854792717701,
+      0.06883770187979878
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "segment_router",
+    "baseline": "wesep_verify",
+    "seed": 7777,
+    "clusters": 2,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.05417854792717701,
+      0.06883770187979878
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  }
+]

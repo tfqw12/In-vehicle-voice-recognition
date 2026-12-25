@@ -82,3 +82,6 @@ results/triton/car_driver_target_20261224/nearfield_crops/
 !/tests/test_target_benchmark.py
 !/tests/test_target_benchmark_release.py
 /scripts/target_benchmark/__pycache__/
+
+!/tests/test_target_benchmark_stage2.py
+*.joblib

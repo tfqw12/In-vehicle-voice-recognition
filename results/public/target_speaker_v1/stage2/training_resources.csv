@@ -1,0 +1,7 @@
+model,fit_seconds,parameters,iterations
+cosine_logistic_seed42,0.017443788999997878,2,4
+no_speaker_mlp_seed42,0.5582736689999876,225,250
+conditioned_mlp_seed42,0.6838247689999974,225,250
+conditioned_mlp_seed43,0.5539866010000054,225,250
+conditioned_mlp_seed44,0.5670674259999942,225,250
+window_presence,0.007061718999992195,11,8

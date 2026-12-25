@@ -24,6 +24,16 @@
 
 目标参考统一来自映射后的原始近场 TextGrid。远场 TextGrid 的内容差异保存在清点记录中。该划分使用官方 Dev 内部子集，评测说话人覆盖两对独立交谈者。
 
+## 第二阶段与方法更正
+
+旧版 Stage-1 门控曾使用依赖标注的保留比例，原 60.86% CER 已撤回。修正后的简单门控为 65.03%，原 wesep_verify 基线为 64.11%。第二阶段推理采用音频特征与冻结概率，详细结果见 [中文实验解读](results/public/target_speaker_v1/stage2/analysis_zh.md) 和 [完整实验表](results/public/target_speaker_v1/stage2/report.md)。
+
+```bash
+python -m scripts.target_benchmark.stage2 all
+python -m scripts.target_benchmark.stage2_diagnostics
+python -m scripts.target_benchmark.stage2_timing --items 12
+```
+
 ## CPU 快速检查
 
 ```bash
@@ -76,7 +86,7 @@ python scripts/target_benchmark/presence_gate.py
 
 原有部署与探索记录继续保留在工作区。开源快照聚焦当前目标说话人基准。
 
-训练、多随机种子、车载词表更新、目标存在概率校准与大显存实验留待后续。
+第二阶段已加入 CPU 轻量活动模型、目标存在性校准、声纹条件片段路由及三个训练 seed 的概率指标对照。新路由的 ASR 使用固定主 seed 42，统计区间使用五个 bootstrap seed。实验协议见 [STAGE2_PROTOCOL.md](docs/STAGE2_PROTOCOL.md)，方法更正见 [STAGE2_CORRECTIONS.md](docs/STAGE2_CORRECTIONS.md)。车载词表更新、大模型训练和外部语料评测继续列入后续计划。
 
 ## 许可与引用
 

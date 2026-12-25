@@ -557,11 +557,11 @@
       "method": "full_window_wesep_verify",
       "n": 96,
       "reference_units": 4635,
-      "errors": 3194,
-      "substitutions": 755,
-      "deletions": 1836,
-      "insertions": 603,
-      "cer": 0.6891046386192017
+      "errors": 3263,
+      "substitutions": 832,
+      "deletions": 1740,
+      "insertions": 691,
+      "cer": 0.7039913700107875
     },
     {
       "family": "gate_route",
@@ -569,11 +569,11 @@
       "method": "segment_mask_target_vad",
       "n": 96,
       "reference_units": 4635,
-      "errors": 3852,
-      "substitutions": 1013,
-      "deletions": 1996,
-      "insertions": 843,
-      "cer": 0.8310679611650486
+      "errors": 3923,
+      "substitutions": 1106,
+      "deletions": 1892,
+      "insertions": 925,
+      "cer": 0.84638619201726
     },
     {
       "family": "gate_route",
@@ -581,11 +581,11 @@
       "method": "full_window_wesep_verify",
       "n": 192,
       "reference_units": 8336,
-      "errors": 5073,
-      "substitutions": 1505,
-      "deletions": 2292,
-      "insertions": 1276,
-      "cer": 0.6085652591170825
+      "errors": 5421,
+      "substitutions": 1568,
+      "deletions": 2150,
+      "insertions": 1703,
+      "cer": 0.6503119001919386
     },
     {
       "family": "gate_route",
@@ -593,35 +593,35 @@
       "method": "segment_mask_target_vad",
       "n": 192,
       "reference_units": 8336,
-      "errors": 6508,
-      "substitutions": 1934,
-      "deletions": 2210,
-      "insertions": 2364,
-      "cer": 0.7807101727447217
+      "errors": 6867,
+      "substitutions": 2029,
+      "deletions": 2108,
+      "insertions": 2730,
+      "cer": 0.8237763915547025
     },
     {
       "family": "gate_route",
       "subset": "development",
-      "method": "uncertain_fallback_margin_0.05",
+      "method": "uncertain_fallback_margin_0.1",
       "n": 96,
       "reference_units": 4635,
-      "errors": 3186,
-      "substitutions": 782,
-      "deletions": 1801,
-      "insertions": 603,
-      "cer": 0.6873786407766991
+      "errors": 3218,
+      "substitutions": 1025,
+      "deletions": 1343,
+      "insertions": 850,
+      "cer": 0.6942826321467098
     },
     {
       "family": "gate_route",
       "subset": "evaluation",
-      "method": "uncertain_fallback_margin_0.05",
+      "method": "uncertain_fallback_margin_0.1",
       "n": 192,
       "reference_units": 8336,
-      "errors": 5073,
-      "substitutions": 1505,
-      "deletions": 2292,
-      "insertions": 1276,
-      "cer": 0.6085652591170825
+      "errors": 5432,
+      "substitutions": 1723,
+      "deletions": 1690,
+      "insertions": 2019,
+      "cer": 0.6516314779270633
     }
   ],
   "outputs": [
@@ -635,5 +635,10 @@
     "stage1_gate_routes.csv",
     "stage1_bootstrap_sensitivity.csv",
     "stage1_timing_memory.csv"
-  ]
+  ],
+  "corrections": {
+    "routing": "Earlier 60.86% evaluation gate CER withdrawn. Predicted interval duration now replaces annotation-overlap reconstruction.",
+    "acoustics": "Historical nearfield SI-SDR/SDR/segmental SNR are unaligned channel-mismatched exploratory diagnostics. Historical energy changes also include extraction peak normalization.",
+    "strata": "Earlier Stage-1 strata mixed development and evaluation. Stage-2 tables explicitly separate partitions."
+  }
 }

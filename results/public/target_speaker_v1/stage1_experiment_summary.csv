@@ -29,9 +29,9 @@ time_extension,eval2,target_vad_ext_0ms,96,4559,3394,1190,397,1807,0.74446150471
 time_extension,eval2,target_vad_ext_100ms,96,4559,3518,1202,332,1984,0.7716604518534766
 time_extension,eval2,target_vad_ext_200ms,96,4559,3631,1183,272,2176,0.7964465891642905
 time_extension,eval2,target_vad_ext_300ms,96,4559,3753,1166,254,2333,0.823206843606054
-gate_route,development,full_window_wesep_verify,96,4635,3194,755,1836,603,0.6891046386192017
-gate_route,development,segment_mask_target_vad,96,4635,3852,1013,1996,843,0.8310679611650486
-gate_route,evaluation,full_window_wesep_verify,192,8336,5073,1505,2292,1276,0.6085652591170825
-gate_route,evaluation,segment_mask_target_vad,192,8336,6508,1934,2210,2364,0.7807101727447217
-gate_route,development,uncertain_fallback_margin_0.05,96,4635,3186,782,1801,603,0.6873786407766991
-gate_route,evaluation,uncertain_fallback_margin_0.05,192,8336,5073,1505,2292,1276,0.6085652591170825
+gate_route,development,full_window_wesep_verify,96,4635,3263,832,1740,691,0.7039913700107875
+gate_route,development,segment_mask_target_vad,96,4635,3923,1106,1892,925,0.84638619201726
+gate_route,evaluation,full_window_wesep_verify,192,8336,5421,1568,2150,1703,0.6503119001919386
+gate_route,evaluation,segment_mask_target_vad,192,8336,6867,2029,2108,2730,0.8237763915547025
+gate_route,development,uncertain_fallback_margin_0.1,96,4635,3218,1025,1343,850,0.6942826321467098
+gate_route,evaluation,uncertain_fallback_margin_0.1,192,8336,5432,1723,1690,2019,0.6516314779270633

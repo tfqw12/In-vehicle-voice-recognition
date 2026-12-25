@@ -1,0 +1,39 @@
+{
+  "version": "stage2_local_v1",
+  "config_sha256": "492f6c57c354f0768a781835fab862448ebff2476165adb7d8cd2522b2da934a",
+  "feature_dataset_signature": "36251824aac8d905c809818f6a1d42d69d530d8ebf292de42e24a4221a6a0ee9",
+  "fit_sessions": [
+    "001",
+    "011",
+    "018"
+  ],
+  "calibration_sessions": [
+    "002",
+    "012",
+    "013"
+  ],
+  "window_tasks": 684,
+  "frames": 28368,
+  "fit_registrations": [
+    "same_session"
+  ],
+  "label_policy": "Central gate occupancy >= 0.25 for actual registered identity. Window presence > 0.1 seconds activity.",
+  "selection": "Session-disjoint development fit/calibration. Evaluation speakers are disjoint. Calibration sessions also select thresholds.",
+  "scope": "Internal speaker-pair subsets of official AISHELL-5 Dev. External official evaluation is pending.",
+  "features": [
+    "raw_cosine",
+    "extracted_cosine",
+    "raw_extracted_cosine",
+    "raw_vad_fraction",
+    "extracted_vad_fraction",
+    "raw_dbfs",
+    "extracted_dbfs",
+    "raw_cosine_context_mean",
+    "extracted_cosine_context_mean",
+    "raw_embedding_available",
+    "extracted_embedding_available",
+    "enrollment_seconds"
+  ],
+  "gain_policy": "Extracted dBFS is a normalized model feature. Physical suppression claims require gain correction.",
+  "reused_feature_calls": 1368
+}

@@ -1,0 +1,15 @@
+{
+  "primary_method": "segment_router",
+  "cer_differences": {
+    "internal_eval1": 0.06883770187979876,
+    "internal_eval2": 0.05417854792717702,
+    "evaluation": 0.06082053742802296
+  },
+  "session_bootstrap_ci95": [
+    0.040072005461092,
+    0.0835300765347593
+  ],
+  "both_pairs_improve_and_session_ci_below_zero": false,
+  "rental": "deferred",
+  "reason": "Current models and inference fit local CPU and RTX 4060 Ti 8 GB. Extend data and validate generalization before memory-bound training."
+}

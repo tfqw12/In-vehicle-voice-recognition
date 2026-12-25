@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checks": [
+    "Frozen local model hash matches",
+    "Complete unique task coverage 1368",
+    "Complete unique task coverage 396",
+    "All summary S/D/I and CER totals agree",
+    "Main method comparisons share task counts and reference denominators",
+    "Requested diagnostics exist"
+  ],
+  "cpu_test_runs": [
+    {
+      "pattern": "test_target_benchmark*.py",
+      "returncode": 0,
+      "output": "..........................................................\n----------------------------------------------------------------------\nRan 58 tests in 1.359s\n\nOK"
+    },
+    {
+      "pattern": "test_metrics.py",
+      "returncode": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK"
+    }
+  ],
+  "scope": "Public CPU regression suite and completed local artifact consistency checks.",
+  "source_sha256": "89a187b98d497ce6a0e2ddd4cb786644bd7611142f04da884aad1252d9ef5f18"
+}

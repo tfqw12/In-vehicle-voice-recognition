@@ -1,0 +1,9 @@
+{
+  "selection": "All development union-speech F1. Diagnostic only, excluded from frozen Stage-2 routing.",
+  "selected_mode": "gain4",
+  "unique_waveform_variant_calls": 868,
+  "wall_seconds": 113.026318178,
+  "occupancy": "Speech and target labels require 25% frame occupancy. VAD gate is active on any predicted overlap, matching frontend intersection behavior.",
+  "scope": "Post-hoc failure mechanism study. The reported routing experiment remains frozen.",
+  "caution": "Nonspeech frames may include unannotated vocalization and noise."
+}

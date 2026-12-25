@@ -256,14 +256,13 @@ def timing_table(public):
 def route_metrics(preds, per, public):
     # Full-window routing and segment-mask candidate use frozen target_vad activity and cached texts.
     p={(x['source_id'],x['registration'],x['method']):x for x in preds}
-    task_by={(x['source_id'],x['registration'],x['method']):x for x in per.values()}
     candidates=[]
     for x in per.values():
         if x['kind']!='conversation' or x['registration']!='same_session' or x['method']!='target_vad': continue
         key=(x['source_id'],'same_session','target_vad'); wv=p.get((x['source_id'],'same_session','wesep_verify')); w=p.get((x['source_id'],'same_session','wesep'))
         if not wv or not w: continue
-        # activity is reconstructed from retained fraction times target labeled activity.
-        activity=float(x['duration'])*float(x['target_activity_retained_fraction'] or 0.0)
+        # Deployment-available predicted duration only.
+        activity=sum(b-a for a,b in merge_intervals(p[key]['retained_intervals']))
         candidates.append({'source_id':x['source_id'],'split':x['split'],'subset':'eval1' if x['speaker'] in ('P0181','P0182') else ('eval2' if x['speaker'] in ('P0111','P0112') else 'development'),
                            'reference':x['reference_units'],'activity':activity,'wv':wv['prediction'],'w':w['prediction'],'tv':p[(x['source_id'],'same_session','target_vad')]['prediction'],
                            'kind':x['kind'],'speaker':x['speaker']})
@@ -292,7 +291,7 @@ def route_metrics(preds, per, public):
     for split,values in [('development',dev),('evaluation',ev)]:
         rows.append(score(values,f'uncertain_fallback_margin_{selected:g}',lambda z: '' if z['activity']<.1-selected else (z['w'] if z['activity']<.1+selected else z['wv']),split))
     write_csv(public/'stage1_gate_routes.csv',rows)
-    dump_json(public/'stage1_gate_route_protocol.json',{'full_window_threshold_seconds':.1,'segment_candidate':'cached target_vad transcript after 2-second/0.5-second sliding target activity mask','uncertain_fallback_candidates_seconds':margins,'selected_margin_seconds':selected,'selection':'development conversation CER'})
+    dump_json(public/'stage1_gate_route_protocol.json',{'full_window_threshold_seconds':.1,'segment_candidate':'cached target_vad transcript after 2-second/0.5-second sliding target activity mask','uncertain_fallback_candidates_seconds':margins,'selected_margin_seconds':selected,'selection':'development conversation CER','activity_source':'union duration of predicted target_vad retained_intervals','correction':'Withdraws earlier label-dependent duration reconstruction and its 60.86% evaluation CER.'})
     return rows
 
 def main():

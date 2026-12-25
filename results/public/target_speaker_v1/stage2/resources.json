@@ -1,0 +1,56 @@
+{
+  "cpu_probability_pipeline": {
+    "p50_ms": 0.7710634999966715,
+    "p95_ms": 1.2732251500040093,
+    "observations": 2052,
+    "scope": "CPU activity MLP, Platt, pooling, window logistic and Platt. Excludes disk, ECAPA, WeSep and ASR."
+  },
+  "asr": {
+    "batch_p50_seconds": 3.360248537000018,
+    "batch_p95_seconds": 5.4268451191500136,
+    "rtf": 0.03936234499916892,
+    "peak_allocated_mb": 2459.30224609375,
+    "peak_reserved_mb": 3120.0,
+    "fresh_unique_inputs": 1130,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "interpretation": "Warm batch throughput with batches up to four. Batch-one uncached frontend endpoint timing is in end_to_end_timing.json."
+  },
+  "end_to_end_batch1": [
+    {
+      "method": "calibrated_window",
+      "n": 12,
+      "p50_seconds": 3.363383388499983,
+      "p95_seconds": 6.507351360899986,
+      "rtf": 0.14677643686235367,
+      "peak_allocated_mb": 6821.3828125,
+      "peak_reserved_mb": 7014.0
+    },
+    {
+      "method": "segment_mlp",
+      "n": 12,
+      "p50_seconds": 4.000852974999987,
+      "p95_seconds": 6.6229799817500234,
+      "rtf": 0.1559022441253645,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7012.0
+    },
+    {
+      "method": "segment_router",
+      "n": 12,
+      "p50_seconds": 3.0765269725000053,
+      "p95_seconds": 6.766529646149996,
+      "rtf": 0.14034179659063475,
+      "peak_allocated_mb": 6821.3984375,
+      "peak_reserved_mb": 6988.0
+    },
+    {
+      "method": "wesep_verify",
+      "n": 12,
+      "p50_seconds": 2.854566284999976,
+      "p95_seconds": 5.988798786499967,
+      "rtf": 0.1228023152069274,
+      "peak_allocated_mb": 6821.3955078125,
+      "peak_reserved_mb": 7014.0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "status": "Exploratory post-hoc diagnostic after inspecting all-zero ASR hallucinations.",
+  "zero_guard": "Skip ASR and emit empty text exactly when every waveform sample is zero.",
+  "window_guard": "Reuse the frozen calibrated-window acceptance. No parameter refitting.",
+  "output_policy": "Accepted signals use the identical cached router hypothesis. Rejected signals emit empty text.",
+  "source_sha256": "c82d65a6d9cf989e6ea7cce2c55673c11f3ad1cbf77159fde8bc8a53f7abb8d5"
+}

@@ -1,0 +1,197 @@
+[
+  {
+    "method": "router_with_zero_guard",
+    "seed": 42,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.040072005461092,
+      0.0835300765347593
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_zero_guard",
+    "seed": 123,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.0394697790497019,
+      0.08321692196790392
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_zero_guard",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.04045709966488644,
+      0.08449394218254516
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_zero_guard",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.039806358725760535,
+      0.08317706045398139
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_zero_guard",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.04111489502778661,
+      0.08301505708463112
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_window_gate",
+    "seed": 42,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.040072005461092,
+      0.0835300765347593
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_window_gate",
+    "seed": 123,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.0394697790497019,
+      0.08321692196790392
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_window_gate",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.04045709966488644,
+      0.08449394218254516
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_window_gate",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.039806358725760535,
+      0.08317706045398139
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_window_gate",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.04111489502778661,
+      0.08301505708463112
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_both_guards",
+    "seed": 42,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.040072005461092,
+      0.0835300765347593
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_both_guards",
+    "seed": 123,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.0394697790497019,
+      0.08321692196790392
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_both_guards",
+    "seed": 2026,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.04045709966488644,
+      0.08449394218254516
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_both_guards",
+    "seed": 3407,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.039806358725760535,
+      0.08317706045398139
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "method": "router_with_both_guards",
+    "seed": 7777,
+    "clusters": 12,
+    "difference": 0.060820537428023035,
+    "ci95": [
+      0.04111489502778661,
+      0.08301505708463112
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  }
+]

@@ -58,3 +58,16 @@ python scripts/target_benchmark/stage1_analysis.py
 ```
 
 0 ms 版本复用已有 `target_vad` 预测。100、200、300 ms 版本重新生成目标 VAD 掩码并运行 ASR。新增中间文件和预测位于忽略的 `results/local/target_speaker_v1/stage1_extension/`。
+
+
+## 第二阶段本机实验
+
+协议见 [STAGE2_PROTOCOL.md](STAGE2_PROTOCOL.md)，方法更正见 [STAGE2_CORRECTIONS.md](STAGE2_CORRECTIONS.md)。使用已有 Linux/WSL 推理环境和本地数据资产执行完整流程。
+
+```bash
+PYTHON=python bash scripts/run_target_stage2.sh
+```
+
+轻量模型在 CPU 上拟合。WeSep/ECAPA 与 Qwen ASR 使用单卡推理，重用已有特征和精确波形缓存。完整流程包含三个训练 seed 的概率对照、五个 bootstrap seed、真实路由 ASR、注册配对分析、VAD 增益诊断、batch 1 端到端计时和发布扫描。
+
+公开结果位于 results/public/target_speaker_v1/stage2。模型、embedding、音频、参考与转写继续保存在忽略的 local 目录。冻结模型哈希、数据签名、缓存审计及复核重训差异均有记录。

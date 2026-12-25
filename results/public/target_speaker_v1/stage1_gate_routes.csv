@@ -1,7 +1,7 @@
 route,split,errors,substitutions,deletions,insertions,reference_units,n,cer
-full_window_wesep_verify,development,3194,755,1836,603,4635,96,0.6891046386192017
-segment_mask_target_vad,development,3852,1013,1996,843,4635,96,0.8310679611650486
-full_window_wesep_verify,evaluation,5073,1505,2292,1276,8336,192,0.6085652591170825
-segment_mask_target_vad,evaluation,6508,1934,2210,2364,8336,192,0.7807101727447217
-uncertain_fallback_margin_0.05,development,3186,782,1801,603,4635,96,0.6873786407766991
-uncertain_fallback_margin_0.05,evaluation,5073,1505,2292,1276,8336,192,0.6085652591170825
+full_window_wesep_verify,development,3263,832,1740,691,4635,96,0.7039913700107875
+segment_mask_target_vad,development,3923,1106,1892,925,4635,96,0.84638619201726
+full_window_wesep_verify,evaluation,5421,1568,2150,1703,8336,192,0.6503119001919386
+segment_mask_target_vad,evaluation,6867,2029,2108,2730,8336,192,0.8237763915547025
+uncertain_fallback_margin_0.1,development,3218,1025,1343,850,4635,96,0.6942826321467098
+uncertain_fallback_margin_0.1,evaluation,5432,1723,1690,2019,8336,192,0.6516314779270633

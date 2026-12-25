@@ -9,6 +9,8 @@
     0.3,
     0.5
   ],
-  "selected_margin_seconds": 0.05,
-  "selection": "development conversation CER"
+  "selected_margin_seconds": 0.1,
+  "selection": "development conversation CER",
+  "activity_source": "union duration of predicted target_vad retained_intervals",
+  "correction": "Withdraws earlier label-dependent duration reconstruction and its 60.86% evaluation CER."
 }

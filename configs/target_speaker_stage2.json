@@ -1,0 +1,48 @@
+{
+  "version": "stage2_local_v1",
+  "base_config": "configs/target_speaker_v1.json",
+  "local_dir": "results/local/target_speaker_v1/stage2",
+  "public_dir": "results/public/target_speaker_v1/stage2",
+  "fit_sessions": [
+    "001",
+    "011",
+    "018"
+  ],
+  "calibration_sessions": [
+    "002",
+    "012",
+    "013"
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "primary_seed": 42,
+  "bootstrap_seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+  ],
+  "hidden_units": 16,
+  "max_iter": 250,
+  "minimum_calibration_recall": 0.95,
+  "frame_positive_occupancy": 0.25,
+  "threshold_grid": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "scope": "Internal speaker-pair subsets of official AISHELL-5 Dev. External official evaluation is pending."
+}
