@@ -1,0 +1,87 @@
+{
+  "summary": {
+    "hard_025": {
+      "substitutions": 1444,
+      "deletions": 2341,
+      "insertions": 659,
+      "reference_units": 8336,
+      "cer": 0.533109404990403,
+      "conversations": 192,
+      "target_absent": 48,
+      "target_absent_nonempty": 18,
+      "synthetic_silence": 24,
+      "synthetic_silence_nonempty": 0
+    },
+    "raw_all_03": {
+      "substitutions": 1565,
+      "deletions": 1713,
+      "insertions": 894,
+      "reference_units": 8336,
+      "cer": 0.5004798464491362,
+      "conversations": 192,
+      "target_absent": 48,
+      "target_absent_nonempty": 18,
+      "synthetic_silence": 24,
+      "synthetic_silence_nonempty": 0
+    },
+    "union": {
+      "substitutions": 1722,
+      "deletions": 1227,
+      "insertions": 1390,
+      "reference_units": 8336,
+      "cer": 0.5205134357005758,
+      "conversations": 192,
+      "target_absent": 48,
+      "target_absent_nonempty": 18,
+      "synthetic_silence": 24,
+      "synthetic_silence_nonempty": 0
+    },
+    "vad15_all_30": {
+      "substitutions": 1729,
+      "deletions": 1321,
+      "insertions": 1270,
+      "reference_units": 8336,
+      "cer": 0.5182341650671785,
+      "conversations": 192,
+      "target_absent": 48,
+      "target_absent_nonempty": 18,
+      "synthetic_silence": 24,
+      "synthetic_silence_nonempty": 0
+    }
+  },
+  "comparisons": [
+    {
+      "clusters": 12,
+      "difference": -0.012595969289827254,
+      "ci95": [
+        -0.039021964867184164,
+        0.016342355047970446
+      ],
+      "replicates": 2000,
+      "unit": "session",
+      "direction": "union minus hard_025"
+    },
+    {
+      "clusters": 12,
+      "difference": 0.02003358925143954,
+      "ci95": [
+        -0.011928203725016098,
+        0.05139330116395934
+      ],
+      "replicates": 2000,
+      "unit": "session",
+      "direction": "union minus raw_all_03"
+    },
+    {
+      "clusters": 12,
+      "difference": 0.002279270633397313,
+      "ci95": [
+        -0.008589000912084881,
+        0.012344645346093199
+      ],
+      "replicates": 2000,
+      "unit": "session",
+      "direction": "union minus vad15_all_30"
+    }
+  ]
+}

@@ -91,3 +91,19 @@ results/triton/car_driver_target_20261224/nearfield_crops/
 !/tests/test_target_benchmark_stage4.py
 
 !/tests/test_target_benchmark_stage5.py
+
+!/tests/test_target_benchmark_stage6.py
+/manuscript/*.blg
+/manuscript/*.aux
+/manuscript/*.bbl
+/manuscript/*.out
+/manuscript/*.xdv
+/manuscript/*.synctex.gz
+
+# Keep working manuscript private until the authors approve release.
+/manuscript/*
+!/manuscript/protocol.md
+
+# Keep working manuscript private until the authors approve release.
+/manuscript/*
+!/manuscript/protocol.md

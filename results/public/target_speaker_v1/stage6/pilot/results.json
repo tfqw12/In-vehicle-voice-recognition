@@ -1,0 +1,96 @@
+{
+  "summary": {
+    "hard_025": {
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 9,
+      "reference_units": 7,
+      "cer": 1.8571428571428572,
+      "conversations": 2,
+      "target_absent": 1,
+      "target_absent_nonempty": 1,
+      "synthetic_silence": 0,
+      "synthetic_silence_nonempty": 0
+    },
+    "raw_all_03": {
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 9,
+      "reference_units": 7,
+      "cer": 1.8571428571428572,
+      "conversations": 2,
+      "target_absent": 1,
+      "target_absent_nonempty": 1,
+      "synthetic_silence": 0,
+      "synthetic_silence_nonempty": 0
+    }
+  },
+  "rows": [
+    {
+      "source_id": "eval1_001_P0127_conversation_0",
+      "method": "hard_025",
+      "kind": "conversation",
+      "hypothesis_units": 8,
+      "errors": 6,
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_units": 7
+    },
+    {
+      "source_id": "eval1_001_P0127_conversation_0",
+      "method": "raw_all_03",
+      "kind": "conversation",
+      "hypothesis_units": 8,
+      "errors": 6,
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_units": 7
+    },
+    {
+      "source_id": "eval1_001_P0128_conversation_0",
+      "method": "hard_025",
+      "kind": "conversation",
+      "hypothesis_units": 7,
+      "errors": 7,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_units": 0
+    },
+    {
+      "source_id": "eval1_001_P0128_conversation_0",
+      "method": "raw_all_03",
+      "kind": "conversation",
+      "hypothesis_units": 7,
+      "errors": 7,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_units": 0
+    },
+    {
+      "source_id": "eval1_001_P0128_target_absent_0",
+      "method": "hard_025",
+      "kind": "target_absent",
+      "hypothesis_units": 5,
+      "errors": 5,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 5,
+      "reference_units": 0
+    },
+    {
+      "source_id": "eval1_001_P0128_target_absent_0",
+      "method": "raw_all_03",
+      "kind": "target_absent",
+      "hypothesis_units": 5,
+      "errors": 5,
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 5,
+      "reference_units": 0
+    }
+  ]
+}

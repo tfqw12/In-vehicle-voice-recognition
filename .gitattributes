@@ -3,3 +3,6 @@
 # Preserve frozen byte-level source signatures for Stage-5 experiments.
 /scripts/target_benchmark/stage5*.py -text whitespace=cr-at-eol
 /configs/target_speaker_stage5*.json -text whitespace=cr-at-eol
+
+/scripts/target_benchmark/stage6*.py -text whitespace=cr-at-eol
+/manuscript/*.py text eol=lf

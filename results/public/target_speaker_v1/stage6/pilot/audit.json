@@ -1,0 +1,34 @@
+{
+  "mirror": "https://openslr.elda.org/resources/159/Eval1.tar.gz",
+  "archive_bytes": 1807925818,
+  "session": "001",
+  "track_sha256": {
+    "DA03.TextGrid": "9a6f22f7010b157430a5dd995b0588a30aad5885a6d94c3905c8bd4a0cabc9d8",
+    "DA03.wav": "7e54dada0815e295b3f5aa410c47ec3d13664b498a677e1b654cc14bd810a945",
+    "DA04.TextGrid": "499d30f11aea2492daad02effa40d3987dd8195b9893465bf779a04f3631f456",
+    "DA04.wav": "5a4bdef4245347a90cd80269ebff30b3eeba38deeabf8a64400c7bace3e1b225",
+    "DX01C01.TextGrid": "6f4c0b67054eb3b41b2cd73986d0502bd222a9e06c3be35ff46180ead1494e18",
+    "DX01C01.wav": "f3480ed45d826c53ce4c4b7132d08ca2f7529c322d6813f86dc9ecf8bc4ddc47"
+  },
+  "matched_labels": 184,
+  "speaker_channels": {
+    "P0128": "DA03",
+    "P0127": "DA04"
+  },
+  "dev_speaker_overlap": 0,
+  "dev_wav_compared": 54,
+  "dev_file_matches": 0,
+  "durations": {
+    "DA03": 403.293,
+    "DA04": 403.293,
+    "DX01C01": 657.078
+  },
+  "last_label_end": 363.336,
+  "envelope_zero_lag": 0.31426704025342495,
+  "peak_lag_ms": -80,
+  "peak_corr": 0.4895610186132047,
+  "common_end": 403.293,
+  "reserve_seconds": 358.596,
+  "enrollment_seconds": 6,
+  "window_limit": 403.293
+}

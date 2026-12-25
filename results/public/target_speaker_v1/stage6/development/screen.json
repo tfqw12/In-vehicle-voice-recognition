@@ -1,0 +1,80 @@
+{
+  "summary": {
+    "edge200": {
+      "substitutions": 247,
+      "deletions": 1085,
+      "insertions": 74,
+      "reference_units": 2190,
+      "cer": 0.6420091324200913,
+      "conversations": 48,
+      "target_absent": 12,
+      "target_absent_nonempty": 2,
+      "synthetic_silence": 6,
+      "synthetic_silence_nonempty": 0
+    },
+    "hard_025": {
+      "substitutions": 240,
+      "deletions": 1132,
+      "insertions": 72,
+      "reference_units": 2190,
+      "cer": 0.6593607305936073,
+      "conversations": 48,
+      "target_absent": 12,
+      "target_absent_nonempty": 2,
+      "synthetic_silence": 6,
+      "synthetic_silence_nonempty": 0
+    },
+    "intersection": {
+      "substitutions": 248,
+      "deletions": 1122,
+      "insertions": 72,
+      "reference_units": 2190,
+      "cer": 0.6584474885844749,
+      "conversations": 48,
+      "target_absent": 12,
+      "target_absent_nonempty": 2,
+      "synthetic_silence": 6,
+      "synthetic_silence_nonempty": 0
+    },
+    "raw_all_03": {
+      "substitutions": 264,
+      "deletions": 1101,
+      "insertions": 75,
+      "reference_units": 2190,
+      "cer": 0.6575342465753424,
+      "conversations": 48,
+      "target_absent": 12,
+      "target_absent_nonempty": 2,
+      "synthetic_silence": 6,
+      "synthetic_silence_nonempty": 0
+    },
+    "union": {
+      "substitutions": 393,
+      "deletions": 846,
+      "insertions": 118,
+      "reference_units": 2190,
+      "cer": 0.6196347031963471,
+      "conversations": 48,
+      "target_absent": 12,
+      "target_absent_nonempty": 2,
+      "synthetic_silence": 6,
+      "synthetic_silence_nonempty": 0
+    },
+    "vad15_all_30": {
+      "substitutions": 381,
+      "deletions": 864,
+      "insertions": 114,
+      "reference_units": 2190,
+      "cer": 0.6205479452054794,
+      "conversations": 48,
+      "target_absent": 12,
+      "target_absent_nonempty": 2,
+      "synthetic_silence": 6,
+      "synthetic_silence_nonempty": 0
+    }
+  },
+  "shortlist": [
+    "union"
+  ],
+  "source_sha256": "ef1684a04da503b5932a02778a7ee5378df1712c8cdb12a06d44ae023ce984b3"
+}

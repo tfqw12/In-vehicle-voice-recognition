@@ -1,0 +1,12 @@
+{
+  "short": {
+    "characters": 348,
+    "substitutions": 134,
+    "deletions": 106
+  },
+  "low": {
+    "characters": 221,
+    "substitutions": 61,
+    "deletions": 91
+  }
+}

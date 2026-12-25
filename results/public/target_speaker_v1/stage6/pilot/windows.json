@@ -1,0 +1,38 @@
+[
+  {
+    "source_id": "eval1_001_P0127_conversation_0",
+    "session": "001",
+    "speaker": "P0127",
+    "kind": "conversation",
+    "registration": "same_session",
+    "split": "official_eval1_pilot",
+    "subset": "pilot",
+    "duration": 44.697,
+    "start": 358.596,
+    "end": 403.293
+  },
+  {
+    "source_id": "eval1_001_P0128_conversation_0",
+    "session": "001",
+    "speaker": "P0128",
+    "kind": "conversation",
+    "registration": "same_session",
+    "split": "official_eval1_pilot",
+    "subset": "pilot",
+    "duration": 44.697,
+    "start": 358.596,
+    "end": 403.293
+  },
+  {
+    "source_id": "eval1_001_P0128_target_absent_0",
+    "session": "001",
+    "speaker": "P0128",
+    "kind": "target_absent",
+    "registration": "same_session",
+    "split": "official_eval1_pilot",
+    "subset": "pilot",
+    "duration": 1.5600000000000023,
+    "start": 361.826,
+    "end": 363.386
+  }
+]
