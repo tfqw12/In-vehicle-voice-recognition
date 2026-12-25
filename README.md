@@ -131,3 +131,7 @@ PYTHON=python bash scripts/run_target_stage4.sh
 - [三期刊作者指南访问记录](docs/JOURNAL_AUTHOR_GUIDES.md)
 
 已有前三阶段与第四阶段本地依赖时，执行 `PYTHON=python bash scripts/run_target_stage5.sh`。公开结果提供逐任务无文本指标、短语音与低能量 S/D/I、波形恢复归因、目标缺席、注册失配、五种 bootstrap 种子、P50/P95 和显存表。所有语音、文本、声纹与模型缓存继续保存在本地忽略目录。
+
+## Stage 7 P0 独立会话与目标存在性
+
+Stage 7 扩大到官方 AISHELL-5 Eval1 的独立会话，固定前 90 秒、1 秒累计独讲注册、0.5 秒最短注册片段和 100 ms 竞争者边界排除。Eval1 结果见 [Stage 7 报告](results/public/target_speaker_v1/stage7/eval1_report.md)，协议与运行说明见 [STAGE7_P0.md](docs/STAGE7_P0.md)。当前简单存在性门控降低了目标缺席和错误注册的非空输出，同时增加了目标存在窗口的删除，默认方法仍保留为标准原音回退。

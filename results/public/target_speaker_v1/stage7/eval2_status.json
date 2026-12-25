@@ -1,0 +1,7 @@
+{
+  "status": "downloaded_and_inventory_audited",
+  "evaluation_started": false,
+  "archive_sha256": "7ec80a208ada8b3cc47450d6986be1aa3b0b4601c24365a79ab638072ec20ac5",
+  "inventory": "results/public/target_speaker_v1/stage7/eval2_inventory.json",
+  "freeze_reason": "Eval2 remains untouched until Eval1 protocol review and threshold freeze are complete"
+}

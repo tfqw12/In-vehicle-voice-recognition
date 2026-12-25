@@ -1,0 +1,24 @@
+{
+  "split": "Eval1",
+  "archive_sha256": "b714053b5c6bcaf372f70f02ef7dab323554c304dd2c105d4585dc1983e4da16",
+  "session_count": 14,
+  "task_count": 278,
+  "excluded_count": 2,
+  "selected_sessions": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "009",
+    "010",
+    "011",
+    "014",
+    "016",
+    "017",
+    "018"
+  ],
+  "protocol": "configs/target_speaker_stage7.json"
+}

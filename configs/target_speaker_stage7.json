@@ -1,0 +1,29 @@
+{
+  "version": "target_speaker_stage7_p0",
+  "source": "official AISHELL-5 Eval1 and Eval2 archives from OpenSLR 159",
+  "registration": {
+    "reserve_seconds": 90.0,
+    "seconds": 1.0,
+    "eligible_labels": "non-empty target labels in the first 90 seconds, with annotated competing-speaker overlap removed",
+    "unavailable_policy": "exclude target-speaker task and record unavailable when cumulative solo speech is below 1 second",
+    "assessment_start": 90.0
+  },
+  "window": {
+    "duration_seconds": 20.0,
+    "selection": "complete annotation windows after registration reserve",
+    "truncated_window_policy": "exclude and record reason"
+  },
+  "split_policy": {
+    "eval1": "independent confirmation set for protocol and frozen threshold",
+    "eval2": "untouched final validation set, used only after Eval1 protocol freeze"
+  },
+  "dev_calibration": {
+    "threshold_source": "existing Dev calibration results",
+    "target_presence_rule_grid": [0.2, 0.4, 0.8],
+    "activity_fraction_grid": [0.02, 0.05]
+  },
+  "release_policy": {
+    "public_artifacts": "metadata, aggregate metrics, protocol, hashes, scripts",
+    "excluded_artifacts": ["recordings", "TextGrid", "reference text", "ASR hypotheses", "speaker embeddings", "model weights", "cache"]
+  }
+}

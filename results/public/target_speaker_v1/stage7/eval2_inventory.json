@@ -1,0 +1,1029 @@
+{
+  "version": "stage7_inventory_v1",
+  "archive_label": "eval2",
+  "archive_path": "data\\official_archives\\Eval2.tar.gz",
+  "archive_bytes": 2144872156,
+  "archive_sha256": "7ec80a208ada8b3cc47450d6986be1aa3b0b4601c24365a79ab638072ec20ac5",
+  "textgrid_member_count": 108,
+  "session_count": 18,
+  "speaker_count": 6,
+  "dev_speaker_overlap": [],
+  "registration_protocol": {
+    "reserve_seconds": 90.0,
+    "registration_seconds": [
+      1.0,
+      6.0
+    ],
+    "eligible_speech": "non-empty target labels with annotated competing-speaker overlap removed"
+  },
+  "sessions": [
+    {
+      "source_split": "Eval2",
+      "session": "001",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0243",
+        "P0244"
+      ],
+      "nearfield_label_end_seconds": 649.59,
+      "conversation_window_candidates_after_90s": 25,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 2,
+      "speaker_registration": [
+        {
+          "speaker": "P0243",
+          "target_label_seconds_0_90": 52.95,
+          "solo_seconds_0_90": 29.31,
+          "first_1s_ready_seconds": 12.83,
+          "first_6s_ready_seconds": 17.83,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 75,
+          "shorter_than_1s_fraction": 0.626667,
+          "eligible_solo_interval_count_0_90": 6,
+          "minimum_eligible_interval_seconds": 1.32,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0244",
+          "target_label_seconds_0_90": 21.35,
+          "solo_seconds_0_90": 9.1,
+          "first_1s_ready_seconds": 9.7,
+          "first_6s_ready_seconds": 82.27,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 224,
+          "shorter_than_1s_fraction": 0.196429,
+          "eligible_solo_interval_count_0_90": 6,
+          "minimum_eligible_interval_seconds": 0.52,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "b6907f6924bff3a8d77aea26b036f3d104058e54d51bc4e45be023420705bbdd",
+        "DA04": "fa4dda772f1a6bb72ea65704bed241a4268a333330777c9ce2af6316663d8531",
+        "DX01C01": "64146201c0da2aa6296162d91bf38d98e9c28f2a79a534950bc38cd33e284ca5",
+        "DX02C01": "64146201c0da2aa6296162d91bf38d98e9c28f2a79a534950bc38cd33e284ca5",
+        "DX03C01": "64146201c0da2aa6296162d91bf38d98e9c28f2a79a534950bc38cd33e284ca5",
+        "DX04C01": "64146201c0da2aa6296162d91bf38d98e9c28f2a79a534950bc38cd33e284ca5"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "002",
+      "nearfield_channels": [
+        "DA01",
+        "DA02"
+      ],
+      "speakers": [
+        "P0197",
+        "P0198"
+      ],
+      "nearfield_label_end_seconds": 770.91,
+      "conversation_window_candidates_after_90s": 26,
+      "speakers_with_1s_registration": 1,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0197",
+          "target_label_seconds_0_90": 37.39,
+          "solo_seconds_0_90": 0,
+          "first_1s_ready_seconds": null,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": false,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 128,
+          "shorter_than_1s_fraction": 0.25,
+          "eligible_solo_interval_count_0_90": 0,
+          "minimum_eligible_interval_seconds": 0.0,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0198",
+          "target_label_seconds_0_90": 52.41,
+          "solo_seconds_0_90": 14.41,
+          "first_1s_ready_seconds": 5.75,
+          "first_6s_ready_seconds": 27.446,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 114,
+          "shorter_than_1s_fraction": 0.149123,
+          "eligible_solo_interval_count_0_90": 5,
+          "minimum_eligible_interval_seconds": 1.23,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA01": "caaffb62e8140d5eefe6b6aba2a2865331c65827fdec88b56acf8c621b64c822",
+        "DA02": "f73a506ba8bf7583fc3d41f6d7171f665ac0f87e32f6f3aeec8703b99569b7b3",
+        "DX01C01": "4d0c0d62a8df78ea499f3b2d3a3c09538ba22b7259302d3db494bae5d6256d02",
+        "DX02C01": "4d0c0d62a8df78ea499f3b2d3a3c09538ba22b7259302d3db494bae5d6256d02",
+        "DX03C01": "4d0c0d62a8df78ea499f3b2d3a3c09538ba22b7259302d3db494bae5d6256d02",
+        "DX04C01": "4d0c0d62a8df78ea499f3b2d3a3c09538ba22b7259302d3db494bae5d6256d02"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "003",
+      "nearfield_channels": [
+        "DA02",
+        "DA04"
+      ],
+      "speakers": [
+        "P0197",
+        "P0198"
+      ],
+      "nearfield_label_end_seconds": 612.656,
+      "conversation_window_candidates_after_90s": 23,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 2,
+      "speaker_registration": [
+        {
+          "speaker": "P0197",
+          "target_label_seconds_0_90": 16.25,
+          "solo_seconds_0_90": 7.38,
+          "first_1s_ready_seconds": 8.04,
+          "first_6s_ready_seconds": 67.136,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 110,
+          "shorter_than_1s_fraction": 0.327273,
+          "eligible_solo_interval_count_0_90": 7,
+          "minimum_eligible_interval_seconds": 0.5,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0198",
+          "target_label_seconds_0_90": 13.56,
+          "solo_seconds_0_90": 6.29,
+          "first_1s_ready_seconds": 10.076,
+          "first_6s_ready_seconds": 65.476,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 100,
+          "shorter_than_1s_fraction": 0.21,
+          "eligible_solo_interval_count_0_90": 4,
+          "minimum_eligible_interval_seconds": 0.86,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA02": "48bf4bd7cb1bc9553e3d8c5394fcf376ae3258d9c45b48a7dcd7e6525efaa26c",
+        "DA04": "021d799ff5012c5258e4f10445c197c2a223c332de566f6c8fa1fbe6304fa5df",
+        "DX01C01": "84d095332ac5165b6493a50b5f8a2c210afe910df4816cc46a1219c54fe64089",
+        "DX02C01": "84d095332ac5165b6493a50b5f8a2c210afe910df4816cc46a1219c54fe64089",
+        "DX03C01": "84d095332ac5165b6493a50b5f8a2c210afe910df4816cc46a1219c54fe64089",
+        "DX04C01": "84d095332ac5165b6493a50b5f8a2c210afe910df4816cc46a1219c54fe64089"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "004",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0253",
+        "P0254"
+      ],
+      "nearfield_label_end_seconds": 836.95,
+      "conversation_window_candidates_after_90s": 28,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 2,
+      "speaker_registration": [
+        {
+          "speaker": "P0253",
+          "target_label_seconds_0_90": 26.11,
+          "solo_seconds_0_90": 19.23,
+          "first_1s_ready_seconds": 45.15,
+          "first_6s_ready_seconds": 59.83,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 91,
+          "shorter_than_1s_fraction": 0.21978,
+          "eligible_solo_interval_count_0_90": 9,
+          "minimum_eligible_interval_seconds": 0.88,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0254",
+          "target_label_seconds_0_90": 10.62,
+          "solo_seconds_0_90": 6.69,
+          "first_1s_ready_seconds": 15.23,
+          "first_6s_ready_seconds": 72.85,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 120,
+          "shorter_than_1s_fraction": 0.141667,
+          "eligible_solo_interval_count_0_90": 5,
+          "minimum_eligible_interval_seconds": 0.81,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "06b9b3b026720dfccc36f1d9c7990e1f3097832029b357d00482bd3c2370a04b",
+        "DA04": "c5e0fbe0a995d5bc0c5f1a45645fb35fcd4414a763237ddc095d2e96313183d6",
+        "DX01C01": "07703331812db00d76cac4b41f7bec194c4fff13c089fdaa223970ff371b34e4",
+        "DX02C01": "07703331812db00d76cac4b41f7bec194c4fff13c089fdaa223970ff371b34e4",
+        "DX03C01": "07703331812db00d76cac4b41f7bec194c4fff13c089fdaa223970ff371b34e4",
+        "DX04C01": "07703331812db00d76cac4b41f7bec194c4fff13c089fdaa223970ff371b34e4"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "005",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0253",
+        "P0254"
+      ],
+      "nearfield_label_end_seconds": 930.43,
+      "conversation_window_candidates_after_90s": 33,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 2,
+      "speaker_registration": [
+        {
+          "speaker": "P0253",
+          "target_label_seconds_0_90": 39.72,
+          "solo_seconds_0_90": 11.28,
+          "first_1s_ready_seconds": 9.14,
+          "first_6s_ready_seconds": 59.85,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 157,
+          "shorter_than_1s_fraction": 0.184713,
+          "eligible_solo_interval_count_0_90": 8,
+          "minimum_eligible_interval_seconds": 0.66,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0254",
+          "target_label_seconds_0_90": 46.67,
+          "solo_seconds_0_90": 9.98,
+          "first_1s_ready_seconds": 16.08,
+          "first_6s_ready_seconds": 54.95,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 142,
+          "shorter_than_1s_fraction": 0.316901,
+          "eligible_solo_interval_count_0_90": 7,
+          "minimum_eligible_interval_seconds": 0.59,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "b5e6b1fcb844282bc85e8a78a73bd5d54a08921f7a1112ea4ae4546cc3a22383",
+        "DA04": "b0e60e3e8fc00177c3e6faeaf4f390580a28768ca80f123e40d57250ce23b201",
+        "DX01C01": "7987a700eed102ab4b1d5baf146aff603ffa4281ffd39e7bdb57c520f4bb86a3",
+        "DX02C01": "7987a700eed102ab4b1d5baf146aff603ffa4281ffd39e7bdb57c520f4bb86a3",
+        "DX03C01": "7987a700eed102ab4b1d5baf146aff603ffa4281ffd39e7bdb57c520f4bb86a3",
+        "DX04C01": "7987a700eed102ab4b1d5baf146aff603ffa4281ffd39e7bdb57c520f4bb86a3"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "006",
+      "nearfield_channels": [
+        "DA01",
+        "DA02"
+      ],
+      "speakers": [
+        "P0197",
+        "P0198"
+      ],
+      "nearfield_label_end_seconds": 817.02,
+      "conversation_window_candidates_after_90s": 30,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0197",
+          "target_label_seconds_0_90": 44.7,
+          "solo_seconds_0_90": 4.83,
+          "first_1s_ready_seconds": 43.55,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": true,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 121,
+          "shorter_than_1s_fraction": 0.272727,
+          "eligible_solo_interval_count_0_90": 5,
+          "minimum_eligible_interval_seconds": 0.6,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0198",
+          "target_label_seconds_0_90": 38.174,
+          "solo_seconds_0_90": 8.16,
+          "first_1s_ready_seconds": 34.426,
+          "first_6s_ready_seconds": 75.666,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 129,
+          "shorter_than_1s_fraction": 0.193798,
+          "eligible_solo_interval_count_0_90": 3,
+          "minimum_eligible_interval_seconds": 0.94,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA01": "cf49b4f1a4cc2739808ea17b7b1fe3ed3e8ea7f7e0c3d3cd1a2ae9f575e4ab14",
+        "DA02": "9571afdbc56ebe2144f997d741734dfc8ce9e98cfaea5c3421c46621b111083d",
+        "DX01C01": "e13c72d11a3cd935584eb01bd2ada54f83217203d650183aa19835507d31b5c4",
+        "DX02C01": "e13c72d11a3cd935584eb01bd2ada54f83217203d650183aa19835507d31b5c4",
+        "DX03C01": "e13c72d11a3cd935584eb01bd2ada54f83217203d650183aa19835507d31b5c4",
+        "DX04C01": "e13c72d11a3cd935584eb01bd2ada54f83217203d650183aa19835507d31b5c4"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "007",
+      "nearfield_channels": [
+        "DA01",
+        "DA02"
+      ],
+      "speakers": [
+        "P0197",
+        "P0198"
+      ],
+      "nearfield_label_end_seconds": 533.1,
+      "conversation_window_candidates_after_90s": 17,
+      "speakers_with_1s_registration": 1,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0197",
+          "target_label_seconds_0_90": 35.82,
+          "solo_seconds_0_90": 0,
+          "first_1s_ready_seconds": null,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": false,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 79,
+          "shorter_than_1s_fraction": 0.253165,
+          "eligible_solo_interval_count_0_90": 0,
+          "minimum_eligible_interval_seconds": 0.0,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0198",
+          "target_label_seconds_0_90": 55.39,
+          "solo_seconds_0_90": 6.17,
+          "first_1s_ready_seconds": 80.506,
+          "first_6s_ready_seconds": 86.626,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 83,
+          "shorter_than_1s_fraction": 0.168675,
+          "eligible_solo_interval_count_0_90": 3,
+          "minimum_eligible_interval_seconds": 0.59,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA01": "aa10ef33f6141c77706e52dfc17c0f761b577fbcaeae2751e1216c5ae668e7af",
+        "DA02": "00e920a3cc697e8c29e75fbd67a373aeebb03b1c2e63f7e7f36b330a34a41b5e",
+        "DX01C01": "16c1f918eab7a27150fa5cf173839bed923c37ffdca0b143bbbd4551bd903e70",
+        "DX02C01": "16c1f918eab7a27150fa5cf173839bed923c37ffdca0b143bbbd4551bd903e70",
+        "DX03C01": "16c1f918eab7a27150fa5cf173839bed923c37ffdca0b143bbbd4551bd903e70",
+        "DX04C01": "16c1f918eab7a27150fa5cf173839bed923c37ffdca0b143bbbd4551bd903e70"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "008",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0243",
+        "P0244"
+      ],
+      "nearfield_label_end_seconds": 872.0,
+      "conversation_window_candidates_after_90s": 28,
+      "speakers_with_1s_registration": 1,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0243",
+          "target_label_seconds_0_90": 19.3,
+          "solo_seconds_0_90": 0.67,
+          "first_1s_ready_seconds": null,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": false,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 53,
+          "shorter_than_1s_fraction": 0.415094,
+          "eligible_solo_interval_count_0_90": 1,
+          "minimum_eligible_interval_seconds": 0.67,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0244",
+          "target_label_seconds_0_90": 58.46,
+          "solo_seconds_0_90": 18.7,
+          "first_1s_ready_seconds": 11.25,
+          "first_6s_ready_seconds": 64.63,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 70,
+          "shorter_than_1s_fraction": 0.028571,
+          "eligible_solo_interval_count_0_90": 3,
+          "minimum_eligible_interval_seconds": 2.39,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "cabf05b31ae0070969a95105cf09491f2bae3af001bf5bdd263fb3231e4e9b5a",
+        "DA04": "5e04ddca5015c67ef048f2006e1e73948710c199d9dd8bbf4ffa18a1429aa005",
+        "DX01C01": "73faf890292372e83085f31a74cd9628ed4f5a4e70bb0ffd28de17ed6c0274b0",
+        "DX02C01": "73faf890292372e83085f31a74cd9628ed4f5a4e70bb0ffd28de17ed6c0274b0",
+        "DX03C01": "73faf890292372e83085f31a74cd9628ed4f5a4e70bb0ffd28de17ed6c0274b0",
+        "DX04C01": "73faf890292372e83085f31a74cd9628ed4f5a4e70bb0ffd28de17ed6c0274b0"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "009",
+      "nearfield_channels": [
+        "DA02",
+        "DA04"
+      ],
+      "speakers": [
+        "P0197",
+        "P0198"
+      ],
+      "nearfield_label_end_seconds": 661.396,
+      "conversation_window_candidates_after_90s": 23,
+      "speakers_with_1s_registration": 1,
+      "speakers_with_6s_registration": 0,
+      "speaker_registration": [
+        {
+          "speaker": "P0197",
+          "target_label_seconds_0_90": 40.3,
+          "solo_seconds_0_90": 0,
+          "first_1s_ready_seconds": null,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": false,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 120,
+          "shorter_than_1s_fraction": 0.366667,
+          "eligible_solo_interval_count_0_90": 0,
+          "minimum_eligible_interval_seconds": 0.0,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0198",
+          "target_label_seconds_0_90": 57.124,
+          "solo_seconds_0_90": 1.34,
+          "first_1s_ready_seconds": 86.086,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": true,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 101,
+          "shorter_than_1s_fraction": 0.158416,
+          "eligible_solo_interval_count_0_90": 1,
+          "minimum_eligible_interval_seconds": 1.34,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA02": "2841252887b07707df9cb279aed568e84c31328f0ec0b37e8f1ce55c33d3c34c",
+        "DA04": "b16c54eed331f453a3e4f4ace6ebc5ac6b94c507733c70cfbf7a941786333598",
+        "DX01C01": "4f82d71d45262f4d68cc60a1acdce11df54f1901c352dce5071df73b0319c55d",
+        "DX02C01": "4f82d71d45262f4d68cc60a1acdce11df54f1901c352dce5071df73b0319c55d",
+        "DX03C01": "4f82d71d45262f4d68cc60a1acdce11df54f1901c352dce5071df73b0319c55d",
+        "DX04C01": "4f82d71d45262f4d68cc60a1acdce11df54f1901c352dce5071df73b0319c55d"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "010",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0243",
+        "P0244"
+      ],
+      "nearfield_label_end_seconds": 893.61,
+      "conversation_window_candidates_after_90s": 30,
+      "speakers_with_1s_registration": 1,
+      "speakers_with_6s_registration": 0,
+      "speaker_registration": [
+        {
+          "speaker": "P0243",
+          "target_label_seconds_0_90": 56.28,
+          "solo_seconds_0_90": 3.1,
+          "first_1s_ready_seconds": 34.14,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": true,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 62,
+          "shorter_than_1s_fraction": 0.516129,
+          "eligible_solo_interval_count_0_90": 1,
+          "minimum_eligible_interval_seconds": 3.1,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0244",
+          "target_label_seconds_0_90": 27.75,
+          "solo_seconds_0_90": 0,
+          "first_1s_ready_seconds": null,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": false,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 84,
+          "shorter_than_1s_fraction": 0.095238,
+          "eligible_solo_interval_count_0_90": 0,
+          "minimum_eligible_interval_seconds": 0.0,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "2be0d593733b92aa15e3559e27c07b4dce9391dfe735a746ca6356b85b140889",
+        "DA04": "d1c7bb56f4b7a9fa825de11207687873bf7656b3b2c728b21496b4b6fe043d21",
+        "DX01C01": "f1ca0a8f72c74c6bf1c593f7430a66d08465c7ee87c43ee85c586fcc98e2e4c3",
+        "DX02C01": "f1ca0a8f72c74c6bf1c593f7430a66d08465c7ee87c43ee85c586fcc98e2e4c3",
+        "DX03C01": "f1ca0a8f72c74c6bf1c593f7430a66d08465c7ee87c43ee85c586fcc98e2e4c3",
+        "DX04C01": "f1ca0a8f72c74c6bf1c593f7430a66d08465c7ee87c43ee85c586fcc98e2e4c3"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "011",
+      "nearfield_channels": [
+        "DA01",
+        "DA03"
+      ],
+      "speakers": [
+        "P0253",
+        "P0254"
+      ],
+      "nearfield_label_end_seconds": 710.02,
+      "conversation_window_candidates_after_90s": 23,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 0,
+      "speaker_registration": [
+        {
+          "speaker": "P0253",
+          "target_label_seconds_0_90": 46.77,
+          "solo_seconds_0_90": 4.99,
+          "first_1s_ready_seconds": 15.316,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": true,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 131,
+          "shorter_than_1s_fraction": 0.145038,
+          "eligible_solo_interval_count_0_90": 4,
+          "minimum_eligible_interval_seconds": 0.53,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0254",
+          "target_label_seconds_0_90": 24.0,
+          "solo_seconds_0_90": 2.99,
+          "first_1s_ready_seconds": 11.926,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": true,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 105,
+          "shorter_than_1s_fraction": 0.428571,
+          "eligible_solo_interval_count_0_90": 4,
+          "minimum_eligible_interval_seconds": 0.61,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA01": "ad6757c87252ef4aabc55ba7866e7f7ff46a43712a8c5d18d588ca8ef3b0521c",
+        "DA03": "f5ea82071edcd16d3448be3ec880566f3dbcb3765161696fdb966c88c402b603",
+        "DX01C01": "038aba7a780366d40e46058c9af087dfd8e0230a41d15352b1ebc6b513f2fa72",
+        "DX02C01": "038aba7a780366d40e46058c9af087dfd8e0230a41d15352b1ebc6b513f2fa72",
+        "DX03C01": "038aba7a780366d40e46058c9af087dfd8e0230a41d15352b1ebc6b513f2fa72",
+        "DX04C01": "038aba7a780366d40e46058c9af087dfd8e0230a41d15352b1ebc6b513f2fa72"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "012",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0253",
+        "P0254"
+      ],
+      "nearfield_label_end_seconds": 887.666,
+      "conversation_window_candidates_after_90s": 31,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0253",
+          "target_label_seconds_0_90": 18.44,
+          "solo_seconds_0_90": 2.29,
+          "first_1s_ready_seconds": 20.116,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": true,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 113,
+          "shorter_than_1s_fraction": 0.265487,
+          "eligible_solo_interval_count_0_90": 3,
+          "minimum_eligible_interval_seconds": 0.66,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0254",
+          "target_label_seconds_0_90": 64.314,
+          "solo_seconds_0_90": 20.07,
+          "first_1s_ready_seconds": 27.906,
+          "first_6s_ready_seconds": 59.716,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 129,
+          "shorter_than_1s_fraction": 0.124031,
+          "eligible_solo_interval_count_0_90": 4,
+          "minimum_eligible_interval_seconds": 0.55,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "58af51d70d69196500e8349c47c59ef1b5bc5178116c48e95d619589a60e9ec2",
+        "DA04": "c3832fa4c9e62fcc29900ccf43ed7e7a9a23fd740c5e2a69e19dfd9a4c5b9c91",
+        "DX01C01": "92daef4050f537dbb9532de221fa4a3bf307b8dff7d1ec64355cbb459d4c3cb4",
+        "DX02C01": "92daef4050f537dbb9532de221fa4a3bf307b8dff7d1ec64355cbb459d4c3cb4",
+        "DX03C01": "92daef4050f537dbb9532de221fa4a3bf307b8dff7d1ec64355cbb459d4c3cb4",
+        "DX04C01": "92daef4050f537dbb9532de221fa4a3bf307b8dff7d1ec64355cbb459d4c3cb4"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "013",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0243",
+        "P0244"
+      ],
+      "nearfield_label_end_seconds": 705.86,
+      "conversation_window_candidates_after_90s": 22,
+      "speakers_with_1s_registration": 1,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0243",
+          "target_label_seconds_0_90": 9.69,
+          "solo_seconds_0_90": 0.97,
+          "first_1s_ready_seconds": null,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": false,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 73,
+          "shorter_than_1s_fraction": 0.657534,
+          "eligible_solo_interval_count_0_90": 1,
+          "minimum_eligible_interval_seconds": 0.97,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0244",
+          "target_label_seconds_0_90": 64.56,
+          "solo_seconds_0_90": 24.67,
+          "first_1s_ready_seconds": 16.77,
+          "first_6s_ready_seconds": 35.71,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 73,
+          "shorter_than_1s_fraction": 0.041096,
+          "eligible_solo_interval_count_0_90": 4,
+          "minimum_eligible_interval_seconds": 2.71,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "adf966b6f18362a7f4bb428c32be056f4ffd14ff51b5073d29c6ce84bf6112db",
+        "DA04": "79c31e651f35e9dab3d291fa4067d807a7c7f8f58a2164087cf0ea09c4db815b",
+        "DX01C01": "437738d3fb7e0752904ee952dc38bf6200998baa1333e3297ce13c069e7ea627",
+        "DX02C01": "437738d3fb7e0752904ee952dc38bf6200998baa1333e3297ce13c069e7ea627",
+        "DX03C01": "437738d3fb7e0752904ee952dc38bf6200998baa1333e3297ce13c069e7ea627",
+        "DX04C01": "437738d3fb7e0752904ee952dc38bf6200998baa1333e3297ce13c069e7ea627"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "014",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0243",
+        "P0244"
+      ],
+      "nearfield_label_end_seconds": 798.51,
+      "conversation_window_candidates_after_90s": 30,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0243",
+          "target_label_seconds_0_90": 19.22,
+          "solo_seconds_0_90": 3.03,
+          "first_1s_ready_seconds": 43.196,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": true,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 62,
+          "shorter_than_1s_fraction": 0.354839,
+          "eligible_solo_interval_count_0_90": 3,
+          "minimum_eligible_interval_seconds": 0.8,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0244",
+          "target_label_seconds_0_90": 63.34,
+          "solo_seconds_0_90": 37.99,
+          "first_1s_ready_seconds": 14.99,
+          "first_6s_ready_seconds": 19.99,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 138,
+          "shorter_than_1s_fraction": 0.050725,
+          "eligible_solo_interval_count_0_90": 10,
+          "minimum_eligible_interval_seconds": 0.94,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "1de4be3fbea47df04fb745fda6fa0588bc8351220899ad11b4541de8c3969293",
+        "DA04": "4eaefd91c6a5310a76bdf383d8d4ab85bd1a2cd6d6c37960fcab6e339f92be2d",
+        "DX01C01": "3ba1b74440f3bd13f1966eb9ffb3713d08db16747ed24d7ce207c2cd77e59186",
+        "DX02C01": "3ba1b74440f3bd13f1966eb9ffb3713d08db16747ed24d7ce207c2cd77e59186",
+        "DX03C01": "3ba1b74440f3bd13f1966eb9ffb3713d08db16747ed24d7ce207c2cd77e59186",
+        "DX04C01": "3ba1b74440f3bd13f1966eb9ffb3713d08db16747ed24d7ce207c2cd77e59186"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "015",
+      "nearfield_channels": [
+        "DA01",
+        "DA03"
+      ],
+      "speakers": [
+        "P0253",
+        "P0254"
+      ],
+      "nearfield_label_end_seconds": 725.386,
+      "conversation_window_candidates_after_90s": 28,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0253",
+          "target_label_seconds_0_90": 41.994,
+          "solo_seconds_0_90": 3.99,
+          "first_1s_ready_seconds": 10.636,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": true,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 130,
+          "shorter_than_1s_fraction": 0.276923,
+          "eligible_solo_interval_count_0_90": 3,
+          "minimum_eligible_interval_seconds": 0.8,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0254",
+          "target_label_seconds_0_90": 48.494,
+          "solo_seconds_0_90": 9.71,
+          "first_1s_ready_seconds": 41.626,
+          "first_6s_ready_seconds": 46.626,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 132,
+          "shorter_than_1s_fraction": 0.30303,
+          "eligible_solo_interval_count_0_90": 2,
+          "minimum_eligible_interval_seconds": 0.62,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA01": "23698dd6643bc5dcc34d21efc2a9f81fd05b8a6c6ee2599681c9ee615f069f45",
+        "DA03": "0321945b670ace885f01d595f18312c4f9e5106833dbb279dce88c89b7166b49",
+        "DX01C01": "fedd440ebe9c0018a5d795d533bbcbaa5c87856aab802b51a6d5fcc0ed92f89e",
+        "DX02C01": "fedd440ebe9c0018a5d795d533bbcbaa5c87856aab802b51a6d5fcc0ed92f89e",
+        "DX03C01": "fedd440ebe9c0018a5d795d533bbcbaa5c87856aab802b51a6d5fcc0ed92f89e",
+        "DX04C01": "fedd440ebe9c0018a5d795d533bbcbaa5c87856aab802b51a6d5fcc0ed92f89e"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "016",
+      "nearfield_channels": [
+        "DA02",
+        "DA04"
+      ],
+      "speakers": [
+        "P0197",
+        "P0198"
+      ],
+      "nearfield_label_end_seconds": 751.371,
+      "conversation_window_candidates_after_90s": 28,
+      "speakers_with_1s_registration": 1,
+      "speakers_with_6s_registration": 1,
+      "speaker_registration": [
+        {
+          "speaker": "P0197",
+          "target_label_seconds_0_90": 39.04,
+          "solo_seconds_0_90": 7.77,
+          "first_1s_ready_seconds": 3.841,
+          "first_6s_ready_seconds": 56.33,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 119,
+          "shorter_than_1s_fraction": 0.310924,
+          "eligible_solo_interval_count_0_90": 2,
+          "minimum_eligible_interval_seconds": 3.73,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0198",
+          "target_label_seconds_0_90": 44.589,
+          "solo_seconds_0_90": 0,
+          "first_1s_ready_seconds": null,
+          "first_6s_ready_seconds": null,
+          "registration_1s_available": false,
+          "registration_6s_available": false,
+          "utterance_count_0_90": 123,
+          "shorter_than_1s_fraction": 0.252033,
+          "eligible_solo_interval_count_0_90": 0,
+          "minimum_eligible_interval_seconds": 0.0,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA02": "1b6bd450d35114697a52d3315f527f77d55f3e5ef6bcc043cfdf614c45c9c762",
+        "DA04": "50010d63c92a988e746105c5b89508d466d000fdfb481ef21e7962f8a4ac0d9d",
+        "DX01C01": "96ef250c99eaa52a6db96f4e377c51112b4cd0c28103cea3b7a20141ab83e6a2",
+        "DX02C01": "96ef250c99eaa52a6db96f4e377c51112b4cd0c28103cea3b7a20141ab83e6a2",
+        "DX03C01": "96ef250c99eaa52a6db96f4e377c51112b4cd0c28103cea3b7a20141ab83e6a2",
+        "DX04C01": "96ef250c99eaa52a6db96f4e377c51112b4cd0c28103cea3b7a20141ab83e6a2"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "017",
+      "nearfield_channels": [
+        "DA01",
+        "DA03"
+      ],
+      "speakers": [
+        "P0253",
+        "P0254"
+      ],
+      "nearfield_label_end_seconds": 830.45,
+      "conversation_window_candidates_after_90s": 34,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 2,
+      "speaker_registration": [
+        {
+          "speaker": "P0253",
+          "target_label_seconds_0_90": 36.7,
+          "solo_seconds_0_90": 10.23,
+          "first_1s_ready_seconds": 18.06,
+          "first_6s_ready_seconds": 57.266,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 180,
+          "shorter_than_1s_fraction": 0.327778,
+          "eligible_solo_interval_count_0_90": 9,
+          "minimum_eligible_interval_seconds": 0.5,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0254",
+          "target_label_seconds_0_90": 26.29,
+          "solo_seconds_0_90": 10.85,
+          "first_1s_ready_seconds": 5.69,
+          "first_6s_ready_seconds": 45.39,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 197,
+          "shorter_than_1s_fraction": 0.416244,
+          "eligible_solo_interval_count_0_90": 9,
+          "minimum_eligible_interval_seconds": 0.64,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA01": "6904a568fad3a88cda5e4cefae858289e58d056a869bb08692f47a88c09953b2",
+        "DA03": "627af2fa9857fcfff1629b75a075a0e1071a4ebd99046a4b02bce70c898308b3",
+        "DX01C01": "5d7029f04a87304c8527961883501086714207e4c454eecefa3e3f7aa6928b98",
+        "DX02C01": "5d7029f04a87304c8527961883501086714207e4c454eecefa3e3f7aa6928b98",
+        "DX03C01": "5d7029f04a87304c8527961883501086714207e4c454eecefa3e3f7aa6928b98",
+        "DX04C01": "5d7029f04a87304c8527961883501086714207e4c454eecefa3e3f7aa6928b98"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    },
+    {
+      "source_split": "Eval2",
+      "session": "018",
+      "nearfield_channels": [
+        "DA03",
+        "DA04"
+      ],
+      "speakers": [
+        "P0243",
+        "P0244"
+      ],
+      "nearfield_label_end_seconds": 840.17,
+      "conversation_window_candidates_after_90s": 29,
+      "speakers_with_1s_registration": 2,
+      "speakers_with_6s_registration": 2,
+      "speaker_registration": [
+        {
+          "speaker": "P0243",
+          "target_label_seconds_0_90": 41.61,
+          "solo_seconds_0_90": 25.32,
+          "first_1s_ready_seconds": 5.73,
+          "first_6s_ready_seconds": 19.29,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 76,
+          "shorter_than_1s_fraction": 0.605263,
+          "eligible_solo_interval_count_0_90": 5,
+          "minimum_eligible_interval_seconds": 1.39,
+          "low_energy_target_fraction": null
+        },
+        {
+          "speaker": "P0244",
+          "target_label_seconds_0_90": 36.57,
+          "solo_seconds_0_90": 10.96,
+          "first_1s_ready_seconds": 40.38,
+          "first_6s_ready_seconds": 47.31,
+          "registration_1s_available": true,
+          "registration_6s_available": true,
+          "utterance_count_0_90": 140,
+          "shorter_than_1s_fraction": 0.15,
+          "eligible_solo_interval_count_0_90": 7,
+          "minimum_eligible_interval_seconds": 0.62,
+          "low_energy_target_fraction": null
+        }
+      ],
+      "textgrid_sha256": {
+        "DA03": "29aab5b21be45c1204de184910584ae4d8ccd558bc09f27644be889b85d07194",
+        "DA04": "f7b189f1183ba560f0ead1370028abea76a1b831482aea666e66580378a4f403",
+        "DX01C01": "ef17cc1daa372f3703fedc529084ba0bff8a2f7e7c616a84ed579288ab5c4821",
+        "DX02C01": "ef17cc1daa372f3703fedc529084ba0bff8a2f7e7c616a84ed579288ab5c4821",
+        "DX03C01": "ef17cc1daa372f3703fedc529084ba0bff8a2f7e7c616a84ed579288ab5c4821",
+        "DX04C01": "ef17cc1daa372f3703fedc529084ba0bff8a2f7e7c616a84ed579288ab5c4821"
+      },
+      "member_count_textgrid": 6,
+      "dev_speaker_overlap": []
+    }
+  ]
+}
