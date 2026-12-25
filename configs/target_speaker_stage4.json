@@ -1,0 +1,120 @@
+{
+  "version": "stage4_cosine_protection_v1",
+  "base_config": "configs/target_speaker_v1.json",
+  "stage2_config": "configs/target_speaker_stage2.json",
+  "stage3_config": "configs/target_speaker_stage3.json",
+  "local_dir": "results/local/target_speaker_v1/stage4",
+  "public_dir": "results/public/target_speaker_v1/stage4",
+  "calibration_sessions": [
+    "002",
+    "012",
+    "013"
+  ],
+  "bootstrap_seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+  ],
+  "anchor_cosine": 0.3,
+  "active_fraction": 0.05,
+  "maximum_island_seconds": 1.5,
+  "nearby_anchor_seconds": 0.75,
+  "low_energy_drop_db": 6,
+  "selection": {
+    "cer_allowance": 0.005,
+    "absent_allowance": 0.05,
+    "absent_weight": 0.05,
+    "silence_weight": 0.01
+  },
+  "variants": [
+    {
+      "name": "cosine_original",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.1,
+      "protection": "none"
+    },
+    {
+      "name": "run_05",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 0.5,
+      "margin_seconds": 0.1,
+      "protection": "none"
+    },
+    {
+      "name": "run_15",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1.5,
+      "margin_seconds": 0.1,
+      "protection": "none"
+    },
+    {
+      "name": "margin_025",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.25,
+      "protection": "none"
+    },
+    {
+      "name": "margin_05",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.5,
+      "protection": "none"
+    },
+    {
+      "name": "cosine_015",
+      "cosine_bound": 0.15,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.1,
+      "protection": "none"
+    },
+    {
+      "name": "cosine_025",
+      "cosine_bound": 0.25,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.1,
+      "protection": "none"
+    },
+    {
+      "name": "anchor_05",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.1,
+      "protection": "anchor",
+      "expansion_seconds": 0.5
+    },
+    {
+      "name": "anchor_10",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.1,
+      "protection": "anchor",
+      "expansion_seconds": 1
+    },
+    {
+      "name": "short_island",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.1,
+      "protection": "short"
+    },
+    {
+      "name": "low_energy",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.1,
+      "protection": "low_energy"
+    },
+    {
+      "name": "short_energy",
+      "cosine_bound": 0.2,
+      "minimum_run_seconds": 1,
+      "margin_seconds": 0.1,
+      "protection": "short_energy"
+    }
+  ],
+  "scope": "Development-selected exploratory study. Previously inspected internal evaluation speaker pairs. Fresh independent confirmation pending."
+}

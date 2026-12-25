@@ -1,0 +1,4 @@
+method,target_only_energy_retention_valid_windows,target_only_energy_retention_mean,competitor_only_energy_retention_valid_windows,competitor_only_energy_retention_mean
+anchor_05,143,0.967114323185452,130,0.6904367349061041
+cosine_025,143,0.9272322794190506,130,0.41652052217919416
+cosine_original,143,0.9658269274492326,130,0.6419207357460597

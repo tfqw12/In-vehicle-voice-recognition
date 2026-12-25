@@ -1,0 +1,9 @@
+method,stratum,utterances,reference_units,substitutions,deletions,insertions
+cosine_original,all,641,8336,1505,2115,974
+cosine_original,energy_le_dev_q25,47,221,52,120,80
+cosine_original,overlap_boundary_le_300ms,233,2580,506,688,284
+cosine_original,short_le_1s,139,348,109,129,239
+hard_025,all,641,8336,1444,2341,592
+hard_025,energy_le_dev_q25,47,221,57,128,46
+hard_025,overlap_boundary_le_300ms,233,2580,475,774,168
+hard_025,short_le_1s,139,348,100,162,173

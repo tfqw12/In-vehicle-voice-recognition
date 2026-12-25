@@ -107,3 +107,15 @@ python scripts/target_benchmark/presence_gate.py
 项目原始代码采用 Apache-2.0。数据与上游组件的归属和许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。AISHELL-5 Dev 的 OpenSLR 159 目录标注 CC BY-SA 4.0。
 
 软件引用元数据见 `CITATION.cff`。使用基准时也请引用数据集、识别模型与提取模型的原论文。
+
+## 第四阶段持续余弦门控
+
+第四阶段已完成十二组硬门控与保护候选的开发筛选，并在冻结后的内部评测中比较原规则、0.5 秒目标声纹邻域保护和余弦阈值 0.25。主保护方案在开发部分的收益未在内部评测复现。阈值 0.25 的 CER 为 53.31%，原规则为 56.45%，同时总删除从 2115 增至 2341。默认配置继续保持原样。
+
+六组软衰减后续筛选保留完整负结果。短 VAD 岛软衰减恢复部分开发删除，目标缺席非空率从 2/12 升至 3/12，未通过冻结评测筛选。
+
+完整协议见 [STAGE4_PROTOCOL.md](docs/STAGE4_PROTOCOL.md)，结果见 [第四阶段报告](results/public/target_speaker_v1/stage4/report.md) 与 [软衰减报告](results/public/target_speaker_v1/stage4/soft_followup/report.md)。作者指南访问记录见 [APPLIED_ACOUSTICS_CHECK.md](docs/APPLIED_ACOUSTICS_CHECK.md)。
+
+```bash
+PYTHON=python bash scripts/run_target_stage4.sh
+```

@@ -53,3 +53,17 @@ The current dataset has two training identities, four internal evaluation identi
 ## Writing work that can proceed
 
 Prepare the dataset protocol, reproducibility statement, implementation description, measured failure analysis and tables. Verify current journal instructions, complete related-work references and establish the contribution against closely related target-speaker detection, extraction and selective ASR studies before finalizing a submission claim. No external submission has been made.
+
+## Stage-4 deterministic protection follow-up
+
+Twelve development candidates tested negative-run duration, edge protection, cosine bounds, neighboring target evidence, short VAD islands and observable low-energy protection. All choices used calibration sessions 002, 012 and 013. The primary deletion-constrained choice was a 0.5-second neighborhood around cosine evidence of at least 0.3. A cosine bound of 0.25 was retained as the secondary efficacy choice.
+
+The primary protection reached internal CER 57.02% against 56.45% for the original deterministic rule. It reduced total deletions by 11 and increased insertions by 51. Short-utterance deletion increased by one, and low-energy deletion was unchanged. Its restored samples covered approximately 2.47 seconds of exclusive target activity and 10.25 seconds of exclusive competing activity across target tasks. This supplies an interpretable negative result for neighborhood restoration.
+
+The cosine-0.25 secondary reached internal CER 53.31%, with 1444 substitutions, 2341 deletions and 659 insertions over 8336 reference characters. Compared with the original cosine rule, the CER difference was -3.143 percentage points with a session-bootstrap interval of [-6.386, -0.652] for seed 42. Both internal pairs improved. Deletions increased by 226, including increases in short and low-energy strata. The lower CER therefore accompanies a measurable target-retention cost. Preserve both operating points in the manuscript.
+
+Six development-only soft-attenuation candidates followed this analysis. Uniform and uncertainty-conditioned attenuation reduced some deletions while admitting more insertions. Short-VAD-island attenuation at gain 0.3 restored 22 development deletions relative to the stronger hard gate, including four short and four low-energy deletions. Target-absent nonempty output changed from 2/12 to 3/12 and exceeded the additional screening allowance. No new soft candidate advanced to frozen internal evaluation. The additional rescue-selection criterion was introduced after reading the development screen and is documented in selection_history.json.
+
+The paired runtime study used twelve session windows and batch one. The stronger hard gate had P50 2.361 seconds, P95 6.057 seconds, RTF 0.122, allocated peak about 4.61 GiB and reserved peak about 6.85 GiB. Disk read, uncached features, extraction, routing and ASR were included, with enrollment prepared separately. Existing local 8-GB hardware remains adequate for these experiments.
+
+These findings add a reproducible operating-point study and interpretable failure analysis. Submission validation should prioritize independent identities and acoustic conditions, upstream deletion, and a second extraction architecture. Author-guide access remains pending after repeated official-page HTTP 403 responses.

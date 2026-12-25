@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": {
+    "soft_source_frozen": true,
+    "selection_provenance": true,
+    "evaluation_coverage": true,
+    "selection_data_only_calibration": true,
+    "development_choice_reproduced": true,
+    "development_rescue_reproduced": true,
+    "waveform_rules_recomputed": true,
+    "exact_zero_guard": true,
+    "public_counts_recomputed": true
+  },
+  "development_tasks": 528,
+  "evaluation_tasks": 912,
+  "soft_source_sha256": "6631e7d6814c8bdccf85fcba323ba1c0491271f86cc6630f1c7b481e91b4b2f2"
+}

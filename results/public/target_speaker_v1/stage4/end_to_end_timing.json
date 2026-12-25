@@ -1,0 +1,630 @@
+{
+  "summary": [
+    {
+      "method": "anchor_05",
+      "n": 12,
+      "p50_seconds": 2.397805525000024,
+      "p95_seconds": 6.1523720102500015,
+      "rtf": 0.12419421573008331,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7014.0
+    },
+    {
+      "method": "cosine_025",
+      "n": 12,
+      "p50_seconds": 2.360749064999993,
+      "p95_seconds": 6.057267460750011,
+      "rtf": 0.12180860015131244,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7014.0
+    },
+    {
+      "method": "cosine_original",
+      "n": 12,
+      "p50_seconds": 2.288822004999986,
+      "p95_seconds": 6.296259866250022,
+      "rtf": 0.12454776826296207,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7014.0
+    },
+    {
+      "method": "wesep_verify_zero_guard",
+      "n": 12,
+      "p50_seconds": 2.7301124339999774,
+      "p95_seconds": 6.083761217949984,
+      "rtf": 0.11731201492522882,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7014.0
+    }
+  ],
+  "records": [
+    {
+      "source_id": "s015_P0111_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 23.076,
+      "frontend_seconds": 1.730472635999945,
+      "asr_seconds": 2.2740123739999945,
+      "end_to_end_seconds": 4.004485009999939,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3455.50048828125,
+      "peak_reserved_mb": 4838.0
+    },
+    {
+      "source_id": "s010_P0111_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 24.936,
+      "frontend_seconds": 1.575710015000027,
+      "asr_seconds": 6.530999939968751e-06,
+      "end_to_end_seconds": 1.575716545999967,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3600.12353515625,
+      "peak_reserved_mb": 5064.0
+    },
+    {
+      "source_id": "s017_P0111_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 21.141,
+      "frontend_seconds": 1.1806362890000628,
+      "asr_seconds": 0.43936279899992314,
+      "end_to_end_seconds": 1.619999087999986,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3301.60498046875,
+      "peak_reserved_mb": 4560.0
+    },
+    {
+      "source_id": "s014_P0181_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 28.887,
+      "frontend_seconds": 1.7491712739999912,
+      "asr_seconds": 5.9779999901365954e-06,
+      "end_to_end_seconds": 1.7491772519999813,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3911.01416015625,
+      "peak_reserved_mb": 5608.0
+    },
+    {
+      "source_id": "s004_P0181_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 24.097,
+      "frontend_seconds": 1.6842935419999776,
+      "asr_seconds": 2.007671866999999,
+      "end_to_end_seconds": 3.6919654089999767,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3535.72119140625,
+      "peak_reserved_mb": 4976.0
+    },
+    {
+      "source_id": "s017_P0111_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 21.141,
+      "frontend_seconds": 1.460689739999907,
+      "asr_seconds": 0.38646384200001194,
+      "end_to_end_seconds": 1.847153581999919,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3301.60498046875,
+      "peak_reserved_mb": 4560.0
+    },
+    {
+      "source_id": "s017_P0111_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 21.141,
+      "frontend_seconds": 1.0426965899999914,
+      "asr_seconds": 0.4260080230000085,
+      "end_to_end_seconds": 1.4687046129999999,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3301.60498046875,
+      "peak_reserved_mb": 4560.0
+    },
+    {
+      "source_id": "s009_P0111_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 23.152,
+      "frontend_seconds": 1.2998399209999434,
+      "asr_seconds": 3.9246085260000427,
+      "end_to_end_seconds": 5.224448446999986,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3461.20654296875,
+      "peak_reserved_mb": 4850.0
+    },
+    {
+      "source_id": "s008_P0181_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 21.44,
+      "frontend_seconds": 1.213641650999989,
+      "asr_seconds": 2.109045079999987,
+      "end_to_end_seconds": 3.322686730999976,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3323.6533203125,
+      "peak_reserved_mb": 4600.0
+    },
+    {
+      "source_id": "s010_P0111_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 24.936,
+      "frontend_seconds": 1.0377336610000611,
+      "asr_seconds": 4.809999950339261e-06,
+      "end_to_end_seconds": 1.0377384710000115,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3600.12353515625,
+      "peak_reserved_mb": 5064.0
+    },
+    {
+      "source_id": "s007_P0111_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 20.407,
+      "frontend_seconds": 1.420303630000035,
+      "asr_seconds": 1.057382533000009,
+      "end_to_end_seconds": 2.477686163000044,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3242.2958984375,
+      "peak_reserved_mb": 4460.0
+    },
+    {
+      "source_id": "s016_P0181_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 23.325,
+      "frontend_seconds": 1.4396283500000209,
+      "asr_seconds": 8.039000022108667e-06,
+      "end_to_end_seconds": 1.439636389000043,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3473.3994140625,
+      "peak_reserved_mb": 4848.0
+    },
+    {
+      "source_id": "s007_P0111_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 20.407,
+      "frontend_seconds": 1.3980651549999266,
+      "asr_seconds": 1.1948449070000606,
+      "end_to_end_seconds": 2.592910061999987,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3242.2958984375,
+      "peak_reserved_mb": 4460.0
+    },
+    {
+      "source_id": "s004_P0181_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 24.097,
+      "frontend_seconds": 1.8206555360000038,
+      "asr_seconds": 2.0236159840000028,
+      "end_to_end_seconds": 3.8442715200000066,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3535.72119140625,
+      "peak_reserved_mb": 4976.0
+    },
+    {
+      "source_id": "s004_P0181_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 24.097,
+      "frontend_seconds": 1.3535690569999588,
+      "asr_seconds": 2.3660859629999322,
+      "end_to_end_seconds": 3.719655019999891,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3535.72119140625,
+      "peak_reserved_mb": 4976.0
+    },
+    {
+      "source_id": "s015_P0111_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 23.076,
+      "frontend_seconds": 1.7099810409999918,
+      "asr_seconds": 2.3614190859999553,
+      "end_to_end_seconds": 4.071400126999947,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3455.50048828125,
+      "peak_reserved_mb": 4838.0
+    },
+    {
+      "source_id": "s010_P0111_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 24.936,
+      "frontend_seconds": 1.4787786260000075,
+      "asr_seconds": 6.071999905543635e-06,
+      "end_to_end_seconds": 1.478784697999913,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3600.12353515625,
+      "peak_reserved_mb": 5064.0
+    },
+    {
+      "source_id": "s008_P0181_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 21.44,
+      "frontend_seconds": 1.2955346429999963,
+      "asr_seconds": 1.0223902440000074,
+      "end_to_end_seconds": 2.3179248870000038,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3323.6533203125,
+      "peak_reserved_mb": 4600.0
+    },
+    {
+      "source_id": "s014_P0181_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 28.887,
+      "frontend_seconds": 1.3549277559999382,
+      "asr_seconds": 5.317000045579334e-06,
+      "end_to_end_seconds": 1.3549330729999838,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3911.01416015625,
+      "peak_reserved_mb": 5608.0
+    },
+    {
+      "source_id": "s005_P0181_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 26.825,
+      "frontend_seconds": 1.2967761049999353,
+      "asr_seconds": 0.33898346400007995,
+      "end_to_end_seconds": 1.6357595690000153,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3749.802734375,
+      "peak_reserved_mb": 5336.0
+    },
+    {
+      "source_id": "s009_P0111_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 23.152,
+      "frontend_seconds": 1.8685728259999905,
+      "asr_seconds": 3.9802067809999926,
+      "end_to_end_seconds": 5.848779606999983,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3461.20654296875,
+      "peak_reserved_mb": 4850.0
+    },
+    {
+      "source_id": "s008_P0181_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 21.44,
+      "frontend_seconds": 1.3552357859999802,
+      "asr_seconds": 0.9322922000000062,
+      "end_to_end_seconds": 2.2875279859999864,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3323.6533203125,
+      "peak_reserved_mb": 4600.0
+    },
+    {
+      "source_id": "s015_P0111_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 23.076,
+      "frontend_seconds": 1.7375716820000662,
+      "asr_seconds": 2.3255823499999906,
+      "end_to_end_seconds": 4.063154032000057,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3455.50048828125,
+      "peak_reserved_mb": 4838.0
+    },
+    {
+      "source_id": "s007_P0111_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 20.407,
+      "frontend_seconds": 1.1355132229999754,
+      "asr_seconds": 1.0020249140000033,
+      "end_to_end_seconds": 2.1375381369999786,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3242.2958984375,
+      "peak_reserved_mb": 4460.0
+    },
+    {
+      "source_id": "s016_P0181_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 23.325,
+      "frontend_seconds": 0.9618045519999896,
+      "asr_seconds": 6.4950000933095e-06,
+      "end_to_end_seconds": 0.9618110470000829,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3473.3994140625,
+      "peak_reserved_mb": 4848.0
+    },
+    {
+      "source_id": "s009_P0111_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 23.152,
+      "frontend_seconds": 1.7250188759999219,
+      "asr_seconds": 3.6072648730000765,
+      "end_to_end_seconds": 5.332283748999998,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3461.20654296875,
+      "peak_reserved_mb": 4850.0
+    },
+    {
+      "source_id": "s006_P0111_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 39.162,
+      "frontend_seconds": 3.391308693000042,
+      "asr_seconds": 3.806592136000063,
+      "end_to_end_seconds": 7.197900829000105,
+      "asr_skipped": false,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7014.0
+    },
+    {
+      "source_id": "s010_P0111_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 24.936,
+      "frontend_seconds": 1.4516134790000024,
+      "asr_seconds": 5.936999968980672e-06,
+      "end_to_end_seconds": 1.4516194159999714,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3600.12353515625,
+      "peak_reserved_mb": 5064.0
+    },
+    {
+      "source_id": "s016_P0181_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 23.325,
+      "frontend_seconds": 1.4314338509999516,
+      "asr_seconds": 8.395000008931675e-06,
+      "end_to_end_seconds": 1.4314422459999605,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3473.3994140625,
+      "peak_reserved_mb": 4848.0
+    },
+    {
+      "source_id": "s009_P0111_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 23.152,
+      "frontend_seconds": 1.7101943129999881,
+      "asr_seconds": 3.4990516899999875,
+      "end_to_end_seconds": 5.209246002999976,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3461.20654296875,
+      "peak_reserved_mb": 4850.0
+    },
+    {
+      "source_id": "s005_P0181_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 26.825,
+      "frontend_seconds": 1.325485931000003,
+      "asr_seconds": 0.30777206000004753,
+      "end_to_end_seconds": 1.6332579910000504,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3749.802734375,
+      "peak_reserved_mb": 5336.0
+    },
+    {
+      "source_id": "s003_P0181_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 34.167,
+      "frontend_seconds": 2.1932666809999546,
+      "asr_seconds": 3.365286943000001,
+      "end_to_end_seconds": 5.558553623999956,
+      "asr_skipped": false,
+      "peak_allocated_mb": 4327.14599609375,
+      "peak_reserved_mb": 6334.0
+    },
+    {
+      "source_id": "s016_P0181_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 23.325,
+      "frontend_seconds": 1.4637167199999794,
+      "asr_seconds": 5.654999995385879e-06,
+      "end_to_end_seconds": 1.4637223749999748,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3473.3994140625,
+      "peak_reserved_mb": 4848.0
+    },
+    {
+      "source_id": "s004_P0181_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 24.097,
+      "frontend_seconds": 1.7172765400000571,
+      "asr_seconds": 1.7860007939999605,
+      "end_to_end_seconds": 3.5032773340000176,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3535.72119140625,
+      "peak_reserved_mb": 4976.0
+    },
+    {
+      "source_id": "s005_P0181_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 26.825,
+      "frontend_seconds": 1.3338069960000212,
+      "asr_seconds": 0.35991831899991666,
+      "end_to_end_seconds": 1.6937253149999378,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3749.802734375,
+      "peak_reserved_mb": 5336.0
+    },
+    {
+      "source_id": "s008_P0181_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 21.44,
+      "frontend_seconds": 1.4351631419999649,
+      "asr_seconds": 0.6934249260000342,
+      "end_to_end_seconds": 2.128588067999999,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3323.6533203125,
+      "peak_reserved_mb": 4600.0
+    },
+    {
+      "source_id": "s007_P0111_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 20.407,
+      "frontend_seconds": 1.4251168099999632,
+      "asr_seconds": 0.8649992140000222,
+      "end_to_end_seconds": 2.2901160239999854,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3242.2958984375,
+      "peak_reserved_mb": 4460.0
+    },
+    {
+      "source_id": "s014_P0181_conversation_00",
+      "method": "cosine_original",
+      "audio_seconds": 28.887,
+      "frontend_seconds": 1.6804563519999647,
+      "asr_seconds": 6.221000035111501e-06,
+      "end_to_end_seconds": 1.6804625729999998,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3911.01416015625,
+      "peak_reserved_mb": 5608.0
+    },
+    {
+      "source_id": "s003_P0181_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 34.167,
+      "frontend_seconds": 1.9687623460000623,
+      "asr_seconds": 4.33122837499991,
+      "end_to_end_seconds": 6.299990720999972,
+      "asr_skipped": false,
+      "peak_allocated_mb": 4327.14599609375,
+      "peak_reserved_mb": 6334.0
+    },
+    {
+      "source_id": "s006_P0111_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 39.162,
+      "frontend_seconds": 2.1055375199999844,
+      "asr_seconds": 3.80130865000001,
+      "end_to_end_seconds": 5.906846169999994,
+      "asr_skipped": false,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7014.0
+    },
+    {
+      "source_id": "s006_P0111_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 39.162,
+      "frontend_seconds": 2.858381197999961,
+      "asr_seconds": 3.877706709999984,
+      "end_to_end_seconds": 6.736087907999945,
+      "asr_skipped": false,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7014.0
+    },
+    {
+      "source_id": "s017_P0111_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 21.141,
+      "frontend_seconds": 1.3048743640000566,
+      "asr_seconds": 0.3977315219999582,
+      "end_to_end_seconds": 1.7026058860000148,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3301.60498046875,
+      "peak_reserved_mb": 4560.0
+    },
+    {
+      "source_id": "s003_P0181_conversation_00",
+      "method": "cosine_025",
+      "audio_seconds": 34.167,
+      "frontend_seconds": 2.2374776200000497,
+      "asr_seconds": 3.264391293000017,
+      "end_to_end_seconds": 5.501868913000067,
+      "asr_skipped": false,
+      "peak_allocated_mb": 4327.14599609375,
+      "peak_reserved_mb": 6334.0
+    },
+    {
+      "source_id": "s015_P0111_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 23.076,
+      "frontend_seconds": 1.306526993000034,
+      "asr_seconds": 2.1802181540000447,
+      "end_to_end_seconds": 3.4867451470000788,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3455.50048828125,
+      "peak_reserved_mb": 4838.0
+    },
+    {
+      "source_id": "s014_P0181_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 28.887,
+      "frontend_seconds": 1.6924051680000503,
+      "asr_seconds": 9.703999921839568e-06,
+      "end_to_end_seconds": 1.692414871999972,
+      "asr_skipped": true,
+      "peak_allocated_mb": 3911.01416015625,
+      "peak_reserved_mb": 5608.0
+    },
+    {
+      "source_id": "s003_P0181_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 34.167,
+      "frontend_seconds": 2.2070596119999664,
+      "asr_seconds": 3.61457563700003,
+      "end_to_end_seconds": 5.821635248999996,
+      "asr_skipped": false,
+      "peak_allocated_mb": 4327.14599609375,
+      "peak_reserved_mb": 6334.0
+    },
+    {
+      "source_id": "s006_P0111_conversation_00",
+      "method": "anchor_05",
+      "audio_seconds": 39.162,
+      "frontend_seconds": 2.7602965840000024,
+      "asr_seconds": 3.763132808000023,
+      "end_to_end_seconds": 6.5234293920000255,
+      "asr_skipped": false,
+      "peak_allocated_mb": 4724.3388671875,
+      "peak_reserved_mb": 7014.0
+    },
+    {
+      "source_id": "s005_P0181_conversation_00",
+      "method": "wesep_verify_zero_guard",
+      "audio_seconds": 26.825,
+      "frontend_seconds": 1.1436338500000147,
+      "asr_seconds": 0.3741400889999795,
+      "end_to_end_seconds": 1.5177739389999942,
+      "asr_skipped": false,
+      "peak_allocated_mb": 3749.802734375,
+      "peak_reserved_mb": 5336.0
+    }
+  ],
+  "model_load_seconds": 14.121985363000022,
+  "enrollment_setup": [
+    {
+      "session": "003",
+      "seconds": 0.6215631329999951
+    },
+    {
+      "session": "004",
+      "seconds": 0.01262120900003083
+    },
+    {
+      "session": "005",
+      "seconds": 0.016671148000000358
+    },
+    {
+      "session": "006",
+      "seconds": 0.012498239999899852
+    },
+    {
+      "session": "007",
+      "seconds": 0.01182609800002865
+    },
+    {
+      "session": "008",
+      "seconds": 0.012658837000003587
+    },
+    {
+      "session": "009",
+      "seconds": 0.011694999999917854
+    },
+    {
+      "session": "010",
+      "seconds": 0.012368507000019235
+    },
+    {
+      "session": "014",
+      "seconds": 0.011631235999971068
+    },
+    {
+      "session": "015",
+      "seconds": 0.015226800000050389
+    },
+    {
+      "session": "016",
+      "seconds": 0.012248231000057785
+    },
+    {
+      "session": "017",
+      "seconds": 0.01813613299998451
+    }
+  ],
+  "source_sha256": "bbda02e10b05904225c8ae5006249d6aa01cccc8fd5b43f9d4a7ffe687f81ecc",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "backend": {
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false
+  },
+  "scope": "Stage-4 paired 12-session batch-one study with fixed cuDNN settings. Disk and uncached features included. Enrollment prepared separately. Offline 2-second contexts. Timing outputs are separate from frozen quality hypotheses."
+}

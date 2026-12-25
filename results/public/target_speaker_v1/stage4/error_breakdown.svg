@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="440" viewBox="0 0 940 440">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#202124">
+<text x="24" y="30" font-size="19">Target-speaker error decomposition</text>
+<text x="24" y="53" font-size="12">Adaptive internal validation, 12 sessions, 8,336 reference characters</text>
+<line x1="240" x2="240" y1="75" y2="380" stroke="#e5e7eb"/>
+<text x="240" y="400" font-size="11" text-anchor="middle">0</text>
+<line x1="360" x2="360" y1="75" y2="380" stroke="#e5e7eb"/>
+<text x="360" y="400" font-size="11" text-anchor="middle">20</text>
+<line x1="480" x2="480" y1="75" y2="380" stroke="#e5e7eb"/>
+<text x="480" y="400" font-size="11" text-anchor="middle">40</text>
+<line x1="600" x2="600" y1="75" y2="380" stroke="#e5e7eb"/>
+<text x="600" y="400" font-size="11" text-anchor="middle">60</text>
+<line x1="720" x2="720" y1="75" y2="380" stroke="#e5e7eb"/>
+<text x="720" y="400" font-size="11" text-anchor="middle">80</text>
+<line x1="840" x2="840" y1="75" y2="380" stroke="#e5e7eb"/>
+<text x="840" y="400" font-size="11" text-anchor="middle">100</text>
+<text x="228" y="112" text-anchor="end" font-size="13">wesep_verify</text>
+<rect x="240.000" y="90" width="120.489" height="34" fill="#4e79a7"/>
+<text x="300.245" y="112" text-anchor="middle" font-size="12" fill="white">20.1</text>
+<rect x="360.489" y="90" width="135.461" height="34" fill="#e15759"/>
+<text x="428.220" y="112" text-anchor="middle" font-size="12" fill="white">22.6</text>
+<rect x="495.950" y="90" width="128.695" height="34" fill="#f2b134"/>
+<text x="560.298" y="112" text-anchor="middle" font-size="12" fill="white">21.4</text>
+<text x="633.645" y="112" font-size="13">CER 64.11%</text>
+<text x="228" y="187" text-anchor="end" font-size="13">anchor_05</text>
+<rect x="240.000" y="165" width="108.829" height="34" fill="#4e79a7"/>
+<text x="294.415" y="187" text-anchor="middle" font-size="12" fill="white">18.1</text>
+<rect x="348.829" y="165" width="151.440" height="34" fill="#e15759"/>
+<text x="424.549" y="187" text-anchor="middle" font-size="12" fill="white">25.2</text>
+<rect x="500.269" y="165" width="81.838" height="34" fill="#f2b134"/>
+<text x="541.188" y="187" text-anchor="middle" font-size="12" fill="white">13.6</text>
+<text x="591.107" y="187" font-size="13">CER 57.02%</text>
+<text x="228" y="262" text-anchor="end" font-size="13">cosine_025</text>
+<rect x="240.000" y="240" width="103.935" height="34" fill="#4e79a7"/>
+<text x="291.967" y="262" text-anchor="middle" font-size="12" fill="white">17.3</text>
+<rect x="343.935" y="240" width="168.498" height="34" fill="#e15759"/>
+<text x="428.184" y="262" text-anchor="middle" font-size="12" fill="white">28.1</text>
+<rect x="512.433" y="240" width="47.433" height="34" fill="#f2b134"/>
+<text x="536.149" y="262" text-anchor="middle" font-size="12" fill="white">7.9</text>
+<text x="568.866" y="262" font-size="13">CER 53.31%</text>
+<text x="228" y="337" text-anchor="end" font-size="13">cosine_original</text>
+<rect x="240.000" y="315" width="108.325" height="34" fill="#4e79a7"/>
+<text x="294.163" y="337" text-anchor="middle" font-size="12" fill="white">18.1</text>
+<rect x="348.325" y="315" width="152.231" height="34" fill="#e15759"/>
+<text x="424.441" y="337" text-anchor="middle" font-size="12" fill="white">25.4</text>
+<rect x="500.557" y="315" width="78.167" height="34" fill="#f2b134"/>
+<text x="539.640" y="337" text-anchor="middle" font-size="12" fill="white">13.0</text>
+<text x="587.724" y="337" font-size="13">CER 56.45%</text>
+<rect x="240" y="418" width="12" height="12" fill="#4e79a7"/>
+<text x="259" y="428" font-size="12">Substitutions</text>
+<rect x="420" y="418" width="12" height="12" fill="#e15759"/>
+<text x="439" y="428" font-size="12">Deletions</text>
+<rect x="600" y="418" width="12" height="12" fill="#f2b134"/>
+<text x="619" y="428" font-size="12">Insertions</text>
+</g></svg>

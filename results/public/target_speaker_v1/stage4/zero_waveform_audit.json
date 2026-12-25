@@ -1,0 +1,23 @@
+[
+  {
+    "method": "anchor_05",
+    "tasks": 192,
+    "zero_tasks": 38,
+    "target_present_zero_tasks": 36,
+    "reference_characters_in_zero_tasks": 808
+  },
+  {
+    "method": "cosine_025",
+    "tasks": 192,
+    "zero_tasks": 42,
+    "target_present_zero_tasks": 37,
+    "reference_characters_in_zero_tasks": 818
+  },
+  {
+    "method": "cosine_original",
+    "tasks": 192,
+    "zero_tasks": 38,
+    "target_present_zero_tasks": 36,
+    "reference_characters_in_zero_tasks": 808
+  }
+]

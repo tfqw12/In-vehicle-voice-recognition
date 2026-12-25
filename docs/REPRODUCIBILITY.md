@@ -71,3 +71,15 @@ PYTHON=python bash scripts/run_target_stage2.sh
 轻量模型在 CPU 上拟合。WeSep/ECAPA 与 Qwen ASR 使用单卡推理，重用已有特征和精确波形缓存。完整流程包含三个训练 seed 的概率对照、五个 bootstrap seed、真实路由 ASR、注册配对分析、VAD 增益诊断、batch 1 端到端计时和发布扫描。
 
 公开结果位于 results/public/target_speaker_v1/stage2。模型、embedding、音频、参考与转写继续保存在忽略的 local 目录。冻结模型哈希、数据签名、缓存审计及复核重训差异均有记录。
+
+## 第四阶段规则保护与软衰减
+
+在前三阶段数据、特征和冻结转写完成后，使用同一 Linux/WSL 推理环境执行下列流程。
+
+```bash
+PYTHON=python bash scripts/run_target_stage4.sh
+```
+
+主阶段先在三个开发校准会话上评估十二组候选，固定主方案和性能次方案，再执行内部评测、端到端计时及诊断。后续六组软衰减实验显式记录提出时间、开发筛选与失败结果。没有新增软方案通过筛选，内部评测只复现冻结的硬门控对照。
+
+公开产物新增短语音与低能量删除率 bootstrap、恢复与抑制片段的目标／竞争者活动归因、同增益能量汇总、总表、配对计时和显存表。每个原规则任务的区间与转写均与第三阶段精确复核。

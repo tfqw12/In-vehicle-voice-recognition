@@ -1,0 +1,602 @@
+[
+  {
+    "method": "anchor_05",
+    "stratum": "all",
+    "bootstrap_seed": 42,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": -0.00131957773512476,
+    "ci95": [
+      -0.0036804476663371464,
+      0.0008557457017317264
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "all",
+    "bootstrap_seed": 123,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": -0.00131957773512476,
+    "ci95": [
+      -0.0037506993938160147,
+      0.000998203104995708
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "all",
+    "bootstrap_seed": 2026,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": -0.00131957773512476,
+    "ci95": [
+      -0.0036487798650747336,
+      0.0009758016164232428
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "all",
+    "bootstrap_seed": 3407,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": -0.00131957773512476,
+    "ci95": [
+      -0.00371592622223738,
+      0.0008743158057460856
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "all",
+    "bootstrap_seed": 7777,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": -0.00131957773512476,
+    "ci95": [
+      -0.0035829558720587716,
+      0.0009955760315795183
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 42,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0028735632183908046,
+    "ci95": [
+      -0.01025974025974026,
+      0.01935483870967742
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 123,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0028735632183908046,
+    "ci95": [
+      -0.01012939041776472,
+      0.018912902431930553
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 2026,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0028735632183908046,
+    "ci95": [
+      -0.009732557588397004,
+      0.017969515514425664
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 3407,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0028735632183908046,
+    "ci95": [
+      -0.010001677852348994,
+      0.018567844560691788
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 7777,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0028735632183908046,
+    "ci95": [
+      -0.010259067357512953,
+      0.01910950045147277
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 42,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 123,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 2026,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 3407,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 7777,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 42,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      -0.0025136800686437204,
+      0.003165840592229417
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 123,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      -0.0024700724935915928,
+      0.0031521193196484
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 2026,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      -0.0024214544300524225,
+      0.0030468343723197714
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 3407,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      -0.002485552766408224,
+      0.003108063527970215
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "anchor_05",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 7777,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.0,
+    "ci95": [
+      -0.002458958200922257,
+      0.003269207593415509
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "all",
+    "bootstrap_seed": 42,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.027111324376199616,
+    "ci95": [
+      0.014538422524120352,
+      0.043543401635544446
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "all",
+    "bootstrap_seed": 123,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.027111324376199616,
+    "ci95": [
+      0.014764119716341432,
+      0.04247628188378122
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "all",
+    "bootstrap_seed": 2026,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.027111324376199616,
+    "ci95": [
+      0.014777657853722741,
+      0.04269054450106906
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "all",
+    "bootstrap_seed": 3407,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.027111324376199616,
+    "ci95": [
+      0.015617088737889313,
+      0.04269072620224589
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "all",
+    "bootstrap_seed": 7777,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.027111324376199616,
+    "ci95": [
+      0.014314747018189349,
+      0.04280358958179969
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 42,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.09482758620689655,
+    "ci95": [
+      0.03095630645913737,
+      0.17329798504642627
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 123,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.09482758620689655,
+    "ci95": [
+      0.032694441239382616,
+      0.17142857142857143
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 2026,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.09482758620689655,
+    "ci95": [
+      0.03267575322812052,
+      0.16972975042665217
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 3407,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.09482758620689655,
+    "ci95": [
+      0.03225570647047727,
+      0.16884177237774062
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "short_le_1s",
+    "bootstrap_seed": 7777,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.09482758620689655,
+    "ci95": [
+      0.03164494421373893,
+      0.1678746722248369
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 42,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.03619909502262444,
+    "ci95": [
+      0.004972697488168911,
+      0.11571314316182346
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 123,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.03619909502262444,
+    "ci95": [
+      0.005779516311208557,
+      0.10967938630999212
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 2026,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.03619909502262444,
+    "ci95": [
+      0.005881492948056416,
+      0.11180341397732702
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 3407,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.03619909502262444,
+    "ci95": [
+      0.00644905273937532,
+      0.11813367079115097
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "energy_le_dev_q25",
+    "bootstrap_seed": 7777,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 11,
+    "difference": 0.03619909502262444,
+    "ci95": [
+      0.005681818181818182,
+      0.11180226381170316
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 42,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.03333333333333333,
+    "ci95": [
+      0.01808089214651512,
+      0.053265071502209396
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 123,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.03333333333333333,
+    "ci95": [
+      0.018212356073518093,
+      0.05394905751689743
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 2026,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.03333333333333333,
+    "ci95": [
+      0.01810272471883622,
+      0.05334740682759789
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 3407,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.03333333333333333,
+    "ci95": [
+      0.018301576481658425,
+      0.05267380714948026
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  },
+  {
+    "method": "cosine_025",
+    "stratum": "overlap_boundary_le_300ms",
+    "bootstrap_seed": 7777,
+    "metric": "D/reference difference relative to cosine_original",
+    "clusters": 12,
+    "difference": 0.03333333333333333,
+    "ci95": [
+      0.01774078167508745,
+      0.05376013124608601
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original"
+  }
+]

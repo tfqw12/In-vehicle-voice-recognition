@@ -1,0 +1,5 @@
+{
+  "copied": 655,
+  "existing_text_differences": 0,
+  "policy": "Existing outputs are immutable. Earlier Stage-3 results have precedence when initializing this study. Exact-waveform keys and model compatibility checks control reuse."
+}

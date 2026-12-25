@@ -1,0 +1,10 @@
+{
+  "primary": "anchor_05",
+  "primary_internal_cer_improved": false,
+  "project_default_config_changed": false,
+  "stronger_suppression_candidate": "cosine_025",
+  "primary_protection_status": "Development benefit failed to reproduce. Retain as negative result.",
+  "secondary_status": "Lower internal CER on both pairs with increased deletion. Preserve tradeoff.",
+  "next_priority": "Independent identities and acoustic conditions, and upstream verified-extraction deletion.",
+  "gpu_rental": "Deferred. Current measured inference fits local 8-GB GPU."
+}

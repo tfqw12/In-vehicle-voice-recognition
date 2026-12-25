@@ -1,0 +1,142 @@
+[
+  {
+    "method": "cosine_original",
+    "baseline": "hard_025",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": 0.0314299424184261,
+    "ci95": [
+      0.006518048192197062,
+      0.0638560015598954
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus hard_025"
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "hard_025",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": 0.0314299424184261,
+    "ci95": [
+      0.007845143741092225,
+      0.06300136896387748
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus hard_025"
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "hard_025",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": 0.0314299424184261,
+    "ci95": [
+      0.006922083744882646,
+      0.061396569531199936
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus hard_025"
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "hard_025",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": 0.0314299424184261,
+    "ci95": [
+      0.008300769324703871,
+      0.06155046224961473
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus hard_025"
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "hard_025",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": 0.0314299424184261,
+    "ci95": [
+      0.006650384174820354,
+      0.06282920098003246
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus hard_025"
+  },
+  {
+    "method": "hard_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0638560015598954,
+      -0.006518048192197064
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "hard_025 minus cosine_original"
+  },
+  {
+    "method": "hard_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0630013689638775,
+      -0.007845143741092237
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "hard_025 minus cosine_original"
+  },
+  {
+    "method": "hard_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.06139656953119995,
+      -0.006922083744882651
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "hard_025 minus cosine_original"
+  },
+  {
+    "method": "hard_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.061550462249614794,
+      -0.008300769324703888
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "hard_025 minus cosine_original"
+  },
+  {
+    "method": "hard_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.06282920098003246,
+      -0.006650384174820355
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "hard_025 minus cosine_original"
+  }
+]

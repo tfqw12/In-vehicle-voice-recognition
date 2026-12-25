@@ -1,0 +1,752 @@
+[
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.1059789483759665,
+      -0.038940282307169345
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.10458626117975725,
+      -0.04007427912608159
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.10433976203114201,
+      -0.040757664611284584
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.10328961875895916,
+      -0.03998786498530666
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.10362771468204751,
+      -0.040853589222753305
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.11146412496690496,
+      -0.037288879140162316
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.11146412496690496,
+      -0.037288879140162316
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.11146412496690496,
+      -0.037288879140162316
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.11146412496690496,
+      -0.037288879140162316
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.07089731285988483,
+    "ci95": [
+      -0.11146412496690496,
+      -0.037288879140162316
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.002612769035845585,
+      0.009373873332532147
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.0025406203775821252,
+      0.009343581814506279
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.002624121535610407,
+      0.009279952658074976
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.0024283869724399105,
+      0.009137421307308735
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.0024532423817152436,
+      0.00949819726073938
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.004386926957666155,
+      0.007148530579825258
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.004386926957666155,
+      0.007148530579825258
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.004386926957666155,
+      0.007148530579825258
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.004386926957666155,
+      0.007148530579825258
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "anchor_05",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": 0.005638195777351248,
+    "ci95": [
+      0.004386926957666155,
+      0.007148530579825258
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "anchor_05 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.1726684139037594,
+      -0.05381598618123883
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.17026128935904833,
+      -0.055369071597567786
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.16664761610035314,
+      -0.055930724148512766
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.16639978044909334,
+      -0.05662023237643246
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.16936284985671987,
+      -0.055119535105113526
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.18586179507545672,
+      -0.04343057688089493
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.18586179507545672,
+      -0.04343057688089493
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.18586179507545672,
+      -0.04343057688089493
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.18586179507545672,
+      -0.04343057688089493
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.10796545105566219,
+    "ci95": [
+      -0.18586179507545672,
+      -0.04343057688089493
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0638560015598954,
+      -0.006518048192197064
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0630013689638775,
+      -0.007845143741092237
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.06139656953119995,
+      -0.006922083744882651
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.061550462249614794,
+      -0.008300769324703888
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.06282920098003246,
+      -0.006650384174820355
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0672491395287265,
+      -0.001754770783066462
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0672491395287265,
+      -0.001754770783066462
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0672491395287265,
+      -0.001754770783066462
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0672491395287265,
+      -0.001754770783066462
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_025",
+    "baseline": "cosine_original",
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.0314299424184261,
+    "ci95": [
+      -0.0672491395287265,
+      -0.001754770783066462
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_025 minus cosine_original",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11213609570807108,
+      -0.043825343029087575
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11199137337172221,
+      -0.04439693581829893
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11179387325306131,
+      -0.045761133910377866
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11042874794512153,
+      -0.04474199372281373
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11085839435652284,
+      -0.045343481317199535
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  },
+  {
+    "method": "cosine_original",
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "cosine_original minus wesep_verify",
+    "scope": "Adaptive internal validation. Two-pair bootstrap is descriptive."
+  }
+]

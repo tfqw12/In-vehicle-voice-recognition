@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checks": {
+    "frozen_provenance": true,
+    "selection_only_development": true,
+    "development_coverage": true,
+    "evaluation_coverage": true,
+    "development_choice_recomputed": true,
+    "parent_samples_or_zero": true,
+    "timebase_preserved": true,
+    "zero_guard_correct": true,
+    "all_decisions_recomputed": true,
+    "public_counts_recomputed": true,
+    "original_rule_reproduced": true,
+    "five_bootstrap_seeds": true,
+    "soft_followup_validated": true,
+    "timing_methods": true,
+    "timing_paired_workload": true
+  },
+  "development_trial_tasks": 792,
+  "evaluation_tasks": 1368,
+  "development_predictions_sha256": "c60302c8ebcdda9796620b8c9312c1e8a578ea5edbddc99ece3269c647f2a5bb",
+  "selection_sha256": "063fd7ca9e613ea1062467b593aa09e97c590c44ee7604cbe1b9e5a109ced346",
+  "evaluation_predictions_sha256": "a9d9f7875c23a87a4f88f3ea3b7a95bf8e11a190f5084feeaacec2e9b810ebad"
+}

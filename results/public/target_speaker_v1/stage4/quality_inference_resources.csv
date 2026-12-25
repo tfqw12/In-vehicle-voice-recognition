@@ -1,0 +1,4 @@
+experiment,batch_size,fresh_unique_inputs,inferred_waveforms_with_cached_batch_context,run_wall_seconds,model_load_seconds,asr_only_peak_allocated_mb,asr_only_peak_reserved_mb,scope
+hard_protection,4,131,180,100.435714251,8.283601286999996,1982.08349609375,3232.0,"Frozen frontend waveforms. ASR-only quality inference, separate from uncached end-to-end timing."
+hard_protection,4,275,530,373.25550441599995,7.970540620000008,1982.6611328125,3972.0,"Frozen frontend waveforms. ASR-only quality inference, separate from uncached end-to-end timing."
+soft_followup,4,112,174,89.55725623800004,8.323593082000002,1982.66064453125,3300.0,"Frozen frontend waveforms. ASR-only quality inference, separate from uncached end-to-end timing."
