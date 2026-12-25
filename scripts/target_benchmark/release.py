@@ -63,14 +63,14 @@ def source_paths(config):
     files=[Path(x) for x in (
         'README.md','LICENSE','CITATION.cff','THIRD_PARTY_NOTICES.md','CONTRIBUTING.md','.gitignore','.gitattributes',
         '.github/workflows/benchmark-cpu.yml','requirements-benchmark.txt','requirements-benchmark-cpu.txt',
-        'configs/target_speaker_v1.json','configs/target_speaker_assets.json','configs/target_speaker_stage2.json',
-        'scripts/run_target_benchmark.sh','scripts/setup_target_benchmark.sh','scripts/run_target_stage2.sh',
+        'configs/target_speaker_v1.json','configs/target_speaker_assets.json','configs/target_speaker_stage2.json','configs/target_speaker_stage3.json',
+        'scripts/run_target_benchmark.sh','scripts/setup_target_benchmark.sh','scripts/run_target_stage2.sh','scripts/run_target_stage3.sh',
         'scripts/evaluate.py','scripts/prepare_aishell5_car.py','scripts/compare_audio.py','scripts/prepare_bilingual.py',
         'scripts/score_extended.py','deployment/asr_engine.py','deployment/chunking.py','deployment/validation.py',
         'tests/test_metrics.py','tests/test_target_benchmark.py')]
     files.extend(p.relative_to(ROOT) for p in (ROOT/'scripts/target_benchmark').glob('*.py'))
     files.extend(p.relative_to(ROOT) for p in (ROOT/'tests').glob('test_target_benchmark_*.py'))
-    files.extend(p.relative_to(ROOT) for p in (ROOT/'docs').glob('*.md') if p.name in ('BENCHMARK_PROTOCOL.md','REPRODUCIBILITY.md','OPEN_SOURCE_CHECKLIST.md','STAGE2_PROTOCOL.md','STAGE2_CORRECTIONS.md'))
+    files.extend(p.relative_to(ROOT) for p in (ROOT/'docs').glob('*.md') if p.name in ('BENCHMARK_PROTOCOL.md','REPRODUCIBILITY.md','OPEN_SOURCE_CHECKLIST.md','STAGE2_PROTOCOL.md','STAGE2_CORRECTIONS.md','STAGE3_PROTOCOL.md','MANUSCRIPT_EVIDENCE.md'))
     files.extend(p.relative_to(ROOT) for p in (ROOT/config['public_dir']).rglob('*') if p.suffix in ('.json','.csv','.md','.svg'))
     lock=ROOT/'requirements-benchmark-lock.txt'
     if lock.exists():files.append(lock.relative_to(ROOT))

@@ -1,0 +1,56 @@
+{
+  "checks": {
+    "all_models_converged": true,
+    "seed_cer_range_within_limit": true,
+    "mean_cer_improvement": false,
+    "primary_both_pairs_improve": false,
+    "primary_session_ci_below_zero": false,
+    "absent_relative_reduction": true,
+    "silence_no_increase": true
+  },
+  "local_effectiveness_screen_passed": false,
+  "baseline": {
+    "cer": 0.6410748560460653,
+    "absent_nonempty": 1.0,
+    "silence_nonempty": 1.0,
+    "objective": 0.7010748560460653
+  },
+  "seed_results": [
+    {
+      "seed": 42,
+      "cer": 0.6401151631477927,
+      "absent_nonempty": 0.5,
+      "silence_nonempty": 0.0,
+      "objective": 0.6651151631477927,
+      "cer_delta": -0.0009596928982725794,
+      "eval1_cer": 0.8268467037331215,
+      "eval2_cer": 0.48541346786576006
+    },
+    {
+      "seed": 43,
+      "cer": 0.6405950095969289,
+      "absent_nonempty": 0.5,
+      "silence_nonempty": 0.0,
+      "objective": 0.665595009596929,
+      "cer_delta": -0.0004798464491363452,
+      "eval1_cer": 0.8265819433412761,
+      "eval2_cer": 0.48651019960517655
+    },
+    {
+      "seed": 44,
+      "cer": 0.6395153550863724,
+      "absent_nonempty": 0.5,
+      "silence_nonempty": 0.0,
+      "objective": 0.6645153550863724,
+      "cer_delta": -0.0015595009596929277,
+      "eval1_cer": 0.8263171829494308,
+      "eval2_cer": 0.4847554288221101
+    }
+  ],
+  "mean_cer": 0.640075175943698,
+  "sample_sd_cer": 0.0005409368705401556,
+  "cer_range": 0.0010796545105565825,
+  "rental": "Deferred. Local CPU and 8 GB GPU cover the measured experiment.",
+  "manuscript": "Prepare evidence outline and methods. Confirmatory external validation and remaining controls are pending.",
+  "scope": "Adaptive internal validation on previously inspected AISHELL-5 Dev speaker pairs. Fresh external confirmation pending."
+}

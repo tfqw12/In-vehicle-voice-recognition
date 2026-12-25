@@ -1,0 +1,5 @@
+method,registration,n,reference_units,matched_same_session_cer,registration_cer,delta_cer,delta_substitutions,delta_deletions,delta_insertions
+cosine_run_zero_guard,short_1s,48,2213,0.5973791233619521,0.7586985991866245,0.16131947582467243,-87,676,-232
+cosine_run_zero_guard,cross_session,48,2213,0.5973791233619521,0.5530953456845911,-0.044283777677361025,1,-86,-13
+cosine_run_zero_guard,noisy_0db,48,2213,0.5973791233619521,0.6954360596475373,0.0980569362855852,71,230,-84
+cosine_run_zero_guard,wrong_speaker,48,2213,0.5973791233619521,1.2074107546317216,0.6100316312697696,378,486,486

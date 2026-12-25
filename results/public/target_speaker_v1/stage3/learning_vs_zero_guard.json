@@ -1,0 +1,227 @@
+[
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0011996161228406909,
+    "ci95": [
+      -0.0032460863349603438,
+      0.0005147641446651598
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0011996161228406909,
+    "ci95": [
+      -0.0033059478607717855,
+      0.0005367020352148633
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0011996161228406909,
+    "ci95": [
+      -0.003248084908664824,
+      0.0005227932089877181
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0011996161228406909,
+    "ci95": [
+      -0.0032741953805782292,
+      0.0006142262557111703
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0011996161228406909,
+    "ci95": [
+      -0.003350094823900082,
+      0.0006301221200892761
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0007197696737044146,
+    "ci95": [
+      -0.0019057268465716933,
+      0.0003738331792993994
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0007197696737044146,
+    "ci95": [
+      -0.0018733092206763755,
+      0.000393708543524258
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0007197696737044146,
+    "ci95": [
+      -0.001838553685608858,
+      0.0003809042528298386
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0007197696737044146,
+    "ci95": [
+      -0.0018516233820163905,
+      0.0003926060698661308
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0007197696737044146,
+    "ci95": [
+      -0.0019377896631390123,
+      0.0004042704579622027
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0017994241842610365,
+    "ci95": [
+      -0.0038158563312428403,
+      0.00012747623863524515
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0017994241842610365,
+    "ci95": [
+      -0.0039466086870655085,
+      0.00012805538286721194
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0017994241842610365,
+    "ci95": [
+      -0.0038841809217305834,
+      0.00012669855743247657
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0017994241842610365,
+    "ci95": [
+      -0.003880728589540783,
+      0.00013037090119337672
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0017994241842610365,
+    "ci95": [
+      -0.003911877413049734,
+      0.00013362888536436911
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned masking minus zero-guard baseline",
+    "absent_nonempty_difference": 0.0,
+    "silence_nonempty_difference": 0.0
+  }
+]

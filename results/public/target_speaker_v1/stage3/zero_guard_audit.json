@@ -1,0 +1,57 @@
+{
+  "tasks": 456,
+  "zero_waveforms": 131,
+  "zero_waveform_groups": [
+    {
+      "kind": "conversation",
+      "registration": "cross_session",
+      "tasks": 10,
+      "reference_units": 247,
+      "original_reference_present_tasks": 10
+    },
+    {
+      "kind": "conversation",
+      "registration": "noisy_0db",
+      "tasks": 12,
+      "reference_units": 450,
+      "original_reference_present_tasks": 12
+    },
+    {
+      "kind": "conversation",
+      "registration": "same_session",
+      "tasks": 36,
+      "reference_units": 753,
+      "original_reference_present_tasks": 34
+    },
+    {
+      "kind": "conversation",
+      "registration": "short_1s",
+      "tasks": 16,
+      "reference_units": 553,
+      "original_reference_present_tasks": 16
+    },
+    {
+      "kind": "conversation",
+      "registration": "wrong_speaker",
+      "tasks": 9,
+      "reference_units": 515,
+      "original_reference_present_tasks": 9
+    },
+    {
+      "kind": "synthetic_silence",
+      "registration": "same_session",
+      "tasks": 24,
+      "reference_units": 0,
+      "original_reference_present_tasks": 0
+    },
+    {
+      "kind": "target_absent",
+      "registration": "same_session",
+      "tasks": 24,
+      "reference_units": 0,
+      "original_reference_present_tasks": 0
+    }
+  ],
+  "policy": "Bypass ASR iff every float32 sample of the frozen verified waveform is exactly zero.",
+  "scope": "Deterministic comparator separates exact-silence hallucination avoidance from learned segment suppression."
+}

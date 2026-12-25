@@ -1,0 +1,166 @@
+{
+  "config_sha256": "846ab883ff2ac13552764757dfa62c1f8e4dd96b0fbb475b18c1e7f320b07c73",
+  "dataset_signature": "36251824aac8d905c809818f6a1d42d69d530d8ebf292de42e24a4221a6a0ee9",
+  "frames_sha256": "8f87b5545314ddd9f5dacad5cff56b7d5197820c8f17198bd3e7cf955db8dc72",
+  "models_sha256": "43aa2f2f3bee33a980fecc66253a02b842c405b63fe0135d25ac2fc9ba169b26",
+  "probabilities_sha256": "dcfabb2d407368a669ad53aa787efa72dfa39d4e95dd7fc027a1b21ad272f920",
+  "policies": {
+    "42": [
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.3
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.3
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.3
+      }
+    ],
+    "43": [
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.3
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.3
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.3
+      }
+    ],
+    "44": [
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.0,
+        "segment_cut": 0.3
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.1,
+        "segment_cut": 0.3
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.1
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.2
+      },
+      {
+        "window_cut": 0.3,
+        "segment_cut": 0.3
+      }
+    ]
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "scikit-learn": "1.10.0",
+    "joblib": "1.6.0"
+  },
+  "source_sha256": "e0b9168096e2a651c512cf8c899421cad4026decb3818fd06b782dedc7b387f8",
+  "selection_scope": "Calibration sessions only. Evaluation was inspected in earlier stages."
+}

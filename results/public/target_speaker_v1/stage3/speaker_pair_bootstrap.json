@@ -1,0 +1,212 @@
+[
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0030708488703663083,
+      0.0015885623510722795
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0030708488703663083,
+      0.0015885623510722795
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0030708488703663083,
+      0.0015885623510722795
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0030708488703663083,
+      0.0015885623510722795
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0030708488703663083,
+      0.0015885623510722795
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0019741171309497698,
+      0.0013238019592268996
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0019741171309497698,
+      0.0013238019592268996
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0019741171309497698,
+      0.0013238019592268996
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0019741171309497698,
+      0.0013238019592268996
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0019741171309497698,
+      0.0013238019592268996
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.003728887914016232,
+      0.0010590415673815197
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.003728887914016232,
+      0.0010590415673815197
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.003728887914016232,
+      0.0010590415673815197
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.003728887914016232,
+      0.0010590415673815197
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.003728887914016232,
+      0.0010590415673815197
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "learned router minus wesep_verify",
+    "scope": "Two speaker-pair clusters. Descriptive uncertainty."
+  }
+]

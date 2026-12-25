@@ -34,6 +34,20 @@ python -m scripts.target_benchmark.stage2_diagnostics
 python -m scripts.target_benchmark.stage2_timing --items 12
 ```
 
+## 第三阶段与三种子端到端实验
+
+第三阶段补齐了 seed 42、43、44 的完整转写、目标缺席、静音与注册失配评测。三个活动模型分别在 267、302、278 次迭代停止，CER 为 64.01%、64.06%、63.95%，原 wesep_verify 为 64.11%。训练稳定，当前学习路由的 CER 收益较小。
+
+补充探索对照移除学习概率条件，沿用固定余弦上限、持续时长与边界保护。该简单规则在两个内部评测组上达到 70.66% 与 44.68%，合并 CER 为 56.45%。该对照在查看第三阶段主结果后加入，后续将优先验证新身份与独立条件。目标缺席控制及精确静音保护对照单独报告。
+
+本轮使用本机 CPU 与 RTX 4060 Ti 8 GB。详见[第三阶段报告](results/public/target_speaker_v1/stage3/analysis_zh.md)、[完整实验总表](results/public/target_speaker_v1/stage3/experiment_master_table.csv)、[研究协议](docs/STAGE3_PROTOCOL.md)和[论文方法与结果证据稿](docs/MANUSCRIPT_EVIDENCE.md)。
+
+```bash
+PYTHON=python bash scripts/run_target_stage3.sh
+```
+
+该入口依赖基础基准与 Stage-2 特征已准备完成。新增的 ASR 缓存保护会保留完整批次重放前已有的结果，相同波形在对比实验中共享固定转写。原始录音、文本、声纹和训练头继续保存在本地忽略目录。
+
 ## CPU 快速检查
 
 ```bash

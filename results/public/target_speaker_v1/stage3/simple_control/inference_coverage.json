@@ -1,0 +1,22 @@
+{
+  "tasks": 351,
+  "scored_predictions": 351,
+  "missing": 0,
+  "unique_inputs": 313,
+  "exact_baseline_waveforms_reused": 82,
+  "signature": "0f6e7600770e7280b828ffc6c5c123f9ecabc49581e8c1dcf7800d94d415731b",
+  "source_models_sha256": {
+    "chat_template.jinja": "f50e6b694fbf4a683206e37869990d68333fe95d285730f084c838a34b0d98c2",
+    "config.json": "9eecf6f1b383e343889c2e6010e632590fa57d4bc678e151c7d6a160a0dfb04a",
+    "generation_config.json": "9939fc9388b79bd70757f938b87381e817173d6a6158f5af6506c0b73e775c3c",
+    "model.safetensors": "d3f212dd20abecd315d830bc54ae3865e56ebfc3276484e57b771288ba27fd35",
+    "processor_config.json": "bc0b230081b44e629dd5b9045b78495615c1831b4b9f4cffe97bd37e82a6156a",
+    "tokenizer.json": "fe1fad59be22a41ee293363fcf95fdedbc7c93f3b49270b1d2e18bd1399a7a05",
+    "tokenizer_config.json": "945e980986de2ca7768f3326bfdbb4fbea3406f972b8ae0be233089f2b253c11"
+  },
+  "engine_sha256": {
+    "deployment/asr_engine.py": "0e132b318e1749094b7c8827951b386cbf40ef0633e87df6a8f3c503523f5172",
+    "deployment/chunking.py": "71662f6f04102e31ead14431f6e234be3b5f6cb7f9c395ebbb4f9efb0a8e20a5",
+    "scripts/compare_audio.py": "fe819b5336e718b7da382f24bbe88164259ed06afd0e9a14c87327839e6eba54"
+  }
+}

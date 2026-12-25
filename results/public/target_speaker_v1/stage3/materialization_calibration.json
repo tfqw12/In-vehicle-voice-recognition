@@ -1,0 +1,11 @@
+{
+  "phase": "calibration",
+  "tasks": 2376,
+  "nonzero_tasks": 1512,
+  "zero_guard_tasks": 864,
+  "unchanged_tasks": 2250,
+  "source_sha256": "e0b9168096e2a651c512cf8c899421cad4026decb3818fd06b782dedc7b387f8",
+  "training_sha256": "ca5f3ca7c677bdde7a16a174d81c287dba41ac26b872a97f5eb8733b16fe1ac9",
+  "selection_sha256": null,
+  "scope": "Inference decisions use audio-derived features and frozen heads only."
+}

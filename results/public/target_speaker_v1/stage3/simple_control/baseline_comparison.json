@@ -1,0 +1,282 @@
+[
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11213609570807108,
+      -0.043825343029087575
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11199137337172221,
+      -0.04439693581829893
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11179387325306131,
+      -0.045761133910377866
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11042874794512153,
+      -0.04474199372281373
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11085839435652284,
+      -0.045343481317199535
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify",
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.07653550863723609,
+    "ci95": [
+      -0.11861265554673021,
+      -0.04167580609782847
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11276045023045858,
+      -0.04418414043583538
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11185932681196223,
+      -0.044668106852704476
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11240063863009403,
+      -0.04589607963251202
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11040252733105939,
+      -0.04556330112410669
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11078586935982387,
+      -0.04612226347426094
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 42,
+    "clusters": 2,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11967169711411173,
+      -0.041237113402061855
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 123,
+    "clusters": 2,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11967169711411173,
+      -0.041237113402061855
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 2026,
+    "clusters": 2,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11967169711411173,
+      -0.041237113402061855
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 3407,
+    "clusters": 2,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11967169711411173,
+      -0.041237113402061855
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  },
+  {
+    "baseline": "wesep_verify_zero_guard",
+    "bootstrap_seed": 7777,
+    "clusters": 2,
+    "difference": -0.07677543186180422,
+    "ci95": [
+      -0.11967169711411173,
+      -0.041237113402061855
+    ],
+    "replicates": 2000,
+    "unit": "speaker_pair",
+    "direction": "simple cosine rule minus wesep_verify_zero_guard",
+    "scope": "Exploratory comparator after main results. Two-pair bootstrap is descriptive."
+  }
+]

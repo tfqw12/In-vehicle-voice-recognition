@@ -320,6 +320,13 @@ def canonical_batches(unique,batch_size=4):
     return [ordered[i:i+batch_size] for i in range(0,len(ordered),batch_size)]
 
 
+def cache_result_if_missing(path,item):
+    """Keep each content-keyed ASR result immutable across complete-batch replay."""
+    if Path(path).exists():return False
+    dump_json(path,item)
+    return True
+
+
 def infer(config,limit=None):
     base,local,public=paths(config)
     from scripts.target_benchmark.run import audio_key
@@ -379,8 +386,7 @@ def infer(config,limit=None):
             batches.append(batch)
             for (key,t),result in zip(group,results):
                 existing=cache/f'{key}.json'
-                if existing.exists() and load_json(existing).get('provenance')=='baseline_exact_waveform':continue
-                dump_json(existing,{'signature':signature,'result':result,'batch':batch,'provenance':'stage2_fresh_inference'})
+                cache_result_if_missing(existing,{'signature':signature,'result':result,'batch':batch,'provenance':'stage2_fresh_inference'})
             if offset%40==0:print('ASR groups',group_index+1,'/',len(pending_groups),'elapsed',round(time.perf_counter()-run_start,1),flush=True)
         run={'signature':signature,'model_load_seconds':load_time,'batches':batches,
             'peak_allocated_mb':torch.cuda.max_memory_allocated()/2**20,'peak_reserved_mb':torch.cuda.max_memory_reserved()/2**20,

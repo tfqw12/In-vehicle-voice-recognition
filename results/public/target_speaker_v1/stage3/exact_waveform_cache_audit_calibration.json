@@ -1,0 +1,7 @@
+{
+  "compatible_baseline_assets": true,
+  "unique_matching_baseline_waveforms": 42,
+  "prior_independent_outputs_different": 0,
+  "policy": "Exact waveform baseline cache reuse after model/source/batch checks. Changed audio has fresh ASR. Canonical full groups preserve batch composition across cache resumes.",
+  "interpretation": "Independent reruns of unchanged signals showed output variation. Shared frozen hypotheses remove this variation from identical-input comparisons."
+}

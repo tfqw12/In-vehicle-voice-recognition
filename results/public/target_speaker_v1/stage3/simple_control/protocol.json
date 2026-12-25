@@ -1,0 +1,9 @@
+{
+  "tasks": 522,
+  "method": "Remove the learned probability condition. Keep the same cosine bound, embedding availability, run duration, protected margins and exact-zero guard.",
+  "cosine_bound": 0.2,
+  "run_seconds": 1,
+  "selection": "No tuning. Added after viewing main Stage-3 results as an exploratory attribution comparator.",
+  "source_sha256": "01f54e9e5a20c5a59c7edb8f50ad2a894f52e5f312303ad7ef4e593ff6d63f1f",
+  "training_sha256": "ca5f3ca7c677bdde7a16a174d81c287dba41ac26b872a97f5eb8733b16fe1ac9"
+}

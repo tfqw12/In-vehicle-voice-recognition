@@ -1,0 +1,4 @@
+{
+  "prior_comparison_output_differences": 0,
+  "policy": "Always reuse the earlier frozen main-study result for every byte-identical waveform, independent of transcript quality. Cached results remain immutable during batch replay."
+}

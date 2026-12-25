@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "checks": {
+    "selection_calibration_hash": true,
+    "selection_before_evaluation_provenance": true,
+    "selection_only_calibration": true,
+    "complete_unique_predictions": true,
+    "all_seeds_registrations_ablations": true,
+    "no_added_or_amplified_samples": true,
+    "unchanged_timebase": true,
+    "exact_zero_bypass_valid": true,
+    "published_counts_recomputed": true,
+    "refit_probabilities_exact": true,
+    "simple_control_complete": true,
+    "simple_rule_no_added_or_amplified_samples": true,
+    "simple_rule_counts_recomputed": true,
+    "identical_simple_waveforms_share_frozen_text": true,
+    "simple_rule_pair_statistics_present": true,
+    "simple_rule_timing_paired": true,
+    "timing_all_seeds_present": true
+  },
+  "evaluation_predictions": 4104,
+  "calibration_trial_predictions": 2376,
+  "changed_waveform_tasks": 364,
+  "scope": "Local artifact validation. Statistical and external-validity limitations remain in the report."
+}

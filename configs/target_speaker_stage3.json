@@ -1,0 +1,75 @@
+{
+  "version": "stage3_conservative_v1",
+  "base_config": "configs/target_speaker_v1.json",
+  "stage2_config": "configs/target_speaker_stage2.json",
+  "local_dir": "results/local/target_speaker_v1/stage3",
+  "public_dir": "results/public/target_speaker_v1/stage3",
+  "fit_sessions": [
+    "001",
+    "011",
+    "018"
+  ],
+  "calibration_sessions": [
+    "002",
+    "012",
+    "013"
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "primary_seed": 42,
+  "bootstrap_seeds": [
+    42,
+    123,
+    2026,
+    3407,
+    7777
+  ],
+  "hidden_units": 16,
+  "alpha": 1,
+  "max_iter": 2000,
+  "tol": 0.0001,
+  "n_iter_no_change": 30,
+  "window_minimum_recalls": [
+    0.95,
+    0.99,
+    1
+  ],
+  "window_threshold_grid": [
+    0,
+    0.01,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "segment_probability_cuts": [
+    0,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "segment_max_cosine": 0.2,
+  "minimum_negative_run_seconds": 1,
+  "protected_margin_seconds": 0.1,
+  "maximum_calibration_cer_increase": 0.005,
+  "absent_rate_weight": 0.05,
+  "silence_rate_weight": 0.01,
+  "seed_stability_max_cer_range": 0.02,
+  "minimum_mean_cer_improvement": 0.01,
+  "minimum_absent_relative_reduction": 0.2,
+  "scope": "Adaptive internal validation on previously inspected AISHELL-5 Dev speaker pairs. Fresh external confirmation pending."
+}

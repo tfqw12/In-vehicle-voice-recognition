@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "combined",
+    "tasks": 456,
+    "interval_disagreement": 37,
+    "transcript_disagreement": 22
+  },
+  {
+    "variant": "window_only",
+    "tasks": 456,
+    "interval_disagreement": 0,
+    "transcript_disagreement": 0
+  },
+  {
+    "variant": "segment_only",
+    "tasks": 456,
+    "interval_disagreement": 37,
+    "transcript_disagreement": 22
+  }
+]

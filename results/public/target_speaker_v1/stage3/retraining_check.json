@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "frame_42": {
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "window_42": {
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "frame_43": {
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "window_43": {
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "frame_44": {
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    "window_44": {
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    }
+  },
+  "all_exactly_equal": true,
+  "scope": "Fresh three-seed CPU refit from frozen features in the same inference environment with four BLAS threads. ECAPA and WeSep features are reused."
+}

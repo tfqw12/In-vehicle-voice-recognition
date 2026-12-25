@@ -1,0 +1,15 @@
+{
+  "sir_dev_p10_p50_p90_db": [
+    -6.669516621081512,
+    2.7755575615628914e-17,
+    6.669516621081515
+  ],
+  "sir_definition": "Farfield energy ratio on target-only and competitor-only annotated regions. A diagnostic proxy.",
+  "overlap_definition": "Union overlap duration divided by target activity union duration.",
+  "insertion_attribution": "Levenshtein insertions anchor to next reference character, or final character at end. This is a text-alignment diagnostic.",
+  "energy_definition": "Output-to-parent energy ratio on exclusive activity regions. Parent is peak-normalized WeSep output. Identical gain isolates routing-induced changes.",
+  "low_energy_dev_q25_relative_db": -4.748891631328949,
+  "energy_parent": "Identical-gain frozen wesep_verify waveform. Exclusive target-only and competitor-only masks.",
+  "insertion_scope": "Text-alignment anchoring. Empty target references remain in full-window metrics.",
+  "note": "Strata can overlap. Multiple registrations share recordings."
+}

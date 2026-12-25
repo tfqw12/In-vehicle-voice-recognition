@@ -1,0 +1,65 @@
+{
+  "seeds": {
+    "42": {
+      "policy": {
+        "window_cut": 0.0,
+        "segment_cut": 0.3
+      },
+      "calibration_metrics": {
+        "seed": 42,
+        "variant": "trial_w0_s0.3",
+        "window_cut": 0.0,
+        "segment_cut": 0.3,
+        "cer": 0.717351598173516,
+        "absent_nonempty": 0.4166666666666667,
+        "silence_nonempty": 0.0,
+        "objective": 0.7381849315068494,
+        "feasible": true
+      }
+    },
+    "43": {
+      "policy": {
+        "window_cut": 0.0,
+        "segment_cut": 0.3
+      },
+      "calibration_metrics": {
+        "seed": 43,
+        "variant": "trial_w0_s0.3",
+        "window_cut": 0.0,
+        "segment_cut": 0.3,
+        "cer": 0.7182648401826484,
+        "absent_nonempty": 0.4166666666666667,
+        "silence_nonempty": 0.0,
+        "objective": 0.7390981735159817,
+        "feasible": true
+      }
+    },
+    "44": {
+      "policy": {
+        "window_cut": 0.0,
+        "segment_cut": 0.3
+      },
+      "calibration_metrics": {
+        "seed": 44,
+        "variant": "trial_w0_s0.3",
+        "window_cut": 0.0,
+        "segment_cut": 0.3,
+        "cer": 0.7178082191780822,
+        "absent_nonempty": 0.4166666666666667,
+        "silence_nonempty": 0.0,
+        "objective": 0.7386415525114156,
+        "feasible": true
+      }
+    }
+  },
+  "baseline_calibration": {
+    "cer": 0.7187214611872146,
+    "absent_nonempty": 1.0,
+    "silence_nonempty": 1.0,
+    "objective": 0.7787214611872146
+  },
+  "training_sha256": "ca5f3ca7c677bdde7a16a174d81c287dba41ac26b872a97f5eb8733b16fe1ac9",
+  "config_sha256": "846ab883ff2ac13552764757dfa62c1f8e4dd96b0fbb475b18c1e7f320b07c73",
+  "calibration_predictions_sha256": "a936b2956ede1b6642e21c7e26106e92f25be98d93a49e36ebc3fc1fe75cd284",
+  "policy": "Frozen before evaluation materialization. Evaluation labels and transcripts excluded."
+}

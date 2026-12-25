@@ -1,0 +1,197 @@
+[
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": 0.07557581573896353,
+    "ci95": [
+      0.042613280585200586,
+      0.11213566838665763
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": 0.07557581573896353,
+    "ci95": [
+      0.042831349743080706,
+      0.11136040148695651
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": 0.07557581573896353,
+    "ci95": [
+      0.04368266974604325,
+      0.11147866724645737
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": 0.07557581573896353,
+    "ci95": [
+      0.04393848023582196,
+      0.10957661178422465
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 42,
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": 0.07557581573896353,
+    "ci95": [
+      0.04409662418812341,
+      0.11022692846817002
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": 0.07605566218809981,
+    "ci95": [
+      0.043359536073014404,
+      0.11231163394877665
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": 0.07605566218809981,
+    "ci95": [
+      0.0438460649846347,
+      0.11114020762222371
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": 0.07605566218809981,
+    "ci95": [
+      0.04499562161740224,
+      0.11180296609045727
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": 0.07605566218809981,
+    "ci95": [
+      0.044650192447647064,
+      0.1097357148261091
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 43,
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": 0.07605566218809981,
+    "ci95": [
+      0.04487490996641125,
+      0.11013748862916044
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": 0.07497600767754319,
+    "ci95": [
+      0.042386137977596904,
+      0.11171231461157438
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": 0.07497600767754319,
+    "ci95": [
+      0.04251836486094333,
+      0.11023172485417013
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": 0.07497600767754319,
+    "ci95": [
+      0.043214437335731284,
+      0.11039160394935807
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": 0.07497600767754319,
+    "ci95": [
+      0.04322855654827864,
+      0.1087126947730639
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  },
+  {
+    "training_seed": 44,
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": 0.07497600767754319,
+    "ci95": [
+      0.04332965273672854,
+      0.10920731330800916
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "learned router minus cosine-run rule"
+  }
+]

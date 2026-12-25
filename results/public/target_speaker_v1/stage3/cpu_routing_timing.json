@@ -1,0 +1,6 @@
+{
+  "p50_ms": 0.5568079999989095,
+  "p95_ms": 0.8694300000797739,
+  "observations": 6156,
+  "scope": "Cached-feature CPU activity/window heads and interval routing. Excludes waveform I/O, ECAPA, WeSep and ASR."
+}

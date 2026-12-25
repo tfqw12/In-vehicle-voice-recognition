@@ -1,0 +1,632 @@
+[
+  {
+    "training_seed": 42,
+    "variant": "combined",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0034032024431135044,
+      0.001150958291305914
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "combined",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0032723735183834697,
+      0.0011762534416480852
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "combined",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0032496599916205125,
+      0.0012836072099994828
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "combined",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0032154608313337916,
+      0.0013482344512438268
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "combined",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.003394211519297568,
+      0.0013537296555277427
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "window_only",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011226907922614268,
+      0.001419500495535131
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "window_only",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.001140838160457146,
+      0.001512775750551807
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "window_only",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011086619049380405,
+      0.0015017364808786132
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "window_only",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0010529719885798512,
+      0.001595723508643688
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "window_only",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011743223974121063,
+      0.0015306227602335245
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "segment_only",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0034032024431135044,
+      0.001150958291305914
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "segment_only",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0032723735183834697,
+      0.0011762534416480852
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "segment_only",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0032496599916205125,
+      0.0012836072099994828
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "segment_only",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.0032154608313337916,
+      0.0013482344512438268
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 42,
+    "variant": "segment_only",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0009596928982725527,
+    "ci95": [
+      -0.003394211519297568,
+      0.0013537296555277427
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "combined",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.002229872401545967,
+      0.0012387390443769355
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "combined",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.002303706892681255,
+      0.0013291999415396137
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "combined",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0021810640559894834,
+      0.0012960924945761645
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "combined",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0021716293976332037,
+      0.0013793189947105965
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "combined",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0021858036628946355,
+      0.0013645990255751746
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "window_only",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011226907922614268,
+      0.001419500495535131
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "window_only",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.001140838160457146,
+      0.001512775750551807
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "window_only",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011086619049380405,
+      0.0015017364808786132
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "window_only",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0010529719885798512,
+      0.001595723508643688
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "window_only",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011743223974121063,
+      0.0015306227602335245
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "segment_only",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.002229872401545967,
+      0.0012387390443769355
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "segment_only",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.002303706892681255,
+      0.0013291999415396137
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "segment_only",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0021810640559894834,
+      0.0012960924945761645
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "segment_only",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0021716293976332037,
+      0.0013793189947105965
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 43,
+    "variant": "segment_only",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0004798464491362764,
+    "ci95": [
+      -0.0021858036628946355,
+      0.0013645990255751746
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "combined",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.004049055225694335,
+      0.0008797451374714741
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "combined",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.004019517812252055,
+      0.0008852623819157188
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "combined",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.0039307859249128815,
+      0.0009436480383809089
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "combined",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.003961116858309791,
+      0.0010277722942919286
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "combined",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.0040691095430234955,
+      0.0009728486928933846
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "window_only",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011226907922614268,
+      0.001419500495535131
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "window_only",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.001140838160457146,
+      0.001512775750551807
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "window_only",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011086619049380405,
+      0.0015017364808786132
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "window_only",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0010529719885798512,
+      0.001595723508643688
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "window_only",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": 0.0002399232245681382,
+    "ci95": [
+      -0.0011743223974121063,
+      0.0015306227602335245
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "segment_only",
+    "bootstrap_seed": 42,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.004049055225694335,
+      0.0008797451374714741
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "segment_only",
+    "bootstrap_seed": 123,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.004019517812252055,
+      0.0008852623819157188
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "segment_only",
+    "bootstrap_seed": 2026,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.0039307859249128815,
+      0.0009436480383809089
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "segment_only",
+    "bootstrap_seed": 3407,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.003961116858309791,
+      0.0010277722942919286
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  },
+  {
+    "training_seed": 44,
+    "variant": "segment_only",
+    "bootstrap_seed": 7777,
+    "clusters": 12,
+    "difference": -0.0015595009596928982,
+    "ci95": [
+      -0.0040691095430234955,
+      0.0009728486928933846
+    ],
+    "replicates": 2000,
+    "unit": "session",
+    "direction": "candidate minus wesep_verify, negative favors candidate"
+  }
+]
