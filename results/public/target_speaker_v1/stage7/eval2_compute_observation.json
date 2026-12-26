@@ -1,0 +1,13 @@
+{
+  "split": "Eval2",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti 8GB",
+  "sampling": [
+    "nvidia-smi",
+    "Windows GPU Adapter Memory Dedicated Usage/Shared Usage counters"
+  ],
+  "dedicated_memory_observed_peak_gib_approx": 5.1,
+  "shared_memory_observed_peak_gib_approx": 0.16,
+  "cuda_oom": false,
+  "system_instability_observed": false,
+  "interpretation": "Sampled peak values stayed below the stop condition. Values are monitoring observations, not allocator high-water marks."
+}

@@ -1,7 +1,15 @@
 {
-  "status": "downloaded_and_inventory_audited",
-  "evaluation_started": false,
+  "status": "locked_validation_complete",
+  "evaluation_started": true,
   "archive_sha256": "7ec80a208ada8b3cc47450d6986be1aa3b0b4601c24365a79ab638072ec20ac5",
   "inventory": "results/public/target_speaker_v1/stage7/eval2_inventory.json",
-  "freeze_reason": "Eval2 remains untouched until Eval1 protocol review and threshold freeze are complete"
+  "freeze_reason": "Eval2 was held until Eval1 review and threshold freeze were complete",
+  "evaluation_completed": true,
+  "task_count": 219,
+  "task_manifest_sha256": "c80510a37aabea291719b59c8b9eb6d2fa95056192ddfa909dcd190caa46cd0d",
+  "protocol_frozen_before_eval2": true,
+  "threshold_source": "Dev frozen threshold, evaluated after Eval1 review",
+  "public_report": "results/public/target_speaker_v1/stage7/eval2_report.md",
+  "compute_observation": "results/public/target_speaker_v1/stage7/eval2_compute_observation.json",
+  "completed_at_utc": "2026-12-26T02:42:34.171576+00:00"
 }

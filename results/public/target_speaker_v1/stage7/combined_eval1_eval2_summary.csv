@@ -1,0 +1,13 @@
+method,kind,registration,tasks,reference_units,substitutions,deletions,insertions,errors,cer,nonempty_output,empty_reference_tasks,empty_ref_nonempty_rate,output_units_on_empty_ref,median_route_seconds,p95_route_seconds
+hard_025,conversation,same_session,400,18749,2556,10405,851,13812,0.7366792895621099,5,11,,143,,
+hard_025,conversation,wrong_speaker,400,18749,3935,13250,3698,20883,1.1138194037015308,8,11,,140,,
+hard_025,target_absent,same_session,97,0,0,0,146,146,,28,97,0.28865979381443296,146,,
+hard_025,target_absent,wrong_speaker,97,0,0,0,427,427,,58,97,0.5979381443298969,427,,
+raw_all_03,conversation,same_session,400,18749,2823,9595,1031,13449,0.7173182569737052,5,11,,146,,
+raw_all_03,conversation,wrong_speaker,400,18749,4210,12697,4134,21041,1.12224651981439,8,11,,167,,
+raw_all_03,target_absent,same_session,97,0,0,0,153,153,,28,97,0.28865979381443296,153,,
+raw_all_03,target_absent,wrong_speaker,97,0,0,0,428,428,,58,97,0.5979381443298969,428,,
+raw_all_03_presence_gate,conversation,same_session,400,18749,2711,9956,1026,13693,0.7303322843885007,5,11,,146,,
+raw_all_03_presence_gate,conversation,wrong_speaker,400,18749,4037,12926,3995,20958,1.1178196170462424,7,11,,163,,
+raw_all_03_presence_gate,target_absent,same_session,97,0,0,0,127,127,,17,97,0.17525773195876287,127,,
+raw_all_03_presence_gate,target_absent,wrong_speaker,97,0,0,0,313,313,,41,97,0.422680412371134,313,,
