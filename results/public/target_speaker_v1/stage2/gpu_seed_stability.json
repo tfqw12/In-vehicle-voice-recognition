@@ -1,0 +1,199 @@
+{
+  "experiment": "GPU training-seed extension for the existing 16-unit frame activity MLP",
+  "protocol": "New seeds 45-54 fixed before run. Fit uses same-session frames from configured Dev fit sessions only. Platt maps and a 95%-recall threshold are fitted on configured Dev calibration sessions only. No Eval1/Eval2 audio, labels, or outputs are used.",
+  "diagnostic_partitions": "Official-Dev evaluation and internal held-out Dev speaker subsets are reported for seed sensitivity only. They do not select a seed, architecture, calibration map, or threshold.",
+  "training": {
+    "framework": "PyTorch",
+    "device": "NVIDIA GeForce RTX 4060 Ti",
+    "hidden_units": 16,
+    "optimizer": "Adam lr=0.001",
+    "batch_size": 200,
+    "max_epochs": 250,
+    "early_stop": {
+      "criterion": "fit loss improvement",
+      "tolerance": 1e-05,
+      "patience_epochs": 10
+    },
+    "l2_alpha": 0.01,
+    "seeds": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "scaler_fit_partition": "fit only"
+  },
+  "gpu_memory": {
+    "max_allocated_mib": 68.93017578125,
+    "max_reserved_mib": 86.0
+  },
+  "thresholds_by_seed": [
+    0.2,
+    0.2,
+    0.15,
+    0.2,
+    0.15,
+    0.2,
+    0.15,
+    0.15,
+    0.15,
+    0.2
+  ],
+  "summary": {
+    "development_evaluation": {
+      "brier": {
+        "mean": 0.1456407620754488,
+        "sd": 0.002202013923151263,
+        "min": 0.14176475602525684,
+        "max": 0.1502125263676299
+      },
+      "nll": {
+        "mean": 0.45856222450655376,
+        "sd": 0.0076398807326366605,
+        "min": 0.445917053209926,
+        "max": 0.47433791370389666
+      },
+      "ece_10_equal_width": {
+        "mean": 0.10981769652179188,
+        "sd": 0.007901933207420048,
+        "min": 0.1000125023173868,
+        "max": 0.12294988891346961
+      },
+      "auroc": {
+        "mean": 0.8778283822464701,
+        "sd": 0.002752501198652184,
+        "min": 0.8742411533831991,
+        "max": 0.8814437911734446
+      },
+      "average_precision": {
+        "mean": 0.859029023490043,
+        "sd": 0.0031716722053765126,
+        "min": 0.854380056568043,
+        "max": 0.8633153667245523
+      },
+      "recall_at_calibration_threshold": {
+        "mean": 0.9875447570332481,
+        "sd": 0.004342055244467452,
+        "min": 0.980306905370844,
+        "max": 0.9915601023017903
+      },
+      "false_positive_rate_at_calibration_threshold": {
+        "mean": 0.8263453111305872,
+        "sd": 0.04830432677715804,
+        "min": 0.7556529360210342,
+        "max": 0.8748466257668711
+      }
+    },
+    "internal_eval1": {
+      "brier": {
+        "mean": 0.17668246016507183,
+        "sd": 0.001441709639553631,
+        "min": 0.17350336390257806,
+        "max": 0.17893257836547835
+      },
+      "nll": {
+        "mean": 0.5364124487853664,
+        "sd": 0.005749683992043168,
+        "min": 0.5254719713886153,
+        "max": 0.5459072964080517
+      },
+      "ece_10_equal_width": {
+        "mean": 0.1149751960717077,
+        "sd": 0.0046046504950917186,
+        "min": 0.10818706509974074,
+        "max": 0.12194167155614626
+      },
+      "auroc": {
+        "mean": 0.8170578287796936,
+        "sd": 0.0027900227820059523,
+        "min": 0.8130968921336807,
+        "max": 0.820330793305603
+      },
+      "average_precision": {
+        "mean": 0.7740967533167589,
+        "sd": 0.003591828545481873,
+        "min": 0.7680927579549053,
+        "max": 0.7780033175583546
+      },
+      "recall_at_calibration_threshold": {
+        "mean": 0.9831995719636168,
+        "sd": 0.0012661486962224997,
+        "min": 0.980203317281969,
+        "max": 0.9839486356340289
+      },
+      "false_positive_rate_at_calibration_threshold": {
+        "mean": 0.903931451612903,
+        "sd": 0.01794175142806136,
+        "min": 0.8810483870967742,
+        "max": 0.9247311827956989
+      }
+    },
+    "internal_eval2": {
+      "brier": {
+        "mean": 0.11411098697183793,
+        "sd": 0.003147206213863705,
+        "min": 0.10952711343288335,
+        "max": 0.12104090122516124
+      },
+      "nll": {
+        "mean": 0.3794879400975711,
+        "sd": 0.010066818857000727,
+        "min": 0.36511127153786105,
+        "max": 0.40164322624024235
+      },
+      "ece_10_equal_width": {
+        "mean": 0.11801818019453544,
+        "sd": 0.008568865385319046,
+        "min": 0.10810444358272026,
+        "max": 0.1355289220679844
+      },
+      "auroc": {
+        "mean": 0.9285368523501993,
+        "sd": 0.0030136191164549337,
+        "min": 0.9242516323036238,
+        "max": 0.9321639982412576
+      },
+      "average_precision": {
+        "mean": 0.9264949424050795,
+        "sd": 0.002491732288847339,
+        "min": 0.9234869556961037,
+        "max": 0.9299547437466783
+      },
+      "recall_at_calibration_threshold": {
+        "mean": 0.9915237628613424,
+        "sd": 0.007405559184115459,
+        "min": 0.9804017638412543,
+        "max": 0.9985301322880941
+      },
+      "false_positive_rate_at_calibration_threshold": {
+        "mean": 0.7417368999633566,
+        "sd": 0.08284822388112928,
+        "min": 0.6185415903261268,
+        "max": 0.8204470502015391
+      }
+    }
+  },
+  "counts": {
+    "fit_frames": 2352,
+    "calibration_frames": 2513,
+    "fit": 0,
+    "calibration": 0,
+    "development_evaluation": 9615,
+    "internal_eval1": 4845,
+    "internal_eval2": 4770
+  },
+  "input_sha256": {
+    "config": "09dc078ed74be02745cf60310630e32dc70877fbfaad4cf29ed4fcef07bb549f",
+    "dataset": "575362644e43ebc109f0bf1d9eb6d144d1e3e08fa82914b05acd7982f9f09acd",
+    "frames": "8f87b5545314ddd9f5dacad5cff56b7d5197820c8f17198bd3e7cf955db8dc72"
+  },
+  "script_sha256": "0df43265745d5203ce81b0793830c202bfbc1f816c8a62f482e5165c0f02150e",
+  "csv": "gpu_seed_stability.csv",
+  "scope": "Exploratory seed-sensitivity extension. It adds probability diagnostics only and does not alter the frozen ASR routing or locked Eval1/Eval2 results."
+}

@@ -66,7 +66,7 @@ def labels_for_session(folder):
     if not speakers: raise ValueError('no speakers')
     return near,far,speakers
 
-def build_tasks(archive, split, session, output, reserve=90., enroll_seconds=1., windows_per_session=8, absent_per_target=2, pre_extracted=False):
+def build_tasks(archive, split, session, output, reserve=90., enroll_seconds=1., windows_per_session=8, absent_per_target=2, pre_extracted=False, target_speakers=None, include_wrong_registration=True):
     session_dir=output/'audio'/session
     files={p.name:p for p in session_dir.iterdir()} if pre_extracted else extract_session(archive,split,session,session_dir)
     near,far,speakers=labels_for_session(session_dir)
@@ -74,15 +74,19 @@ def build_tasks(archive, split, session, output, reserve=90., enroll_seconds=1.,
     duration=min(sf.info(session_dir/'DX01C01.wav').duration, *(sf.info(p).duration for p in sorted(session_dir.glob('DA*.wav'))))
     usable_labels=[x for x in far if x['end']<=duration+1e-5]
     windows=evenly_select(conversation_windows(usable_labels,duration,reserve,20),windows_per_session)
+    targets = speakers if target_speakers is None else list(target_speakers)
+    if not targets or not set(targets).issubset(speakers):
+        raise ValueError('Requested targets must occur in the session labels')
+    enrollment_speakers = speakers if include_wrong_registration else targets
     enrollment={}
-    for sp in speakers:
+    for sp in enrollment_speakers:
         ch=next(ch for ch,rows in near.items() if any(x['speaker']==sp for x in rows))
         out=session_dir/f'enroll_{sp}_{int(enroll_seconds)}s.wav'
         enrollment[(session,sp)]=make_enrollment(all_near,sp,session_dir/(ch+'.wav'),reserve,enroll_seconds,out)
         enrollment[(session,sp)]['speaker']=sp
         enrollment[(session,sp)]['condition']='same_session'
     tasks=[]; excluded=[]
-    for sp in speakers:
+    for sp in targets:
         target_times=[(x['start'],x['end']) for x in all_near if x['speaker']==sp]
         absent_candidates=[x for x in sorted(usable_labels,key=lambda x:x['start']) if x['speaker']!=sp and x['start']>=reserve+.1 and .8<=x['end']-x['start']<=10 and intersection_seconds(target_times,x['start']-.1,x['end']+.1)==0]
         conditions=[('conversation',i,a,b) for i,(a,b) in enumerate(windows)]
@@ -104,8 +108,9 @@ def build_tasks(archive, split, session, output, reserve=90., enroll_seconds=1.,
             # to calibrate thresholds.
             base['registrations']={
                 'same_session':enrollment[(session,sp)],
-                'wrong_speaker':enrollment[(session,next(x for x in speakers if x!=sp))],
             }
+            if include_wrong_registration:
+                base['registrations']['wrong_speaker'] = enrollment[(session,next(x for x in speakers if x!=sp))]
             tasks.append(base)
     return tasks,excluded,{'session':session,'speakers':speakers,'duration_seconds':duration,'window_candidates':len(windows),'enrollment':enrollment,'files':{k:file_hash(v) for k,v in files.items()}}
 

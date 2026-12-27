@@ -1,0 +1,177 @@
+{
+  "scope": "Exploratory AISHELL-5 Dev only. Same-session enrollment. No official Eval1 or Eval2 inputs.",
+  "features": "Duration-weighted means and maxima of 12 frozen features within pairs of central frames. Keep final singletons.",
+  "label": "Duration-weighted target occupancy at least 0.25",
+  "training": {
+    "seeds": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "epochs": 250,
+    "batch": 200,
+    "scaler": "fit only",
+    "model": "24-16-1 ReLU MLP",
+    "optimizer": "Adam lr=0.001",
+    "l2_alpha": 0.01,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "torch": "2.8.0+cu126",
+    "per_seed": [
+      {
+        "seed": 55,
+        "fit_seconds": 4.0179041600000005,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 56,
+        "fit_seconds": 3.3132461520000014,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 57,
+        "fit_seconds": 3.3577732250000025,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 58,
+        "fit_seconds": 3.4002761459999995,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 59,
+        "fit_seconds": 3.299445120999998,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 60,
+        "fit_seconds": 3.2228404929999996,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 61,
+        "fit_seconds": 3.2716595050000024,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 62,
+        "fit_seconds": 3.345178388000001,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 63,
+        "fit_seconds": 3.0394363069999955,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      },
+      {
+        "seed": 64,
+        "fit_seconds": 3.1343409680000036,
+        "peak_allocated_mib": 66.26025390625,
+        "peak_reserved_mib": 68.0
+      }
+    ]
+  },
+  "counts": {
+    "calibration": 1272,
+    "fit": 1191,
+    "internal_eval1": 2465,
+    "internal_eval2": 2429
+  },
+  "decision": "Mean of ten separate Platt probabilities (C=1). Maximize specificity at >=95% calibration recall. Tie break by F2 then lower threshold. Retain fallback above or at threshold, otherwise use hard 0.25.",
+  "calibration_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "threshold": 0.2,
+  "calibration_recall": 0.9605026929982047,
+  "asr": {
+    "hard_025": {
+      "substitutions": 1444,
+      "deletions": 2341,
+      "insertions": 659,
+      "reference_units": 8336,
+      "cer": 0.533109404990403,
+      "conversations": 192,
+      "target_absent": 48,
+      "target_absent_nonempty": 18,
+      "synthetic_silence": 24,
+      "synthetic_silence_nonempty": 0
+    },
+    "raw_all_03": {
+      "substitutions": 1565,
+      "deletions": 1713,
+      "insertions": 894,
+      "reference_units": 8336,
+      "cer": 0.5004798464491362,
+      "conversations": 192,
+      "target_absent": 48,
+      "target_absent_nonempty": 18,
+      "synthetic_silence": 24,
+      "synthetic_silence_nonempty": 0
+    },
+    "segment_ensemble": {
+      "substitutions": 1567,
+      "deletions": 1716,
+      "insertions": 882,
+      "reference_units": 8336,
+      "cer": 0.49964011516314777,
+      "conversations": 192,
+      "target_absent": 48,
+      "target_absent_nonempty": 18,
+      "synthetic_silence": 24,
+      "synthetic_silence_nonempty": 0
+    }
+  },
+  "paired": {
+    "clusters": 12,
+    "difference": -0.0008397312859884837,
+    "ci95": [
+      -0.0026685230305139806,
+      0.00024534082521669796
+    ],
+    "replicates": 20000,
+    "unit": "session",
+    "direction": "segment ensemble minus standard fallback"
+  },
+  "routing": {
+    "reused_fallback": 255,
+    "reused_hard": 0,
+    "new_zero": 0,
+    "fresh_tasks": 9,
+    "added_samples": 3034630,
+    "kept_added_samples": 2968920
+  },
+  "baseline_sha256": "0adcdf34d56e84ae621b4fb37638de95afde8dc23bf6e7de294aaa345ffde0eb",
+  "sha256": {
+    "target_speaker_stage2.json": "09dc078ed74be02745cf60310630e32dc70877fbfaad4cf29ed4fcef07bb549f",
+    "frames.npz": "8f87b5545314ddd9f5dacad5cff56b7d5197820c8f17198bd3e7cf955db8dc72",
+    "dataset.json": "575362644e43ebc109f0bf1d9eb6d144d1e3e08fa82914b05acd7982f9f09acd",
+    "dev_segment_router.py": "57730029b3884408d9ccc8f1c992fe83c57378d207a37ba569bcf662008ada6e"
+  }
+}

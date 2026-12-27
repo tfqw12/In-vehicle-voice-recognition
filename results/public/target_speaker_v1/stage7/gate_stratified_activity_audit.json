@@ -1,0 +1,293 @@
+{
+  "analysis": "post-hoc paired target-present CER strata using frozen per-task ASR counts; no model inference",
+  "enrollment": "same-session only",
+  "duration_strata": "within each split, lower and upper quartiles of total annotated target-speech seconds per task",
+  "energy_strata": "within each split, lower and upper quartiles of RMS over target-speaker DA nearfield samples in annotated target intervals",
+  "overlap_rule": "any annotated target/competitor interval intersection greater than 50 ms",
+  "uncertainty": "20,000 percentile bootstrap replicates, sessions resampled with replacement within each split",
+  "seed": 20261230,
+  "split_metadata": {
+    "Eval1": {
+      "duration_q25_seconds": 5.775000000000034,
+      "duration_q75_seconds": 15.382500000000078,
+      "nearfield_rms_q25_dbfs": -45.97544419673921,
+      "nearfield_rms_q75_dbfs": -33.3463159591521,
+      "tasks": 224,
+      "sessions": 14
+    },
+    "Eval2": {
+      "duration_q25_seconds": 4.862499999999983,
+      "duration_q75_seconds": 14.412499999999966,
+      "nearfield_rms_q25_dbfs": -45.2938194579343,
+      "nearfield_rms_q75_dbfs": -37.29808919330094,
+      "tasks": 176,
+      "sessions": 11
+    }
+  },
+  "input_sha256": {
+    "Eval1": {
+      "tasks_sha256": "2fbf5f40affd5771d913aa49de52ec499eb93bfaaf010dd16b2454efab00d1fc",
+      "paired_task_results_sha256": "3be22e7b8e89691a61bcba2d006967a55960eeaadd0b09179acfacc1e786f19e"
+    },
+    "Eval2": {
+      "tasks_sha256": "c80510a37aabea291719b59c8b9eb6d2fa95056192ddfa909dcd190caa46cd0d",
+      "paired_task_results_sha256": "63565343302fab80d773dab650daf2203d33c91af95290c1d7183a41bd50853c"
+    }
+  },
+  "results": [
+    {
+      "set": "Eval1",
+      "stratum": "all",
+      "tasks": 224,
+      "sessions": 14,
+      "reference_characters": 10025,
+      "raw_fallback_CER_percent": 76.249,
+      "activity_gate_CER_percent": 78.195,
+      "gate_minus_fallback_pp": 1.945,
+      "session_bootstrap_CI95_low_pp": 0.689,
+      "session_bootstrap_CI95_high_pp": 3.53
+    },
+    {
+      "set": "Eval1",
+      "stratum": "low_target_activity_Q1",
+      "tasks": 56,
+      "sessions": 14,
+      "reference_characters": 604,
+      "raw_fallback_CER_percent": 163.245,
+      "activity_gate_CER_percent": 163.576,
+      "gate_minus_fallback_pp": 0.331,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 1.143
+    },
+    {
+      "set": "Eval1",
+      "stratum": "high_target_activity_Q4",
+      "tasks": 56,
+      "sessions": 14,
+      "reference_characters": 4729,
+      "raw_fallback_CER_percent": 69.042,
+      "activity_gate_CER_percent": 71.284,
+      "gate_minus_fallback_pp": 2.241,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 5.065
+    },
+    {
+      "set": "Eval1",
+      "stratum": "any_annotated_overlap",
+      "tasks": 202,
+      "sessions": 14,
+      "reference_characters": 9383,
+      "raw_fallback_CER_percent": 73.484,
+      "activity_gate_CER_percent": 75.541,
+      "gate_minus_fallback_pp": 2.057,
+      "session_bootstrap_CI95_low_pp": 0.693,
+      "session_bootstrap_CI95_high_pp": 3.759
+    },
+    {
+      "set": "Eval1",
+      "stratum": "no_annotated_overlap",
+      "tasks": 22,
+      "sessions": 6,
+      "reference_characters": 642,
+      "raw_fallback_CER_percent": 116.667,
+      "activity_gate_CER_percent": 116.978,
+      "gate_minus_fallback_pp": 0.312,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 2.21
+    },
+    {
+      "set": "Eval1",
+      "stratum": "low_target_nearfield_energy_Q1",
+      "tasks": 56,
+      "sessions": 11,
+      "reference_characters": 1513,
+      "raw_fallback_CER_percent": 91.606,
+      "activity_gate_CER_percent": 98.546,
+      "gate_minus_fallback_pp": 6.94,
+      "session_bootstrap_CI95_low_pp": 0.724,
+      "session_bootstrap_CI95_high_pp": 13.407
+    },
+    {
+      "set": "Eval1",
+      "stratum": "high_target_nearfield_energy_Q4",
+      "tasks": 56,
+      "sessions": 8,
+      "reference_characters": 3272,
+      "raw_fallback_CER_percent": 72.738,
+      "activity_gate_CER_percent": 73.166,
+      "gate_minus_fallback_pp": 0.428,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 1.499
+    },
+    {
+      "set": "Eval2",
+      "stratum": "all",
+      "tasks": 176,
+      "sessions": 11,
+      "reference_characters": 8724,
+      "raw_fallback_CER_percent": 66.541,
+      "activity_gate_CER_percent": 67.102,
+      "gate_minus_fallback_pp": 0.562,
+      "session_bootstrap_CI95_low_pp": 0.023,
+      "session_bootstrap_CI95_high_pp": 1.287
+    },
+    {
+      "set": "Eval2",
+      "stratum": "low_target_activity_Q1",
+      "tasks": 44,
+      "sessions": 11,
+      "reference_characters": 378,
+      "raw_fallback_CER_percent": 97.884,
+      "activity_gate_CER_percent": 98.148,
+      "gate_minus_fallback_pp": 0.265,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 0.777
+    },
+    {
+      "set": "Eval2",
+      "stratum": "high_target_activity_Q4",
+      "tasks": 44,
+      "sessions": 10,
+      "reference_characters": 4557,
+      "raw_fallback_CER_percent": 59.096,
+      "activity_gate_CER_percent": 59.14,
+      "gate_minus_fallback_pp": 0.044,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 0.116
+    },
+    {
+      "set": "Eval2",
+      "stratum": "any_annotated_overlap",
+      "tasks": 146,
+      "sessions": 11,
+      "reference_characters": 7930,
+      "raw_fallback_CER_percent": 66.217,
+      "activity_gate_CER_percent": 66.62,
+      "gate_minus_fallback_pp": 0.404,
+      "session_bootstrap_CI95_low_pp": 0.015,
+      "session_bootstrap_CI95_high_pp": 1.105
+    },
+    {
+      "set": "Eval2",
+      "stratum": "no_annotated_overlap",
+      "tasks": 30,
+      "sessions": 9,
+      "reference_characters": 794,
+      "raw_fallback_CER_percent": 69.773,
+      "activity_gate_CER_percent": 71.914,
+      "gate_minus_fallback_pp": 2.141,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 4.692
+    },
+    {
+      "set": "Eval2",
+      "stratum": "low_target_nearfield_energy_Q1",
+      "tasks": 44,
+      "sessions": 10,
+      "reference_characters": 906,
+      "raw_fallback_CER_percent": 81.457,
+      "activity_gate_CER_percent": 83.333,
+      "gate_minus_fallback_pp": 1.876,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 5.199
+    },
+    {
+      "set": "Eval2",
+      "stratum": "high_target_nearfield_energy_Q4",
+      "tasks": 44,
+      "sessions": 8,
+      "reference_characters": 2864,
+      "raw_fallback_CER_percent": 55.796,
+      "activity_gate_CER_percent": 56.809,
+      "gate_minus_fallback_pp": 1.013,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 2.343
+    },
+    {
+      "set": "Eval1+Eval2",
+      "stratum": "all",
+      "tasks": 400,
+      "sessions": 25,
+      "reference_characters": 18749,
+      "raw_fallback_CER_percent": 71.732,
+      "activity_gate_CER_percent": 73.033,
+      "gate_minus_fallback_pp": 1.301,
+      "session_bootstrap_CI95_low_pp": 0.56,
+      "session_bootstrap_CI95_high_pp": 2.168
+    },
+    {
+      "set": "Eval1+Eval2",
+      "stratum": "low_target_activity_Q1",
+      "tasks": 100,
+      "sessions": 25,
+      "reference_characters": 982,
+      "raw_fallback_CER_percent": 138.086,
+      "activity_gate_CER_percent": 138.391,
+      "gate_minus_fallback_pp": 0.305,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 0.824
+    },
+    {
+      "set": "Eval1+Eval2",
+      "stratum": "high_target_activity_Q4",
+      "tasks": 100,
+      "sessions": 24,
+      "reference_characters": 9286,
+      "raw_fallback_CER_percent": 64.161,
+      "activity_gate_CER_percent": 65.324,
+      "gate_minus_fallback_pp": 1.163,
+      "session_bootstrap_CI95_low_pp": 0.026,
+      "session_bootstrap_CI95_high_pp": 2.548
+    },
+    {
+      "set": "Eval1+Eval2",
+      "stratum": "any_annotated_overlap",
+      "tasks": 348,
+      "sessions": 25,
+      "reference_characters": 17313,
+      "raw_fallback_CER_percent": 70.155,
+      "activity_gate_CER_percent": 71.455,
+      "gate_minus_fallback_pp": 1.3,
+      "session_bootstrap_CI95_low_pp": 0.504,
+      "session_bootstrap_CI95_high_pp": 2.215
+    },
+    {
+      "set": "Eval1+Eval2",
+      "stratum": "no_annotated_overlap",
+      "tasks": 52,
+      "sessions": 15,
+      "reference_characters": 1436,
+      "raw_fallback_CER_percent": 90.738,
+      "activity_gate_CER_percent": 92.061,
+      "gate_minus_fallback_pp": 1.323,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 3.373
+    },
+    {
+      "set": "Eval1+Eval2",
+      "stratum": "low_target_nearfield_energy_Q1",
+      "tasks": 100,
+      "sessions": 21,
+      "reference_characters": 2419,
+      "raw_fallback_CER_percent": 87.805,
+      "activity_gate_CER_percent": 92.848,
+      "gate_minus_fallback_pp": 5.043,
+      "session_bootstrap_CI95_low_pp": 0.837,
+      "session_bootstrap_CI95_high_pp": 9.363
+    },
+    {
+      "set": "Eval1+Eval2",
+      "stratum": "high_target_nearfield_energy_Q4",
+      "tasks": 100,
+      "sessions": 16,
+      "reference_characters": 6136,
+      "raw_fallback_CER_percent": 64.831,
+      "activity_gate_CER_percent": 65.531,
+      "gate_minus_fallback_pp": 0.701,
+      "session_bootstrap_CI95_low_pp": 0.0,
+      "session_bootstrap_CI95_high_pp": 1.602
+    }
+  ],
+  "scope": "Window-level descriptive effect-modifier audit. The strata are post-hoc and do not identify word-level causality or a calibrated low-energy threshold.",
+  "public_output": "gate_stratified_activity_audit.csv"
+}

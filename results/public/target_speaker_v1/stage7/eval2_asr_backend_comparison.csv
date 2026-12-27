@@ -1,0 +1,5 @@
+recognizer,registration,target_present_tasks,target_present_reference_units,raw_target_present_cer,gate_target_present_cer,target_absent_tasks,raw_target_absent_nonempty,gate_target_absent_nonempty,raw_target_absent_nonempty_rate,gate_target_absent_nonempty_rate,raw_target_absent_output_units,gate_target_absent_output_units
+Qwen3-ASR-0.6B,same_session,176,8724,0.6654057771664375,0.6710224667583677,43,8,6,0.18604651162790697,0.13953488372093023,23,19
+Qwen3-ASR-0.6B,wrong_speaker,176,8724,1.219050894085282,1.2149243466299862,43,30,24,0.6976744186046512,0.5581395348837209,197,159
+Whisper large-v3-turbo,same_session,176,8724,1.0778312700596058,1.0762265016047685,43,8,6,0.18604651162790697,0.13953488372093023,21,18
+Whisper large-v3-turbo,wrong_speaker,176,8724,1.4947271893626777,1.4830353049060063,43,31,25,0.7209302325581395,0.5813953488372093,190,160

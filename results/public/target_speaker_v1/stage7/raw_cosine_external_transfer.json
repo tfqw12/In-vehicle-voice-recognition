@@ -1,0 +1,754 @@
+{
+  "analysis": "post-hoc transfer of the frozen ECAPA cosine cutoff to unseen Eval1 and Eval2 speaker pairs",
+  "threshold": 0.3,
+  "threshold_changed": false,
+  "enrollment_duration_seconds": 1.0,
+  "positive_class": "raw-VAD island predominantly annotated as speech from enrolled speaker",
+  "negative_class": "raw-VAD island predominantly annotated as speech from the other speaker",
+  "overlap_class": "annotated speech from both occupants occupies at least 10% of labelled island time; reported separately from FAR/FRR",
+  "clean_class_rule": {
+    "minimum_label_coverage_of_island": 0.5,
+    "speaker_purity_among_labelled_time": 0.8,
+    "maximum_overlap_share_for_clean_class": 0.1
+  },
+  "ambiguous_islands_excluded_from_roc": true,
+  "confidence_intervals": "20,000 session-cluster bootstrap replicates, percentile 95% intervals for FAR and FRR",
+  "summary": [
+    {
+      "split": "eval1",
+      "registration_condition": "same_session",
+      "stratum": "all",
+      "same_chunks": 511,
+      "different_chunks": 550,
+      "ambiguous_chunks": 166,
+      "overlap_chunks": 378,
+      "auroc": 0.6794164739370219,
+      "eer_percent": 37.4161181284469,
+      "eer_threshold": 0.1786910891532898,
+      "far_at_0_30_percent": 7.818181818181818,
+      "frr_at_0_30_percent": 74.36399217221135,
+      "same_accept_at_0_30_percent": 25.63600782778865,
+      "different_reject_at_0_30_percent": 92.18181818181819,
+      "overlap_accept_at_0_30_percent": 16.137566137566136,
+      "overlap_chunks_under_1s": 84,
+      "overlap_accept_under_1s_percent": 14.285714285714286,
+      "far_session_bootstrap_95": [
+        3.5381750465549344,
+        12.376355492692117
+      ],
+      "frr_session_bootstrap_95": [
+        66.86260504201681,
+        81.62255193298239
+      ]
+    },
+    {
+      "split": "eval1",
+      "registration_condition": "same_session",
+      "stratum": "under_1s",
+      "same_chunks": 193,
+      "different_chunks": 212,
+      "ambiguous_chunks": 62,
+      "overlap_chunks": 84,
+      "auroc": 0.6433180174015055,
+      "eer_percent": 40.49027275393489,
+      "eer_threshold": 0.1397152543067932,
+      "far_at_0_30_percent": 4.716981132075472,
+      "frr_at_0_30_percent": 92.2279792746114,
+      "same_accept_at_0_30_percent": 7.772020725388601,
+      "different_reject_at_0_30_percent": 95.28301886792453,
+      "overlap_accept_at_0_30_percent": 14.285714285714286,
+      "overlap_chunks_under_1s": 84,
+      "overlap_accept_under_1s_percent": 14.285714285714286,
+      "far_session_bootstrap_95": [
+        1.5706806282722512,
+        8.67579908675799
+      ],
+      "frr_session_bootstrap_95": [
+        84.02359238699445,
+        98.01980198019803
+      ]
+    },
+    {
+      "split": "eval1",
+      "registration_condition": "same_session",
+      "stratum": "at_least_1s",
+      "same_chunks": 318,
+      "different_chunks": 338,
+      "ambiguous_chunks": 104,
+      "overlap_chunks": 294,
+      "auroc": 0.7181813107067098,
+      "eer_percent": 34.29812809348368,
+      "eer_threshold": 0.21323423087596893,
+      "far_at_0_30_percent": 9.763313609467456,
+      "frr_at_0_30_percent": 63.522012578616355,
+      "same_accept_at_0_30_percent": 36.477987421383645,
+      "different_reject_at_0_30_percent": 90.23668639053254,
+      "overlap_accept_at_0_30_percent": 16.666666666666668,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        4.248366013071895,
+        15.666737891737887
+      ],
+      "frr_session_bootstrap_95": [
+        53.73940546574606,
+        73.71806569343066
+      ]
+    },
+    {
+      "split": "eval1",
+      "registration_condition": "wrong_speaker",
+      "stratum": "all",
+      "same_chunks": 550,
+      "different_chunks": 511,
+      "ambiguous_chunks": 166,
+      "overlap_chunks": 378,
+      "auroc": 0.6726881337840243,
+      "eer_percent": 37.98238747553816,
+      "eer_threshold": 0.1786910891532898,
+      "far_at_0_30_percent": 7.436399217221135,
+      "frr_at_0_30_percent": 74.72727272727273,
+      "same_accept_at_0_30_percent": 25.272727272727273,
+      "different_reject_at_0_30_percent": 92.56360078277886,
+      "overlap_accept_at_0_30_percent": 16.137566137566136,
+      "overlap_chunks_under_1s": 84,
+      "overlap_accept_under_1s_percent": 14.285714285714286,
+      "far_session_bootstrap_95": [
+        3.2344577795334137,
+        11.91019348557984
+      ],
+      "frr_session_bootstrap_95": [
+        67.09867621908626,
+        82.10530716423165
+      ]
+    },
+    {
+      "split": "eval1",
+      "registration_condition": "wrong_speaker",
+      "stratum": "under_1s",
+      "same_chunks": 212,
+      "different_chunks": 193,
+      "ambiguous_chunks": 62,
+      "overlap_chunks": 84,
+      "auroc": 0.6245967347736827,
+      "eer_percent": 41.975021996285065,
+      "eer_threshold": 0.136226087808609,
+      "far_at_0_30_percent": 5.181347150259067,
+      "frr_at_0_30_percent": 92.9245283018868,
+      "same_accept_at_0_30_percent": 7.0754716981132075,
+      "different_reject_at_0_30_percent": 94.81865284974093,
+      "overlap_accept_at_0_30_percent": 14.285714285714286,
+      "overlap_chunks_under_1s": 84,
+      "overlap_accept_under_1s_percent": 14.285714285714286,
+      "far_session_bootstrap_95": [
+        1.7439339965049068,
+        9.424083769633508
+      ],
+      "frr_session_bootstrap_95": [
+        85.34031413612566,
+        98.14814814814815
+      ]
+    },
+    {
+      "split": "eval1",
+      "registration_condition": "wrong_speaker",
+      "stratum": "at_least_1s",
+      "same_chunks": 338,
+      "different_chunks": 318,
+      "ambiguous_chunks": 104,
+      "overlap_chunks": 294,
+      "auroc": 0.7221726024338506,
+      "eer_percent": 33.99296639499833,
+      "eer_threshold": 0.2106899619102478,
+      "far_at_0_30_percent": 8.80503144654088,
+      "frr_at_0_30_percent": 63.31360946745562,
+      "same_accept_at_0_30_percent": 36.68639053254438,
+      "different_reject_at_0_30_percent": 91.19496855345912,
+      "overlap_accept_at_0_30_percent": 16.666666666666668,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        3.7037037037037033,
+        14.00786227391285
+      ],
+      "frr_session_bootstrap_95": [
+        53.31412103746398,
+        73.54497354497354
+      ]
+    },
+    {
+      "split": "eval1",
+      "registration_condition": "both",
+      "stratum": "all",
+      "same_chunks": 1061,
+      "different_chunks": 1061,
+      "ambiguous_chunks": 332,
+      "overlap_chunks": 756,
+      "auroc": 0.6759792168752292,
+      "eer_percent": 37.70028275212064,
+      "eer_threshold": 0.1786910891532898,
+      "far_at_0_30_percent": 7.63430725730443,
+      "frr_at_0_30_percent": 74.55230914231856,
+      "same_accept_at_0_30_percent": 25.447690857681433,
+      "different_reject_at_0_30_percent": 92.36569274269557,
+      "overlap_accept_at_0_30_percent": 16.137566137566136,
+      "overlap_chunks_under_1s": 168,
+      "overlap_accept_under_1s_percent": 14.285714285714286,
+      "far_session_bootstrap_95": [
+        3.415559772296015,
+        12.151071018431892
+      ],
+      "frr_session_bootstrap_95": [
+        66.9063659264314,
+        81.89972516450007
+      ]
+    },
+    {
+      "split": "eval1",
+      "registration_condition": "both",
+      "stratum": "under_1s",
+      "same_chunks": 405,
+      "different_chunks": 405,
+      "ambiguous_chunks": 124,
+      "overlap_chunks": 168,
+      "auroc": 0.6338241121780217,
+      "eer_percent": 41.11111111111111,
+      "eer_threshold": 0.13644817471504211,
+      "far_at_0_30_percent": 4.938271604938271,
+      "frr_at_0_30_percent": 92.5925925925926,
+      "same_accept_at_0_30_percent": 7.407407407407407,
+      "different_reject_at_0_30_percent": 95.06172839506173,
+      "overlap_accept_at_0_30_percent": 14.285714285714286,
+      "overlap_chunks_under_1s": 168,
+      "overlap_accept_under_1s_percent": 14.285714285714286,
+      "far_session_bootstrap_95": [
+        1.6852752336889811,
+        9.09140209031745
+      ],
+      "frr_session_bootstrap_95": [
+        84.5771144278607,
+        98.10426540284361
+      ]
+    },
+    {
+      "split": "eval1",
+      "registration_condition": "both",
+      "stratum": "at_least_1s",
+      "same_chunks": 656,
+      "different_chunks": 656,
+      "ambiguous_chunks": 208,
+      "overlap_chunks": 588,
+      "auroc": 0.7201256692444973,
+      "eer_percent": 33.993902439024396,
+      "eer_threshold": 0.2114778459072113,
+      "far_at_0_30_percent": 9.298780487804878,
+      "frr_at_0_30_percent": 63.41463414634146,
+      "same_accept_at_0_30_percent": 36.58536585365854,
+      "different_reject_at_0_30_percent": 90.70121951219512,
+      "overlap_accept_at_0_30_percent": 16.666666666666668,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        3.988542268438282,
+        14.84480431848853
+      ],
+      "frr_session_bootstrap_95": [
+        53.69365904365904,
+        73.68442552459578
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "same_session",
+      "stratum": "all",
+      "same_chunks": 535,
+      "different_chunks": 587,
+      "ambiguous_chunks": 156,
+      "overlap_chunks": 330,
+      "auroc": 0.8320750210957029,
+      "eer_percent": 24.866022385326943,
+      "eer_threshold": 0.15388372540473938,
+      "far_at_0_30_percent": 2.0442930153321974,
+      "frr_at_0_30_percent": 60.93457943925234,
+      "same_accept_at_0_30_percent": 39.06542056074766,
+      "different_reject_at_0_30_percent": 97.9557069846678,
+      "overlap_accept_at_0_30_percent": 17.575757575757574,
+      "overlap_chunks_under_1s": 50,
+      "overlap_accept_under_1s_percent": 4.0,
+      "far_session_bootstrap_95": [
+        0.7235824590511432,
+        3.6231884057971016
+      ],
+      "frr_session_bootstrap_95": [
+        50.43854860951505,
+        71.53090164821518
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "same_session",
+      "stratum": "under_1s",
+      "same_chunks": 181,
+      "different_chunks": 208,
+      "ambiguous_chunks": 44,
+      "overlap_chunks": 50,
+      "auroc": 0.7628293667658309,
+      "eer_percent": 30.854228644283893,
+      "eer_threshold": 0.11768828332424164,
+      "far_at_0_30_percent": 1.4423076923076923,
+      "frr_at_0_30_percent": 83.42541436464089,
+      "same_accept_at_0_30_percent": 16.574585635359117,
+      "different_reject_at_0_30_percent": 98.5576923076923,
+      "overlap_accept_at_0_30_percent": 4.0,
+      "overlap_chunks_under_1s": 50,
+      "overlap_accept_under_1s_percent": 4.0,
+      "far_session_bootstrap_95": [
+        0.0,
+        3.0927835051546393
+      ],
+      "frr_session_bootstrap_95": [
+        77.41935483870968,
+        89.50276243093923
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "same_session",
+      "stratum": "at_least_1s",
+      "same_chunks": 354,
+      "different_chunks": 379,
+      "ambiguous_chunks": 112,
+      "overlap_chunks": 280,
+      "auroc": 0.8797683466750146,
+      "eer_percent": 20.87414098952044,
+      "eer_threshold": 0.1852109730243683,
+      "far_at_0_30_percent": 2.37467018469657,
+      "frr_at_0_30_percent": 49.43502824858757,
+      "same_accept_at_0_30_percent": 50.56497175141243,
+      "different_reject_at_0_30_percent": 97.62532981530343,
+      "overlap_accept_at_0_30_percent": 20.0,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        0.5154639175257731,
+        4.615384615384616
+      ],
+      "frr_session_bootstrap_95": [
+        35.98696986173683,
+        63.35701911103892
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "wrong_speaker",
+      "stratum": "all",
+      "same_chunks": 587,
+      "different_chunks": 535,
+      "ambiguous_chunks": 156,
+      "overlap_chunks": 330,
+      "auroc": 0.825407186868124,
+      "eer_percent": 25.58056966358324,
+      "eer_threshold": 0.15086773037910461,
+      "far_at_0_30_percent": 1.8691588785046729,
+      "frr_at_0_30_percent": 62.69165247018739,
+      "same_accept_at_0_30_percent": 37.30834752981261,
+      "different_reject_at_0_30_percent": 98.13084112149532,
+      "overlap_accept_at_0_30_percent": 17.575757575757574,
+      "overlap_chunks_under_1s": 50,
+      "overlap_accept_under_1s_percent": 4.0,
+      "far_session_bootstrap_95": [
+        0.6507504012133397,
+        3.5019625614152234
+      ],
+      "frr_session_bootstrap_95": [
+        52.509652509652504,
+        72.93508296730778
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "wrong_speaker",
+      "stratum": "under_1s",
+      "same_chunks": 208,
+      "different_chunks": 181,
+      "ambiguous_chunks": 44,
+      "overlap_chunks": 50,
+      "auroc": 0.7609966000849979,
+      "eer_percent": 30.337600934976628,
+      "eer_threshold": 0.11603576689958572,
+      "far_at_0_30_percent": 1.6574585635359116,
+      "frr_at_0_30_percent": 84.13461538461539,
+      "same_accept_at_0_30_percent": 15.865384615384615,
+      "different_reject_at_0_30_percent": 98.34254143646409,
+      "overlap_accept_at_0_30_percent": 4.0,
+      "overlap_chunks_under_1s": 50,
+      "overlap_accept_under_1s_percent": 4.0,
+      "far_session_bootstrap_95": [
+        0.0,
+        3.5974004301713025
+      ],
+      "frr_session_bootstrap_95": [
+        78.80184331797236,
+        89.51965065502183
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "wrong_speaker",
+      "stratum": "at_least_1s",
+      "same_chunks": 379,
+      "different_chunks": 354,
+      "ambiguous_chunks": 112,
+      "overlap_chunks": 280,
+      "auroc": 0.8759074579252567,
+      "eer_percent": 21.420479107970724,
+      "eer_threshold": 0.18359750509262085,
+      "far_at_0_30_percent": 1.9774011299435028,
+      "frr_at_0_30_percent": 50.92348284960422,
+      "same_accept_at_0_30_percent": 49.07651715039578,
+      "different_reject_at_0_30_percent": 98.0225988700565,
+      "overlap_accept_at_0_30_percent": 20.0,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        0.3184713375796179,
+        4.117647058823529
+      ],
+      "frr_session_bootstrap_95": [
+        37.2722816399287,
+        64.68931784892236
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "both",
+      "stratum": "all",
+      "same_chunks": 1122,
+      "different_chunks": 1122,
+      "ambiguous_chunks": 312,
+      "overlap_chunks": 660,
+      "auroc": 0.8285576748930005,
+      "eer_percent": 25.445632798573975,
+      "eer_threshold": 0.15251626074314117,
+      "far_at_0_30_percent": 1.9607843137254901,
+      "frr_at_0_30_percent": 61.853832442067734,
+      "same_accept_at_0_30_percent": 38.146167557932266,
+      "different_reject_at_0_30_percent": 98.03921568627452,
+      "overlap_accept_at_0_30_percent": 17.575757575757574,
+      "overlap_chunks_under_1s": 100,
+      "overlap_accept_under_1s_percent": 4.0,
+      "far_session_bootstrap_95": [
+        0.7240505465560604,
+        3.528346714730458
+      ],
+      "frr_session_bootstrap_95": [
+        51.79609160058262,
+        72.07960713534132
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "both",
+      "stratum": "under_1s",
+      "same_chunks": 389,
+      "different_chunks": 389,
+      "ambiguous_chunks": 88,
+      "overlap_chunks": 100,
+      "auroc": 0.7617977676594789,
+      "eer_percent": 30.334190231362467,
+      "eer_threshold": 0.11719788610935211,
+      "far_at_0_30_percent": 1.5424164524421593,
+      "frr_at_0_30_percent": 83.80462724935732,
+      "same_accept_at_0_30_percent": 16.195372750642672,
+      "different_reject_at_0_30_percent": 98.45758354755785,
+      "overlap_accept_at_0_30_percent": 4.0,
+      "overlap_chunks_under_1s": 100,
+      "overlap_accept_under_1s_percent": 4.0,
+      "far_session_bootstrap_95": [
+        0.0,
+        3.3426183844011144
+      ],
+      "frr_session_bootstrap_95": [
+        78.2016348773842,
+        89.5
+      ]
+    },
+    {
+      "split": "eval2",
+      "registration_condition": "both",
+      "stratum": "at_least_1s",
+      "same_chunks": 733,
+      "different_chunks": 733,
+      "ambiguous_chunks": 224,
+      "overlap_chunks": 560,
+      "auroc": 0.8777008276737472,
+      "eer_percent": 21.145975443383357,
+      "eer_threshold": 0.18380168080329895,
+      "far_at_0_30_percent": 2.1828103683492497,
+      "frr_at_0_30_percent": 50.20463847203274,
+      "same_accept_at_0_30_percent": 49.79536152796726,
+      "different_reject_at_0_30_percent": 97.81718963165075,
+      "overlap_accept_at_0_30_percent": 20.0,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        0.4464285714285714,
+        4.322786667148982
+      ],
+      "frr_session_bootstrap_95": [
+        36.657638606009655,
+        63.96396396396396
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "same_session",
+      "stratum": "all",
+      "same_chunks": 1046,
+      "different_chunks": 1137,
+      "ambiguous_chunks": 322,
+      "overlap_chunks": 708,
+      "auroc": 0.7633359735374194,
+      "eer_percent": 31.24223283909385,
+      "eer_threshold": 0.1672784835100174,
+      "far_at_0_30_percent": 4.8372911169744945,
+      "frr_at_0_30_percent": 67.49521988527725,
+      "same_accept_at_0_30_percent": 32.504780114722756,
+      "different_reject_at_0_30_percent": 95.1627088830255,
+      "overlap_accept_at_0_30_percent": 16.807909604519775,
+      "overlap_chunks_under_1s": 134,
+      "overlap_accept_under_1s_percent": 10.447761194029852,
+      "far_session_bootstrap_95": [
+        2.460304320403658,
+        7.747747747747748
+      ],
+      "frr_session_bootstrap_95": [
+        60.669032113128644,
+        74.49114391724875
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "same_session",
+      "stratum": "under_1s",
+      "same_chunks": 374,
+      "different_chunks": 420,
+      "ambiguous_chunks": 106,
+      "overlap_chunks": 134,
+      "auroc": 0.7053475935828878,
+      "eer_percent": 35.77158135981665,
+      "eer_threshold": 0.12833422422409058,
+      "far_at_0_30_percent": 3.0952380952380953,
+      "frr_at_0_30_percent": 87.96791443850267,
+      "same_accept_at_0_30_percent": 12.032085561497325,
+      "different_reject_at_0_30_percent": 96.9047619047619,
+      "overlap_accept_at_0_30_percent": 10.447761194029852,
+      "overlap_chunks_under_1s": 134,
+      "overlap_accept_under_1s_percent": 10.447761194029852,
+      "far_session_bootstrap_95": [
+        1.2625467521563238,
+        5.411764705882352
+      ],
+      "frr_session_bootstrap_95": [
+        82.66666666666667,
+        92.7052463272543
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "same_session",
+      "stratum": "at_least_1s",
+      "same_chunks": 672,
+      "different_chunks": 717,
+      "ambiguous_chunks": 216,
+      "overlap_chunks": 574,
+      "auroc": 0.8099472006375772,
+      "eer_percent": 27.358537557282325,
+      "eer_threshold": 0.20360200107097626,
+      "far_at_0_30_percent": 5.857740585774058,
+      "frr_at_0_30_percent": 56.101190476190474,
+      "same_accept_at_0_30_percent": 43.898809523809526,
+      "different_reject_at_0_30_percent": 94.14225941422595,
+      "overlap_accept_at_0_30_percent": 18.29268292682927,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        2.8285975815799715,
+        9.499430758775311
+      ],
+      "frr_session_bootstrap_95": [
+        47.311740251539234,
+        65.04075450485617
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "wrong_speaker",
+      "stratum": "all",
+      "same_chunks": 1137,
+      "different_chunks": 1046,
+      "ambiguous_chunks": 322,
+      "overlap_chunks": 708,
+      "auroc": 0.7558937931660755,
+      "eer_percent": 32.02042038103021,
+      "eer_threshold": 0.1671687811613083,
+      "far_at_0_30_percent": 4.588910133843212,
+      "frr_at_0_30_percent": 68.51363236587511,
+      "same_accept_at_0_30_percent": 31.48636763412489,
+      "different_reject_at_0_30_percent": 95.41108986615679,
+      "overlap_accept_at_0_30_percent": 16.807909604519775,
+      "overlap_chunks_under_1s": 134,
+      "overlap_accept_under_1s_percent": 10.447761194029852,
+      "far_session_bootstrap_95": [
+        2.2593168954708474,
+        7.341596768201463
+      ],
+      "frr_session_bootstrap_95": [
+        61.8048305089544,
+        75.24857124060667
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "wrong_speaker",
+      "stratum": "under_1s",
+      "same_chunks": 420,
+      "different_chunks": 374,
+      "ambiguous_chunks": 106,
+      "overlap_chunks": 134,
+      "auroc": 0.694073083778966,
+      "eer_percent": 36.396103896103895,
+      "eer_threshold": 0.12719115614891052,
+      "far_at_0_30_percent": 3.4759358288770055,
+      "frr_at_0_30_percent": 88.57142857142857,
+      "same_accept_at_0_30_percent": 11.428571428571429,
+      "different_reject_at_0_30_percent": 96.524064171123,
+      "overlap_accept_at_0_30_percent": 10.447761194029852,
+      "overlap_chunks_under_1s": 134,
+      "overlap_accept_under_1s_percent": 10.447761194029852,
+      "far_session_bootstrap_95": [
+        1.4704983460376815,
+        6.0423375717937615
+      ],
+      "frr_session_bootstrap_95": [
+        83.73771891113485,
+        92.96122973896122
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "wrong_speaker",
+      "stratum": "at_least_1s",
+      "same_chunks": 717,
+      "different_chunks": 672,
+      "ambiguous_chunks": 216,
+      "overlap_chunks": 574,
+      "auroc": 0.8090402304575944,
+      "eer_percent": 27.646817095038855,
+      "eer_threshold": 0.19836711883544922,
+      "far_at_0_30_percent": 5.208333333333333,
+      "frr_at_0_30_percent": 56.76429567642957,
+      "same_accept_at_0_30_percent": 43.23570432357043,
+      "different_reject_at_0_30_percent": 94.79166666666667,
+      "overlap_accept_at_0_30_percent": 18.29268292682927,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        2.4390243902439024,
+        8.53507068510175
+      ],
+      "frr_session_bootstrap_95": [
+        47.92692693801024,
+        65.63249184846549
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "both",
+      "stratum": "all",
+      "same_chunks": 2183,
+      "different_chunks": 2183,
+      "ambiguous_chunks": 644,
+      "overlap_chunks": 1416,
+      "auroc": 0.7594939365089292,
+      "eer_percent": 31.653687585890978,
+      "eer_threshold": 0.1671687811613083,
+      "far_at_0_30_percent": 4.718277599633532,
+      "frr_at_0_30_percent": 68.02565277141548,
+      "same_accept_at_0_30_percent": 31.974347228584517,
+      "different_reject_at_0_30_percent": 95.28172240036646,
+      "overlap_accept_at_0_30_percent": 16.807909604519775,
+      "overlap_chunks_under_1s": 268,
+      "overlap_accept_under_1s_percent": 10.447761194029852,
+      "far_session_bootstrap_95": [
+        2.3830667488481128,
+        7.566146085560045
+      ],
+      "frr_session_bootstrap_95": [
+        61.264984039472566,
+        74.85092938204888
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "both",
+      "stratum": "under_1s",
+      "same_chunks": 794,
+      "different_chunks": 794,
+      "ambiguous_chunks": 212,
+      "overlap_chunks": 268,
+      "auroc": 0.6996205800430179,
+      "eer_percent": 36.14609571788413,
+      "eer_threshold": 0.1274150311946869,
+      "far_at_0_30_percent": 3.27455919395466,
+      "frr_at_0_30_percent": 88.28715365239294,
+      "same_accept_at_0_30_percent": 11.712846347607053,
+      "different_reject_at_0_30_percent": 96.72544080604534,
+      "overlap_accept_at_0_30_percent": 10.447761194029852,
+      "overlap_chunks_under_1s": 268,
+      "overlap_accept_under_1s_percent": 10.447761194029852,
+      "far_session_bootstrap_95": [
+        1.4002333722287048,
+        5.706521739130435
+      ],
+      "frr_session_bootstrap_95": [
+        83.1614521594406,
+        92.81299154285523
+      ]
+    },
+    {
+      "split": "Eval1+Eval2",
+      "registration_condition": "both",
+      "stratum": "at_least_1s",
+      "same_chunks": 1389,
+      "different_chunks": 1389,
+      "ambiguous_chunks": 432,
+      "overlap_chunks": 1148,
+      "auroc": 0.8093920088984674,
+      "eer_percent": 27.57379409647228,
+      "eer_threshold": 0.200187087059021,
+      "far_at_0_30_percent": 5.543556515478762,
+      "frr_at_0_30_percent": 56.443484521238304,
+      "same_accept_at_0_30_percent": 43.556515478761696,
+      "different_reject_at_0_30_percent": 94.45644348452124,
+      "overlap_accept_at_0_30_percent": 18.29268292682927,
+      "overlap_chunks_under_1s": 0,
+      "overlap_accept_under_1s_percent": null,
+      "far_session_bootstrap_95": [
+        2.6666438824333563,
+        8.967429685580935
+      ],
+      "frr_session_bootstrap_95": [
+        47.69476212387452,
+        65.24595977211952
+      ]
+    }
+  ],
+  "task_counts": 497,
+  "public_aggregate_contains_no_audio_text_or_speaker_ids": true,
+  "input_sha256": {
+    "eval1": "2fbf5f40affd5771d913aa49de52ec499eb93bfaaf010dd16b2454efab00d1fc",
+    "eval2": "c80510a37aabea291719b59c8b9eb6d2fa95056192ddfa909dcd190caa46cd0d"
+  },
+  "local_diagnostic_file": "results/local/target_speaker_v1/stage7/raw_cosine_external_segment_scores.json"
+}

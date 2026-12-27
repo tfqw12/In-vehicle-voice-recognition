@@ -1,0 +1,16 @@
+cer_percent,deletions,insertions,method,nonempty_rate_percent,nonempty_tasks,output_characters,participant_sessions,split,substitutions,target_absent_tasks,target_characters,target_present_tasks
+74.67814678146782,6684,829,hard_025,,,,18,Eval1,1594,,12195,256
+74.12874128741288,6318,963,raw_all_03,,,,18,Eval1,1759,,12195,256
+76.07216072160722,6673,942,raw_all_03_presence_gate,,,,18,Eval1,1662,,12195,256
+,,,raw_all_03,37.704918032786885,23,141,18,Eval1,,61,,
+,,,raw_all_03_presence_gate,21.311475409836067,13,118,18,Eval1,,61,,
+70.67258179513587,6937,293,hard_025,,,,18,Eval2,1691,,12623,232
+67.09973857244712,6238,360,raw_all_03,,,,18,Eval2,1872,,12623,232
+68.01869603105442,6407,359,raw_all_03_presence_gate,,,,18,Eval2,1820,,12623,232
+,,,raw_all_03,21.428571428571427,12,27,18,Eval2,,56,,
+,,,raw_all_03_presence_gate,17.857142857142858,10,23,18,Eval2,,56,,
+72.64082520751067,13621,1122,hard_025,,,,36,Eval1+Eval2,3285,,24818,488
+70.55363042952696,12556,1323,raw_all_03,,,,36,Eval1+Eval2,3631,,24818,488
+71.97598517205255,13080,1301,raw_all_03_presence_gate,,,,36,Eval1+Eval2,3482,,24818,488
+,,,raw_all_03,29.914529914529915,35,168,36,Eval1+Eval2,,117,,
+,,,raw_all_03_presence_gate,19.65811965811966,23,141,36,Eval1+Eval2,,117,,

@@ -1,0 +1,417 @@
+{
+  "analysis": "post-hoc paired comparison of frozen external benchmark outputs",
+  "routing_or_thresholds_changed": false,
+  "methods": {
+    "hard_025": "WeSep extraction with frozen 0.25 hard suppression",
+    "raw_all_03": "same hard-0.25 output with eligible original-mixture islands added using the frozen 0.30 similarity rule"
+  },
+  "paired_unit": "same task, enrollment and Qwen3-ASR-0.6B setup",
+  "bootstrap_sessions": true,
+  "replicates": 50000,
+  "seed": 20261226,
+  "interval": "percentile 95% intervals for fallback minus hard 0.25, resampling sessions within each evaluation set",
+  "comparisons": {
+    "eval1": {
+      "conversation/same_session": {
+        "summary": {
+          "hard_025": {
+            "tasks": 224,
+            "reference_units": 10025,
+            "substitutions": 1285,
+            "deletions": 5806,
+            "insertions": 608,
+            "errors": 7699,
+            "cer_percent": 76.79800498753117,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          },
+          "raw_all_03": {
+            "tasks": 224,
+            "reference_units": 10025,
+            "substitutions": 1448,
+            "deletions": 5467,
+            "insertions": 729,
+            "errors": 7644,
+            "cer_percent": 76.24937655860349,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          -1.5902287100224888,
+          0.45876477980443464
+        ]
+      },
+      "conversation/wrong_speaker": {
+        "summary": {
+          "hard_025": {
+            "tasks": 224,
+            "reference_units": 10025,
+            "substitutions": 2128,
+            "deletions": 6790,
+            "insertions": 1591,
+            "errors": 10509,
+            "cer_percent": 104.82793017456359,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          },
+          "raw_all_03": {
+            "tasks": 224,
+            "reference_units": 10025,
+            "substitutions": 2260,
+            "deletions": 6443,
+            "insertions": 1703,
+            "errors": 10406,
+            "cer_percent": 103.80049875311721,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          -3.10795065763342,
+          0.36331569766281663
+        ]
+      },
+      "target_absent/same_session": {
+        "summary": {
+          "hard_025": {
+            "tasks": 54,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 127,
+            "errors": 127,
+            "cer_percent": null,
+            "nonempty_tasks": 20,
+            "nonempty_rate_percent": 37.03703703703704,
+            "output_units": 127
+          },
+          "raw_all_03": {
+            "tasks": 54,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 130,
+            "errors": 130,
+            "cer_percent": null,
+            "nonempty_tasks": 20,
+            "nonempty_rate_percent": 37.03703703703704,
+            "output_units": 130
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          0.0,
+          0.0
+        ]
+      },
+      "target_absent/wrong_speaker": {
+        "summary": {
+          "hard_025": {
+            "tasks": 54,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 227,
+            "errors": 227,
+            "cer_percent": null,
+            "nonempty_tasks": 28,
+            "nonempty_rate_percent": 51.851851851851855,
+            "output_units": 227
+          },
+          "raw_all_03": {
+            "tasks": 54,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 231,
+            "errors": 231,
+            "cer_percent": null,
+            "nonempty_tasks": 28,
+            "nonempty_rate_percent": 51.851851851851855,
+            "output_units": 231
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "eval2": {
+      "conversation/same_session": {
+        "summary": {
+          "hard_025": {
+            "tasks": 176,
+            "reference_units": 8724,
+            "substitutions": 1271,
+            "deletions": 4599,
+            "insertions": 243,
+            "errors": 6113,
+            "cer_percent": 70.07106831728565,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          },
+          "raw_all_03": {
+            "tasks": 176,
+            "reference_units": 8724,
+            "substitutions": 1375,
+            "deletions": 4128,
+            "insertions": 302,
+            "errors": 5805,
+            "cer_percent": 66.54057771664374,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          -7.167580066804763,
+          -1.0117937249367284
+        ]
+      },
+      "conversation/wrong_speaker": {
+        "summary": {
+          "hard_025": {
+            "tasks": 176,
+            "reference_units": 8724,
+            "substitutions": 1807,
+            "deletions": 6460,
+            "insertions": 2107,
+            "errors": 10374,
+            "cer_percent": 118.91334250343878,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          },
+          "raw_all_03": {
+            "tasks": 176,
+            "reference_units": 8724,
+            "substitutions": 1950,
+            "deletions": 6254,
+            "insertions": 2431,
+            "errors": 10635,
+            "cer_percent": 121.9050894085282,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          0.5407311625720057,
+          6.741471195443846
+        ]
+      },
+      "target_absent/same_session": {
+        "summary": {
+          "hard_025": {
+            "tasks": 43,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 19,
+            "errors": 19,
+            "cer_percent": null,
+            "nonempty_tasks": 8,
+            "nonempty_rate_percent": 18.6046511627907,
+            "output_units": 19
+          },
+          "raw_all_03": {
+            "tasks": 43,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 23,
+            "errors": 23,
+            "cer_percent": null,
+            "nonempty_tasks": 8,
+            "nonempty_rate_percent": 18.6046511627907,
+            "output_units": 23
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          0.0,
+          0.0
+        ]
+      },
+      "target_absent/wrong_speaker": {
+        "summary": {
+          "hard_025": {
+            "tasks": 43,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 200,
+            "errors": 200,
+            "cer_percent": null,
+            "nonempty_tasks": 30,
+            "nonempty_rate_percent": 69.76744186046511,
+            "output_units": 200
+          },
+          "raw_all_03": {
+            "tasks": 43,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 197,
+            "errors": 197,
+            "cer_percent": null,
+            "nonempty_tasks": 30,
+            "nonempty_rate_percent": 69.76744186046511,
+            "output_units": 197
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "combined": {
+      "conversation/same_session": {
+        "summary": {
+          "hard_025": {
+            "tasks": 400,
+            "reference_units": 18749,
+            "substitutions": 2556,
+            "deletions": 10405,
+            "insertions": 851,
+            "errors": 13812,
+            "cer_percent": 73.667928956211,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          },
+          "raw_all_03": {
+            "tasks": 400,
+            "reference_units": 18749,
+            "substitutions": 2823,
+            "deletions": 9595,
+            "insertions": 1031,
+            "errors": 13449,
+            "cer_percent": 71.73182569737052,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          -3.733153585035379,
+          -0.6010481819354586
+        ],
+        "bootstrap": "sessions resampled within Eval1 and Eval2 strata"
+      },
+      "conversation/wrong_speaker": {
+        "summary": {
+          "hard_025": {
+            "tasks": 400,
+            "reference_units": 18749,
+            "substitutions": 3935,
+            "deletions": 13250,
+            "insertions": 3698,
+            "errors": 20883,
+            "cer_percent": 111.38194037015307,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          },
+          "raw_all_03": {
+            "tasks": 400,
+            "reference_units": 18749,
+            "substitutions": 4210,
+            "deletions": 12697,
+            "insertions": 4134,
+            "errors": 21041,
+            "cer_percent": 112.22465198143901,
+            "nonempty_tasks": null,
+            "nonempty_rate_percent": null,
+            "output_units": null
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          -0.8271666236148772,
+          2.8034418570357
+        ],
+        "bootstrap": "sessions resampled within Eval1 and Eval2 strata"
+      },
+      "target_absent/same_session": {
+        "summary": {
+          "hard_025": {
+            "tasks": 97,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 146,
+            "errors": 146,
+            "cer_percent": null,
+            "nonempty_tasks": 28,
+            "nonempty_rate_percent": 28.8659793814433,
+            "output_units": 146
+          },
+          "raw_all_03": {
+            "tasks": 97,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 153,
+            "errors": 153,
+            "cer_percent": null,
+            "nonempty_tasks": 28,
+            "nonempty_rate_percent": 28.8659793814433,
+            "output_units": 153
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          0.0,
+          0.0
+        ],
+        "bootstrap": "sessions resampled within Eval1 and Eval2 strata"
+      },
+      "target_absent/wrong_speaker": {
+        "summary": {
+          "hard_025": {
+            "tasks": 97,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 427,
+            "errors": 427,
+            "cer_percent": null,
+            "nonempty_tasks": 58,
+            "nonempty_rate_percent": 59.79381443298969,
+            "output_units": 427
+          },
+          "raw_all_03": {
+            "tasks": 97,
+            "reference_units": 0,
+            "substitutions": 0,
+            "deletions": 0,
+            "insertions": 428,
+            "errors": 428,
+            "cer_percent": null,
+            "nonempty_tasks": 58,
+            "nonempty_rate_percent": 59.79381443298969,
+            "output_units": 428
+          }
+        },
+        "paired_difference_ci_percent_points": [
+          0.0,
+          0.0
+        ],
+        "bootstrap": "sessions resampled within Eval1 and Eval2 strata"
+      }
+    }
+  },
+  "input_sha256": {
+    "eval1": "3be22e7b8e89691a61bcba2d006967a55960eeaadd0b09179acfacc1e786f19e",
+    "eval2": "63565343302fab80d773dab650daf2203d33c91af95290c1d7183a41bd50853c"
+  },
+  "public_outputs": [
+    "external_core_comparison.csv",
+    "external_core_session_differences.csv"
+  ]
+}

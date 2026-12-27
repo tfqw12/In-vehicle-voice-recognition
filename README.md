@@ -2,6 +2,12 @@
 
 面向单卡消费级 GPU 的车内目标说话人转写基准。当前版本围绕简单方法、失败分析与可复现协议展开，使用 Qwen3-ASR-0.6B、WeSep BSRNN + ECAPA 和 Silero VAD。
 
+## Eval1 与 Eval2 配对复核
+
+在原始双人注册队列中，相似度筛选的混合波形回填相对 hard 0.25 的同人注册 CER 变化为 Eval1 −0.55、Eval2 −3.53、合并 −1.94 个百分点。Eval1 的区间跨零。Eval2 中一对说话人贡献了净减少的 308 个字符错误中的 218 个。短于 1 秒的目标片段仅有 93/794 通过筛选。逐段近场对照评估声学包络相关性，字符变化按整窗统计。
+
+[复核方法和证据索引](docs/MAJOR_REVISION_EVIDENCE.md) 说明会话及说话人对重采样、局部声学对照、放行代价和独立扩展队列。[匿名逐任务编辑计数](results/public/target_speaker_v1/stage7/revision/paired_edits.csv) 可用于复算三条路径的 S/D/I、CER 与缺席输出。原始转写、注册特征和逐样本掩码保留在本地。
+
 ## 评测内容
 
 - 原始远场音频与通用 VAD。
@@ -135,3 +141,19 @@ PYTHON=python bash scripts/run_target_stage4.sh
 ## Stage 7 P0 独立会话与目标存在性
 
 Stage 7 扩大到官方 AISHELL-5 Eval1 的独立会话，固定前 90 秒、1 秒累计独讲注册、0.5 秒最短注册片段和 100 ms 竞争者边界排除。Eval1 结果见 [Stage 7 报告](results/public/target_speaker_v1/stage7/eval1_report.md)，协议与运行说明见 [STAGE7_P0.md](docs/STAGE7_P0.md)。当前简单存在性门控降低了目标缺席和错误注册的非空输出，同时增加了目标存在窗口的删除，默认方法仍保留为标准原音回退。
+
+## 可控混合与回填区域的源归因
+
+从原始 25 个双人注册会话中筛选带 100 ms 保护区的独讲片段。每对目标源和竞争源来自同一评测集内的不同会话，两边的说话人名单互斥。145 对录音按四档相对声级构成 580 个双源样本，另有 290 个单源对照。
+
+双源样本中有 36 个发生回填，涉及 22 对片段和 13 个目标会话，新增区域累计 9.56 秒。26 个样本由竞争源主导。按新增区域分量能量合计，竞争源占 63.6%，逐一移除目标会话后为 47.7% 至 75.9%。局部 SI-SDR 中位数对目标源为 −8.7 dB，对竞争源为 +9.1 dB。两档强竞争条件分别只有 4 个新增样本，均来自 Eval2。自然远场实验和可控重混实验分别报告。
+
+在 580 个双源样本中，hard 0.25 与 fallback 的整段 CER 分别为 54.14% 和 54.50%。在 36 个发生回填的样本中，两者分别为 29.05% 和 32.86%。保持相同回填位置与增益，单独加回目标源时为 26.90%，单独加回竞争源时为 33.81%。
+
+- [实验设计、结果与复现命令](docs/CONTROLLED_SOURCE_EXPERIMENT.md)
+- [全部混合与回填子集的配对比较](results/public/target_speaker_v1/stage7/controlled_source_mixture/controlled_source_paired.csv)
+- [逐一移除目标会话的敏感性分析](results/public/target_speaker_v1/stage7/controlled_source_mixture/controlled_source_omissions.csv)
+- [可控源实验报告](results/public/target_speaker_v1/stage7/controlled_source_mixture/controlled_source_report.json)
+- [可控源汇总指标](results/public/target_speaker_v1/stage7/controlled_source_mixture/controlled_source_summary.csv)
+- [可控源逐任务无文本指标](results/public/target_speaker_v1/stage7/controlled_source_mixture/controlled_source_task_metrics.csv)
+- [可控源图示](results/public/target_speaker_v1/stage7/controlled_source_mixture/controlled_source_figure.png)

@@ -1,0 +1,49 @@
+{
+  "scope": "Dev conversations only. Decode both versions of each changed waveform in the same batch order. Share archived outputs for unchanged signals.",
+  "batches": [
+    4,
+    4,
+    1
+  ],
+  "changed_normalized_transcripts_vs_archive": {
+    "raw_all_03": 1,
+    "segment_ensemble": 0
+  },
+  "token_cap_hits": {
+    "raw_all_03": 0,
+    "segment_ensemble": 0
+  },
+  "conversations": {
+    "raw_all_03": {
+      "substitutions": 1564,
+      "deletions": 1714,
+      "insertions": 894,
+      "reference_units": 8336,
+      "cer": 0.5004798464491362,
+      "conversations": 192
+    },
+    "segment_ensemble": {
+      "substitutions": 1567,
+      "deletions": 1716,
+      "insertions": 882,
+      "reference_units": 8336,
+      "cer": 0.49964011516314777,
+      "conversations": 192
+    }
+  },
+  "paired": {
+    "clusters": 12,
+    "difference": -0.0008397312859884837,
+    "ci95": [
+      -0.0026685230305139806,
+      0.00024534082521669796
+    ],
+    "replicates": 20000,
+    "unit": "session",
+    "direction": "matched replay segment ensemble minus matched replay standard fallback"
+  },
+  "asr_signature": "0f6e7600770e7280b828ffc6c5c123f9ecabc49581e8c1dcf7800d94d415731b",
+  "script_sha256": "5e5adfe5f1e56ab3e13974c11b5fadd58311f549673edc10d7ece0a4b8de0b1c",
+  "peak_allocated_mib": 1976.5830078125,
+  "peak_reserved_mib": 2288.0
+}

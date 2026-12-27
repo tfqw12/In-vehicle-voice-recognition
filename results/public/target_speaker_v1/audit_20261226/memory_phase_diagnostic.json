@@ -1,0 +1,2652 @@
+{
+  "date": "2026-12-26",
+  "status": "complete",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "torch_version": "2.8.0+cu126",
+  "cuda_version": "12.6",
+  "selected_workload_cases": [
+    "minimum",
+    "median",
+    "maximum"
+  ],
+  "selection": "Min, upper-median and max historical hard_025 allocated peak among the 12 fixed workload files. Phase maxima retain each phase-specific counter across the entire request.",
+  "seed": 42,
+  "repeats": 2,
+  "expected_requests": 24,
+  "model_residency": {
+    "after_extractor_allocated_bytes": 111110144,
+    "both_models_allocated_bytes": 1679863808
+  },
+  "records": [
+    {
+      "workload_case": "median",
+      "method": "cosine_original",
+      "repeat": 1,
+      "audio_seconds": 24.936,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "extracted_features": 1688383488,
+        "extraction": 3775003136,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3775003136,
+      "peak_reserved_bytes": 5301600256,
+      "asr_skipped": true,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1868562432,
+          "peak_allocated_bytes": 3775003136,
+          "peak_reserved_bytes": 5301600256,
+          "seconds": 1.077511127000001
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1868562432,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1868562432,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 1868562432,
+          "seconds": 0.4254330830000015
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1868562432,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1868562432,
+          "peak_allocated_bytes": 1688383488,
+          "peak_reserved_bytes": 1868562432,
+          "seconds": 0.12099128499999878
+        }
+      ]
+    },
+    {
+      "workload_case": "minimum",
+      "method": "vad15_all_30",
+      "repeat": 1,
+      "audio_seconds": 20.407,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809558016,
+        "extracted_features": 1698025472,
+        "extraction": 3399793664,
+        "fallback_embedding": 2016695296,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3399793664,
+      "peak_reserved_bytes": 4647288832,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 3399793664,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.8598106090000002
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.44584082099999733
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.292880070999999
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 2016695296,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.10094744599999927
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.011870325000000292
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.0063565250000010565
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.006761167000000512
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007400299000000388
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.006536247999999745
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.008926215000002458
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1904214016,
+          "peak_allocated_bytes": 1809558016,
+          "peak_reserved_bytes": 1904214016,
+          "seconds": 1.7395171179999984
+        }
+      ]
+    },
+    {
+      "workload_case": "median",
+      "method": "raw_all_03",
+      "repeat": 1,
+      "audio_seconds": 24.936,
+      "peak_phases": [
+        "fallback_embedding"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1845761024,
+        "extracted_features": 1688383488,
+        "extraction": 3775003136,
+        "fallback_embedding": 7152684032,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 7152684032,
+      "peak_reserved_bytes": 7176454144,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 3775003136,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.972230162999999
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.3388107869999999
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1688383488,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.13163681599999677
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 2013037056,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.10255612400000302
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 2015075328,
+          "peak_reserved_bytes": 2034237440,
+          "seconds": 0.09380329599999726
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 1699292160,
+          "peak_reserved_bytes": 1711276032,
+          "seconds": 0.009816453999995645
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 7152673792,
+          "peak_reserved_bytes": 7176454144,
+          "seconds": 0.24368940600000144
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 3076800512,
+          "peak_reserved_bytes": 3099590656,
+          "seconds": 0.10094214400000112
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 3076805632,
+          "peak_reserved_bytes": 3099590656,
+          "seconds": 0.1007641719999981
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 1690216960,
+          "peak_reserved_bytes": 1711276032,
+          "seconds": 0.006396285999997531
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 7152684032,
+          "peak_reserved_bytes": 7176454144,
+          "seconds": 0.2122559800000019
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1780482048,
+          "peak_allocated_bytes": 1845761024,
+          "peak_reserved_bytes": 2030043136,
+          "seconds": 0.5729440889999964
+        }
+      ]
+    },
+    {
+      "workload_case": "median",
+      "method": "vad15_all_30",
+      "repeat": 1,
+      "audio_seconds": 24.936,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809558016,
+        "extracted_features": 1688383488,
+        "extraction": 3775003136,
+        "fallback_embedding": 2016788992,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3775003136,
+      "peak_reserved_bytes": 5307891712,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 3775003136,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.9100729009999995
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.3540747179999997
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1688383488,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.15332687100000442
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 2016788992,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.11474720400000393
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.01364753299999677
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007778328999997086
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.0065215039999984015
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.010859478000000422
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007547471999998834
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.005868845000001954
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.0074757100000013565
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1904214016,
+          "peak_allocated_bytes": 1809558016,
+          "peak_reserved_bytes": 1904214016,
+          "seconds": 0.8672477699999988
+        }
+      ]
+    },
+    {
+      "workload_case": "maximum",
+      "method": "hard_025",
+      "repeat": 0,
+      "audio_seconds": 39.162,
+      "peak_phases": [
+        "raw_features"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1908609536,
+        "extracted_features": 1698025472,
+        "extraction": 4953828352,
+        "raw_features": 7152754688
+      },
+      "peak_allocated_bytes": 7152754688,
+      "peak_reserved_bytes": 7327449088,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1952448512,
+          "peak_allocated_bytes": 4953828352,
+          "peak_reserved_bytes": 7327449088,
+          "seconds": 1.6327425420000026
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1952448512,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 7152754688,
+          "peak_reserved_bytes": 7178551296,
+          "seconds": 0.9796537639999983
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.5836533750000044
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1797259264,
+          "peak_allocated_bytes": 1908609536,
+          "peak_reserved_bytes": 2011168768,
+          "seconds": 3.7131433750000014
+        }
+      ]
+    },
+    {
+      "workload_case": "median",
+      "method": "vad15_all_30",
+      "repeat": 0,
+      "audio_seconds": 24.936,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1688383488,
+        "extraction": 3775003136,
+        "fallback_embedding": 1702357504,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3775003136,
+      "peak_reserved_bytes": 5333057536,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 3775003136,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.8710319510000062
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.373216081999999
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1688383488,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.13579375799999838
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.007865959999996619
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.00810432699999808
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.006327117000004989
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.007117269999994846
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.007013142000005246
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.0067826780000004305
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.007262709000002587
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1702357504,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.007492081999998845
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5333057536,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 5333057536,
+          "seconds": 0.8089033910000012
+        }
+      ]
+    },
+    {
+      "workload_case": "median",
+      "method": "hard_025",
+      "repeat": 1,
+      "audio_seconds": 24.936,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "extracted_features": 1688383488,
+        "extraction": 3775003136,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3775003136,
+      "peak_reserved_bytes": 5307891712,
+      "asr_skipped": true,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 3775003136,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 1.0410447380000036
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.3358750159999957
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1688383488,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.12629055600000072
+        }
+      ]
+    },
+    {
+      "workload_case": "maximum",
+      "method": "vad15_all_30",
+      "repeat": 1,
+      "audio_seconds": 39.162,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1861482496,
+        "extracted_features": 1698025472,
+        "extraction": 4953828352,
+        "fallback_embedding": 2016763392,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 4953828352,
+      "peak_reserved_bytes": 7337934848,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 4953828352,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 1.3133329210000042
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.678782585999997
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.5636936260000027
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 2016763392,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.1217299710000006
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.010035280000003866
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.00707873300000017
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.0071496459999949025
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.005367252999995742
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.006262720000002275
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.006028015999994807
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.006459808999998984
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007135583000000167
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.006339207000003455
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.006592070000003503
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.005405261999996469
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.004965597000001765
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1784676352,
+          "peak_allocated_bytes": 1861482496,
+          "peak_reserved_bytes": 2145386496,
+          "seconds": 4.105505782999998
+        }
+      ]
+    },
+    {
+      "workload_case": "median",
+      "method": "raw_all_03",
+      "repeat": 0,
+      "audio_seconds": 24.936,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1688383488,
+        "extraction": 3775003136,
+        "fallback_embedding": 1699292160,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3775003136,
+      "peak_reserved_bytes": 5333057536,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 3775003136,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.9563662020000052
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.3547840459999989
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1688383488,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.1241392459999986
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1694845440,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.008460577999997554
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1699292160,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.0056840920000027495
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1699292160,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.00513550699999854
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1692213760,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.005781224999999779
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1690126336,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.005120963999999617
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1690216960,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.005454772999996749
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1690216960,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.004739358999998444
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1692395008,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.00531813599999964
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5333057536,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 5333057536,
+          "seconds": 0.39959239699999927
+        }
+      ]
+    },
+    {
+      "workload_case": "maximum",
+      "method": "raw_all_03",
+      "repeat": 0,
+      "audio_seconds": 39.162,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1802670592,
+        "extracted_features": 1698025472,
+        "extraction": 4953828352,
+        "fallback_embedding": 2016797184,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 4953828352,
+      "peak_reserved_bytes": 7337934848,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 4953828352,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 1.3845085760000018
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.6861816620000027
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.6263104870000049
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1695843840,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.0076610169999966615
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1695843840,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.007237378999995769
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 2013307392,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.12731006299999592
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1695435264,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007588906999998812
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007826442000002487
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007231560000001025
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 2014369280,
+          "peak_reserved_bytes": 2034237440,
+          "seconds": 0.08813651399999856
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 1698129408,
+          "peak_reserved_bytes": 1711276032,
+          "seconds": 0.008862179999994169
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1709178880,
+          "peak_allocated_bytes": 2014062080,
+          "peak_reserved_bytes": 2034237440,
+          "seconds": 0.08570551500000079
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 2016797184,
+          "peak_reserved_bytes": 2036334592,
+          "seconds": 0.10165437699999558
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702390272,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007389258999999981
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1702390272,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.007243211000002248
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 2015325184,
+          "peak_reserved_bytes": 2036334592,
+          "seconds": 0.09409487300000308
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1699836928,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.009566992000003438
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1713373184,
+          "peak_allocated_bytes": 1699836928,
+          "peak_reserved_bytes": 1713373184,
+          "seconds": 0.009662167000001887
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1713373184,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1711276032,
+          "peak_allocated_bytes": 2014413312,
+          "peak_reserved_bytes": 2034237440,
+          "seconds": 0.07774302299999647
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1711276032,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 1891631104,
+          "peak_allocated_bytes": 1802670592,
+          "peak_reserved_bytes": 1891631104,
+          "seconds": 3.565471633999998
+        }
+      ]
+    },
+    {
+      "workload_case": "minimum",
+      "method": "vad15_all_30",
+      "repeat": 0,
+      "audio_seconds": 20.407,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1698025472,
+        "extraction": 3399793664,
+        "fallback_embedding": 1701993472,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3399793664,
+      "peak_reserved_bytes": 4674551808,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 3399793664,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.7510347430000053
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.35856942000000913
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.26536402399999304
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.007473345999997605
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.006198891000011031
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.005622360000003823
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.008126458999996089
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.007590812999993091
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.005643512000006012
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701993472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.005516339999999786
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4674551808,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 4674551808,
+          "seconds": 1.7514137470000009
+        }
+      ]
+    },
+    {
+      "workload_case": "minimum",
+      "method": "cosine_original",
+      "repeat": 0,
+      "audio_seconds": 20.407,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1698025472,
+        "extraction": 3399793664,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3399793664,
+      "peak_reserved_bytes": 4674551808,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 3399793664,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.6974235809999954
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.39097556100000475
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.27500406000000055
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4674551808,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 4674551808,
+          "seconds": 1.090827877999999
+        }
+      ]
+    },
+    {
+      "workload_case": "maximum",
+      "method": "cosine_original",
+      "repeat": 1,
+      "audio_seconds": 39.162,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1800825856,
+        "extracted_features": 1698025472,
+        "extraction": 4953828352,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 4953828352,
+      "peak_reserved_bytes": 7354712064,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 4953828352,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 1.477261334000005
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.724027061000001
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.6707433579999957
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7354712064,
+          "peak_allocated_bytes": 1800825856,
+          "peak_reserved_bytes": 7354712064,
+          "seconds": 3.793811820000002
+        }
+      ]
+    },
+    {
+      "workload_case": "minimum",
+      "method": "cosine_original",
+      "repeat": 1,
+      "audio_seconds": 20.407,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1698025472,
+        "extraction": 3399793664,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3399793664,
+      "peak_reserved_bytes": 4674551808,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 3399793664,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.9237896730000017
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.4321063330000072
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.3784688009999968
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4674551808,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 4674551808,
+          "seconds": 1.1721811320000057
+        }
+      ]
+    },
+    {
+      "workload_case": "median",
+      "method": "hard_025",
+      "repeat": 0,
+      "audio_seconds": 24.936,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "extracted_features": 1688383488,
+        "extraction": 3775003136,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3775003136,
+      "peak_reserved_bytes": 5307891712,
+      "asr_skipped": true,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 3775003136,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.9850312899999949
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.4271490029999967
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1688383488,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.21126310500000045
+        }
+      ]
+    },
+    {
+      "workload_case": "maximum",
+      "method": "vad15_all_30",
+      "repeat": 0,
+      "audio_seconds": 39.162,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809502720,
+        "extracted_features": 1698025472,
+        "extraction": 4953828352,
+        "fallback_embedding": 1702258176,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 4953828352,
+      "peak_reserved_bytes": 7361003520,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 4953828352,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 2.274002958000011
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.8223234579999996
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.6210718239999977
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.01066014599999221
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.01294288500000107
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.00665223599999365
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.00630696300000011
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.008877940000004969
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.00581776200000661
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.00526441499999919
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.0063283930000039845
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.009047503999994433
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.00955697400000588
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.006301487000001771
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.009054112000001169
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702258176,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.0075173790000064855
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7361003520,
+          "peak_allocated_bytes": 1809502720,
+          "peak_reserved_bytes": 7361003520,
+          "seconds": 4.374683169999997
+        }
+      ]
+    },
+    {
+      "workload_case": "minimum",
+      "method": "raw_all_03",
+      "repeat": 1,
+      "audio_seconds": 20.407,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1698025472,
+        "extraction": 3399793664,
+        "fallback_embedding": 1701464064,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3399793664,
+      "peak_reserved_bytes": 4674551808,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 3399793664,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.9132130400000023
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.3480760759999981
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.2516312589999927
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.006835075999987339
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698974720,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.0060206920000069886
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698974720,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.005430422999992857
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.005518180999999345
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.00503010999999276
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1697816064,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.007016157999998995
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1697948160,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.005745074000003569
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1697948160,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.0055337029999975584
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701464064,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.006078403999993043
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4674551808,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 4674551808,
+          "seconds": 0.9852878069999917
+        }
+      ]
+    },
+    {
+      "workload_case": "maximum",
+      "method": "raw_all_03",
+      "repeat": 1,
+      "audio_seconds": 39.162,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1800825856,
+        "extracted_features": 1698025472,
+        "extraction": 4953828352,
+        "fallback_embedding": 1702390272,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 4953828352,
+      "peak_reserved_bytes": 7354712064,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 4953828352,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 1.6073358570000096
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.8517405059999987
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.7592186580000089
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1695843840,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.008273357999996733
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1695843840,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.007260779999995748
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1695435264,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.007622943999990639
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1695435264,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.00660089699999844
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.006879847000007544
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.0070704480000074454
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698129408,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.00965140800001052
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698129408,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.008099008999991497
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1697625600,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.008051921000003404
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702390272,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.0072925270000041564
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702390272,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.007363799999993148
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1702390272,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.00813525499999912
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1699836928,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.008003627000007896
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1699836928,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.008786985000000413
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1699836928,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.007278358000007756
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698191872,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.007210243999992372
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7354712064,
+          "peak_allocated_bytes": 1800825856,
+          "peak_reserved_bytes": 7354712064,
+          "seconds": 3.932484865999996
+        }
+      ]
+    },
+    {
+      "workload_case": "minimum",
+      "method": "raw_all_03",
+      "repeat": 0,
+      "audio_seconds": 20.407,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1698025472,
+        "extraction": 3399793664,
+        "fallback_embedding": 1701464064,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3399793664,
+      "peak_reserved_bytes": 4674551808,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 3399793664,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.8580125710000033
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.4015749649999947
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.25505826699999545
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.00825203500001237
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698974720,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.00740422900000226
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698974720,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.006636746999987508
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.00680621099999712
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1695707648,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.006162095999997064
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1697816064,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.0060002139999966175
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1697948160,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.006041003999996519
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1697948160,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.006424704000011161
+        },
+        {
+          "phase": "fallback_embedding",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1701464064,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.006089280999987068
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4674551808,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 4674551808,
+          "seconds": 1.0067174849999958
+        }
+      ]
+    },
+    {
+      "workload_case": "median",
+      "method": "cosine_original",
+      "repeat": 0,
+      "audio_seconds": 24.936,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "extracted_features": 1688383488,
+        "extraction": 3775003136,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3775003136,
+      "peak_reserved_bytes": 5307891712,
+      "asr_skipped": true,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 3775003136,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 1.1625150039999994
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.4445230100000117
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 5307891712,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 5307891712,
+          "peak_allocated_bytes": 1688383488,
+          "peak_reserved_bytes": 5307891712,
+          "seconds": 0.16519420599999535
+        }
+      ]
+    },
+    {
+      "workload_case": "maximum",
+      "method": "hard_025",
+      "repeat": 1,
+      "audio_seconds": 39.162,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1800825856,
+        "extracted_features": 1698025472,
+        "extraction": 4953828352,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 4953828352,
+      "peak_reserved_bytes": 7354712064,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 4953828352,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 2.0023718350000053
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.8415557679999921
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.652305025000004
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7354712064,
+          "peak_allocated_bytes": 1800825856,
+          "peak_reserved_bytes": 7354712064,
+          "seconds": 4.011227954999995
+        }
+      ]
+    },
+    {
+      "workload_case": "minimum",
+      "method": "hard_025",
+      "repeat": 0,
+      "audio_seconds": 20.407,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1698025472,
+        "extraction": 3399793664,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3399793664,
+      "peak_reserved_bytes": 4674551808,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 3399793664,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.8971399720000051
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.3960121980000082
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.32032178000000044
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4674551808,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 4674551808,
+          "seconds": 1.1291401759999928
+        }
+      ]
+    },
+    {
+      "workload_case": "minimum",
+      "method": "hard_025",
+      "repeat": 1,
+      "audio_seconds": 20.407,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1809500672,
+        "extracted_features": 1698025472,
+        "extraction": 3399793664,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 3399793664,
+      "peak_reserved_bytes": 4674551808,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 3399793664,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.9861682949999988
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.4895342899999946
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4647288832,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 4647288832,
+          "seconds": 0.41799933299999736
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 4647288832,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 4674551808,
+          "peak_allocated_bytes": 1809500672,
+          "peak_reserved_bytes": 4674551808,
+          "seconds": 1.2822201330000098
+        }
+      ]
+    },
+    {
+      "workload_case": "maximum",
+      "method": "cosine_original",
+      "repeat": 0,
+      "audio_seconds": 39.162,
+      "peak_phases": [
+        "extraction"
+      ],
+      "phase_peak_allocated_bytes": {
+        "asr": 1800825856,
+        "extracted_features": 1698025472,
+        "extraction": 4953828352,
+        "raw_features": 1698025472
+      },
+      "peak_allocated_bytes": 4953828352,
+      "peak_reserved_bytes": 7354712064,
+      "asr_skipped": false,
+      "phases": [
+        {
+          "phase": "extraction",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 1709178880,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 4953828352,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 1.772949588000003
+        },
+        {
+          "phase": "raw_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.8624415590000041
+        },
+        {
+          "phase": "extracted_features",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7337934848,
+          "peak_allocated_bytes": 1698025472,
+          "peak_reserved_bytes": 7337934848,
+          "seconds": 0.6664745909999965
+        },
+        {
+          "phase": "asr",
+          "start_allocated_bytes": 1688383488,
+          "start_reserved_bytes": 7337934848,
+          "end_allocated_bytes": 1688383488,
+          "end_reserved_bytes": 7354712064,
+          "peak_allocated_bytes": 1800825856,
+          "peak_reserved_bytes": 7354712064,
+          "seconds": 4.002509072000009
+        }
+      ]
+    }
+  ],
+  "script_sha256": "d9cfd4bbb26557c05e81edb74a1f70cf204d874f7bab520668acd6b9f8c5c626",
+  "scope": "Post-hoc phase diagnostic on internal Dev audio. Frozen routing and ASR settings. Every request reports the maximum over all phase-specific peak counters, retaining extraction peaks across later phase resets. Synchronization and phase counter resets change timing overhead. Historical latency table remains unchanged. This diagnostic leaves Eval1 and Eval2 untouched."
+}

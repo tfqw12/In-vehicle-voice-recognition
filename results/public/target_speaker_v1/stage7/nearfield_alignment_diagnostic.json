@@ -1,0 +1,25 @@
+{
+  "analysis": "Post-90 s target-only log-RMS envelope lag check between DX01C01 and mapped DA near-field channels.",
+  "participants_with_eligible_enrollment": 61,
+  "participants_without_usable_alignment_samples": 0,
+  "lag_grid_ms": [
+    -400,
+    400,
+    10
+  ],
+  "summary": {
+    "median_lag_ms": 0.0,
+    "lag_iqr_ms": [
+      -10.0,
+      10.0
+    ],
+    "absolute_lag_at_most_40ms_percent": 90.1639344262295,
+    "median_peak_envelope_correlation": 0.24923664090066333,
+    "participants_correlation_at_least_0_5": 22
+  },
+  "interpretation": "Envelope timing diagnostic only. Different microphone transfer functions, crosstalk and room acoustics remain. No waveform SI-SDR or character attribution is inferred.",
+  "data_hashes": {
+    "Eval1": "b714053b5c6bcaf372f70f02ef7dab323554c304dd2c105d4585dc1983e4da16",
+    "Eval2": "7ec80a208ada8b3cc47450d6986be1aa3b0b4601c24365a79ab638072ec20ac5"
+  }
+}

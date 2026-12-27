@@ -1,0 +1,76 @@
+{
+  "analysis": "post-hoc cross-set calibration transfer diagnostic for frozen cosine scores",
+  "fit_split": "Eval1",
+  "evaluation_split": "Eval2",
+  "fit_unit": "clean annotated speech chunks; same and different classes only",
+  "class_definition": "same-speaker versus different-speaker clean chunk labels from the external transfer audit",
+  "ambiguous_and_overlap_excluded": true,
+  "route_or_threshold_changed": false,
+  "threshold_0_30_changed": false,
+  "calibration_methods": [
+    "linear rescaling of cosine to [0,1]",
+    "Platt logistic map fit on Eval1",
+    "isotonic map fit on Eval1"
+  ],
+  "platt_parameters": {
+    "slope": 5.7787165881594635,
+    "intercept": -1.0530855586227938
+  },
+  "uncertainty": "20,000 Eval2 session-cluster bootstrap replicates; percentile 95% intervals",
+  "seed": 20261229,
+  "results": [
+    {
+      "method": "linear_rescale",
+      "fit_sessions": 14,
+      "eval_sessions": 11,
+      "fit_rows": 2122,
+      "eval_rows": 2244,
+      "positive_rate_eval2": 0.5,
+      "brier": 0.22216086014744574,
+      "nll": 0.634219197024337,
+      "ece_10_equal_width": 0.21693256254633303,
+      "brier_ci95_low": 0.21356234900741583,
+      "brier_ci95_high": 0.23096852815920269,
+      "nll_ci95_low": 0.6159104563618832,
+      "nll_ci95_high": 0.6527869798319653,
+      "ece_10_equal_width_ci95_low": 0.1749440755747828,
+      "ece_10_equal_width_ci95_high": 0.25443574082770637
+    },
+    {
+      "method": "platt_eval1_to_eval2",
+      "fit_sessions": 14,
+      "eval_sessions": 11,
+      "fit_rows": 2122,
+      "eval_rows": 2244,
+      "positive_rate_eval2": 0.5,
+      "brier": 0.17869064308488727,
+      "nll": 0.5396286412347155,
+      "ece_10_equal_width": 0.09574549586804798,
+      "brier_ci95_low": 0.1598466997842725,
+      "brier_ci95_high": 0.19926668609964987,
+      "nll_ci95_low": 0.4972452222998364,
+      "nll_ci95_high": 0.5852387736501349,
+      "ece_10_equal_width_ci95_low": 0.06687057058778376,
+      "ece_10_equal_width_ci95_high": 0.13508036568446088
+    },
+    {
+      "method": "isotonic_eval1_to_eval2",
+      "fit_sessions": 14,
+      "eval_sessions": 11,
+      "fit_rows": 2122,
+      "eval_rows": 2244,
+      "positive_rate_eval2": 0.5,
+      "brier": 0.17634058511423817,
+      "nll": 0.5265564292502877,
+      "ece_10_equal_width": 0.08913641708075085,
+      "brier_ci95_low": 0.15661411457553945,
+      "brier_ci95_high": 0.198071274552582,
+      "nll_ci95_low": 0.478450966946977,
+      "nll_ci95_high": 0.578225845422562,
+      "ece_10_equal_width_ci95_low": 0.0639238104770439,
+      "ece_10_equal_width_ci95_high": 0.12773853445078773
+    }
+  ],
+  "input_sha256": "ef3b872d4be4e0adbc0bb0e6bdba4932f80790d7c239927a5010124197164422",
+  "public_output_has_no_session_or_speaker_ids": true
+}

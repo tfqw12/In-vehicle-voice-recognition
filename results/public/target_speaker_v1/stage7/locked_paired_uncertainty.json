@@ -1,0 +1,101 @@
+{
+  "analysis": "paired session bootstrap on existing locked Stage-7 outputs",
+  "frozen_outputs_modified": false,
+  "resampling": "sample retained sessions with replacement within Eval1 and Eval2 separately; preserve paired method outputs within each session",
+  "replicates": 50000,
+  "seed": 20261226,
+  "confidence_interval": "percentile 95 percent interval",
+  "comparisons": {
+    "target_present_same_session": {
+      "tasks": 400,
+      "reference_characters": 18749,
+      "raw_cer_percent": 71.73182569737052,
+      "activity_gate_cer_percent": 73.03322843885007,
+      "gate_minus_raw_percentage_points": 1.3014027414795493,
+      "session_bootstrap_95_percent_interval": [
+        0.5567614556735883,
+        2.163811872043768
+      ],
+      "sessions_by_set": {
+        "eval1": 14,
+        "eval2": 11
+      }
+    },
+    "target_absent_same_session": {
+      "controls": 97,
+      "raw_nonempty": 28,
+      "activity_gate_nonempty": 17,
+      "raw_output_units": 153,
+      "activity_gate_output_units": 127,
+      "raw_only_nonempty": 11,
+      "activity_gate_only_nonempty": 0,
+      "raw_nonempty_percent": 28.8659793814433,
+      "activity_gate_nonempty_percent": 17.52577319587629,
+      "gate_minus_raw_percentage_points": -11.340206185567009,
+      "session_bootstrap_95_percent_interval": [
+        -17.346938775510203,
+        -5.376344086021505
+      ],
+      "sessions_by_set": {
+        "eval1": 14,
+        "eval2": 11
+      },
+      "by_set": {
+        "eval1": {
+          "controls": 54,
+          "raw_nonempty": 20,
+          "activity_gate_nonempty": 11,
+          "raw_output_units": 130,
+          "activity_gate_output_units": 108
+        },
+        "eval2": {
+          "controls": 43,
+          "raw_nonempty": 8,
+          "activity_gate_nonempty": 6,
+          "raw_output_units": 23,
+          "activity_gate_output_units": 19
+        }
+      }
+    },
+    "target_absent_wrong_speaker": {
+      "controls": 97,
+      "raw_nonempty": 58,
+      "activity_gate_nonempty": 41,
+      "raw_output_units": 428,
+      "activity_gate_output_units": 313,
+      "raw_only_nonempty": 17,
+      "activity_gate_only_nonempty": 0,
+      "raw_nonempty_percent": 59.79381443298969,
+      "activity_gate_nonempty_percent": 42.2680412371134,
+      "gate_minus_raw_percentage_points": -17.52577319587629,
+      "session_bootstrap_95_percent_interval": [
+        -26.262626262626267,
+        -9.67741935483871
+      ],
+      "sessions_by_set": {
+        "eval1": 14,
+        "eval2": 11
+      },
+      "by_set": {
+        "eval1": {
+          "controls": 54,
+          "raw_nonempty": 28,
+          "activity_gate_nonempty": 17,
+          "raw_output_units": 231,
+          "activity_gate_output_units": 154
+        },
+        "eval2": {
+          "controls": 43,
+          "raw_nonempty": 30,
+          "activity_gate_nonempty": 24,
+          "raw_output_units": 197,
+          "activity_gate_output_units": 159
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "eval1": "3be22e7b8e89691a61bcba2d006967a55960eeaadd0b09179acfacc1e786f19e",
+    "eval2": "63565343302fab80d773dab650daf2203d33c91af95290c1d7183a41bd50853c"
+  }
+}

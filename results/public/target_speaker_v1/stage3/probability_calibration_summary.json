@@ -1,0 +1,185 @@
+{
+  "analysis": "post-hoc frame-level calibration of frozen Stage-3 probabilities",
+  "scope": "AISHELL-5 development calibration and previously inspected internal evaluation partitions only",
+  "locked_eval1_eval2_read": false,
+  "router_probabilities_modified": false,
+  "policy_thresholds_modified": false,
+  "calibration_partition_frames": 2513,
+  "internal_evaluation_frames": 9615,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "calibrators": {
+    "platt": "one-feature logistic regression on clipped probability logits, C=100",
+    "isotonic": "isotonic regression with out-of-bounds clipping"
+  },
+  "metrics": [
+    "brier",
+    "nll",
+    "ece_10_equal_width",
+    "auroc"
+  ],
+  "per_seed": [
+    {
+      "seed": 42,
+      "method": "raw",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14417530071242138,
+      "nll": 0.4521881108775242,
+      "ece_10_equal_width": 0.08359051611993312,
+      "auroc": 0.8747711770757916,
+      "average_precision": 0.8616345872648299
+    },
+    {
+      "seed": 42,
+      "method": "platt",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14581370809771593,
+      "nll": 0.459223939696804,
+      "ece_10_equal_width": 0.11141168144983091,
+      "auroc": 0.8747711770757916,
+      "average_precision": 0.8616345872648299
+    },
+    {
+      "seed": 42,
+      "method": "isotonic",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14140575378026024,
+      "nll": 0.4519838149973611,
+      "ece_10_equal_width": 0.08059668072840183,
+      "auroc": 0.873387256209499,
+      "average_precision": 0.8430502831808919
+    },
+    {
+      "seed": 43,
+      "method": "raw",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14348368337731215,
+      "nll": 0.4478746733159995,
+      "ece_10_equal_width": 0.0795745590850987,
+      "auroc": 0.8765743918266159,
+      "average_precision": 0.8625848004380068
+    },
+    {
+      "seed": 43,
+      "method": "platt",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14505170977027082,
+      "nll": 0.4566204335012385,
+      "ece_10_equal_width": 0.11067968052013091,
+      "auroc": 0.8765743918266159,
+      "average_precision": 0.8625848004380068
+    },
+    {
+      "seed": 43,
+      "method": "isotonic",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14227181918036988,
+      "nll": 0.4523206274998444,
+      "ece_10_equal_width": 0.08002648642934655,
+      "auroc": 0.8746120982402028,
+      "average_precision": 0.8425619864407861
+    },
+    {
+      "seed": 44,
+      "method": "raw",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14298198661680436,
+      "nll": 0.4497599954525618,
+      "ece_10_equal_width": 0.08258187665910498,
+      "auroc": 0.8766127662054419,
+      "average_precision": 0.8637158930116245
+    },
+    {
+      "seed": 44,
+      "method": "platt",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14496703140649234,
+      "nll": 0.45780445228379213,
+      "ece_10_equal_width": 0.1131822886711459,
+      "auroc": 0.8766127662054419,
+      "average_precision": 0.8637158930116245
+    },
+    {
+      "seed": 44,
+      "method": "isotonic",
+      "calibration_frames": 2513,
+      "evaluation_frames": 9615,
+      "n": 9615,
+      "positive_rate": 0.40665626625065004,
+      "brier": 0.14012586779606417,
+      "nll": 0.4532141586783597,
+      "ece_10_equal_width": 0.08040368160064845,
+      "auroc": 0.8755914518381371,
+      "average_precision": 0.8459995360107226
+    }
+  ],
+  "summary_mean_and_sample_sd_across_seeds": [
+    {
+      "method": "raw",
+      "seeds": 3,
+      "brier_mean": 0.14354699023551265,
+      "brier_sample_sd": 0.000599170636314043,
+      "nll_mean": 0.44994092654869516,
+      "nll_sample_sd": 0.0021624032800229556,
+      "ece_10_equal_width_mean": 0.08191565062137894,
+      "ece_10_equal_width_sample_sd": 0.00208922726777561,
+      "auroc_mean": 0.8759861117026165,
+      "auroc_sample_sd": 0.0010523391843085595
+    },
+    {
+      "method": "platt",
+      "seeds": 3,
+      "brier_mean": 0.14527748309149302,
+      "brier_sample_sd": 0.0004663105717192295,
+      "nll_mean": 0.45788294182727823,
+      "nll_sample_sd": 0.0013035265950161723,
+      "ece_10_equal_width_mean": 0.1117578835470359,
+      "ece_10_equal_width_sample_sd": 0.0012867221178108,
+      "auroc_mean": 0.8759861117026165,
+      "auroc_sample_sd": 0.0010523391843085595
+    },
+    {
+      "method": "isotonic",
+      "seeds": 3,
+      "brier_mean": 0.14126781358556476,
+      "brier_sample_sd": 0.0010796052329140327,
+      "nll_mean": 0.452506200391855,
+      "nll_sample_sd": 0.0006358178725312532,
+      "ece_10_equal_width_mean": 0.08034228291946562,
+      "ece_10_equal_width_sample_sd": 0.00029001333280907743,
+      "auroc_mean": 0.874530268762613,
+      "auroc_sample_sd": 0.0011043738677996974
+    }
+  ],
+  "input_sha256": {
+    "frozen_probabilities_npz": "dcfabb2d407368a669ad53aa787efa72dfa39d4e95dd7fc027a1b21ad272f920",
+    "stage3_training_metadata": "ca5f3ca7c677bdde7a16a174d81c287dba41ac26b872a97f5eb8733b16fe1ac9"
+  }
+}

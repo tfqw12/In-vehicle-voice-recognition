@@ -1,0 +1,149 @@
+{
+  "protocol": "first 90 seconds, solo labelled segments at least 0.5 seconds, 100 ms competing-speaker margin, minimum 1.0 second cumulative eligible enrollment",
+  "summaries": {
+    "eval1": {
+      "official_sessions": 18,
+      "evaluated_sessions": 14,
+      "excluded_sessions": 4,
+      "session_coverage_percent": 77.77777777777777,
+      "participants": 36,
+      "participants_with_eligible_1s": 32,
+      "participant_coverage_percent": 88.88888888888889,
+      "excluded_session_enrollment_detail": [
+        {
+          "session": "008",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.58
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "012",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.0
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "013",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.0
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "015",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.79
+          ],
+          "participants_with_eligible_1s": 1
+        }
+      ],
+      "excluded_session_ids_are_anonymized_in_public_csv": true
+    },
+    "eval2": {
+      "official_sessions": 18,
+      "evaluated_sessions": 11,
+      "excluded_sessions": 7,
+      "session_coverage_percent": 61.111111111111114,
+      "participants": 36,
+      "participants_with_eligible_1s": 29,
+      "participant_coverage_percent": 80.55555555555556,
+      "excluded_session_enrollment_detail": [
+        {
+          "session": "002",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.0
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "007",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.0
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "008",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.67
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "009",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.0
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "010",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.0
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "013",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.97
+          ],
+          "participants_with_eligible_1s": 1
+        },
+        {
+          "session": "016",
+          "failed_participants": 1,
+          "failed_solo_seconds": [
+            0.0
+          ],
+          "participants_with_eligible_1s": 1
+        }
+      ],
+      "excluded_session_ids_are_anonymized_in_public_csv": true
+    },
+    "combined": {
+      "official_sessions": 36,
+      "evaluated_sessions": 25,
+      "excluded_sessions": 11,
+      "session_coverage_percent": 69.44444444444444,
+      "participants": 72,
+      "participants_with_eligible_1s": 61,
+      "participant_coverage_percent": 84.72222222222223,
+      "intention_to_evaluate_outcome": "registration eligibility and session coverage only; transcription metrics are undefined when a required enrollment is unavailable"
+    }
+  },
+  "identity_overlap": {
+    "Eval1_vs_Dev": false,
+    "Eval2_vs_Dev": false,
+    "Eval1_vs_Eval2": false
+  },
+  "non_enrollment_metadata_comparison": {
+    "noise_level": "not consistently available in released inventory",
+    "seat_distance": "not consistently available in released inventory",
+    "SNR": "not consistently available in released inventory"
+  },
+  "interpretation": "Excluded sessions are counted as system-level enrollment failures for coverage. CER and false-release rates are undefined for those sessions under this enrollment protocol and were not imputed.",
+  "source": {
+    "eval1": {
+      "archive_sha256": "b714053b5c6bcaf372f70f02ef7dab323554c304dd2c105d4585dc1983e4da16",
+      "dev_speaker_overlap": []
+    },
+    "eval2": {
+      "archive_sha256": "7ec80a208ada8b3cc47450d6986be1aa3b0b4601c24365a79ab638072ec20ac5",
+      "dev_speaker_overlap": []
+    }
+  },
+  "output": "registration_coverage.csv"
+}

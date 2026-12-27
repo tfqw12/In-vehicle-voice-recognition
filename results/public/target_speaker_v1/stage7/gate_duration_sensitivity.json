@@ -1,0 +1,21 @@
+{
+  "analysis": "post-hoc sensitivity of the frozen activity-duration release rule",
+  "thresholds_seconds": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "routing_or_asr_outputs_changed": false,
+  "threshold_selected_or_promoted": false,
+  "reconstruction": "For 0.1 s and larger thresholds, exact recorded frozen-gate decodes are used when released. Below 0.1 s, frozen-gate decodes are used when already released and raw-fallback decodes supply the additional items released by the lower threshold. Any item below the tested threshold is assigned an empty transcript.",
+  "bootstrap": "percentile session bootstrap, sessions sampled within Eval1 and Eval2 strata",
+  "replicates": 50000,
+  "seed": 20261227,
+  "input_sha256": {
+    "eval1": "3be22e7b8e89691a61bcba2d006967a55960eeaadd0b09179acfacc1e786f19e",
+    "eval2": "63565343302fab80d773dab650daf2203d33c91af95290c1d7183a41bd50853c"
+  },
+  "output": "gate_duration_sensitivity.csv"
+}

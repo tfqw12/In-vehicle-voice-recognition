@@ -1,0 +1,11 @@
+method_a,method_b,both_nonempty,only_a_nonempty,only_b_nonempty,both_empty
+cosine_original,hard_025,18,2,0,28
+cosine_original,raw_all_03,18,2,0,28
+cosine_original,vad15_all_30,18,2,0,28
+cosine_original,union,18,2,0,28
+hard_025,raw_all_03,18,0,0,30
+hard_025,vad15_all_30,18,0,0,30
+hard_025,union,18,0,0,30
+raw_all_03,vad15_all_30,18,0,0,30
+raw_all_03,union,18,0,0,30
+vad15_all_30,union,18,0,0,30

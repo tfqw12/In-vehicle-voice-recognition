@@ -1,0 +1,14 @@
+{
+  "input_sha256": {
+    "raw_cosine_external_segment_scores.json": "ef3b872d4be4e0adbc0bb0e6bdba4932f80790d7c239927a5010124197164422",
+    "eval1/tasks.json": "2fbf5f40affd5771d913aa49de52ec499eb93bfaaf010dd16b2454efab00d1fc",
+    "eval1/results_eval1.json": "3be22e7b8e89691a61bcba2d006967a55960eeaadd0b09179acfacc1e786f19e",
+    "eval2/tasks.json": "c80510a37aabea291719b59c8b9eb6d2fa95056192ddfa909dcd190caa46cd0d",
+    "eval2/results_eval2.json": "63565343302fab80d773dab650daf2203d33c91af95290c1d7183a41bd50853c"
+  },
+  "session_draws": 50000,
+  "window_draws": 20000,
+  "seed": 12701,
+  "frozen_routes_modified": false,
+  "scope": "Original paired cohort, post-hoc analyses"
+}

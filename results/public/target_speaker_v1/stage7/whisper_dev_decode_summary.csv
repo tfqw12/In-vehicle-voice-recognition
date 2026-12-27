@@ -1,0 +1,7 @@
+split,recognizer,route_method,num_beams,chunk_seconds,overlap_seconds,tasks,reference_units,substitutions,deletions,insertions,errors,cer_percent,exploratory_only,eval2_modified,condition
+Development,Qwen3-ASR-0.6B,raw_all_03,,,,48,2190,264,1101,75,1440,65.753425,True,False,qwen_raw_all_03_existing_dev
+Development,Whisper large-v3-turbo,raw_all_03,1,19,1,48,2190,939,638,1006,2583,117.945205,True,False,whisper_raw_greedy_19s
+Development,Whisper large-v3-turbo,raw_all_03,3,19,1,48,2190,829,745,677,2251,102.785388,True,False,whisper_raw_beam3_19s
+Development,Whisper large-v3-turbo,raw_all_03,1,20,1,48,2190,1006,592,978,2576,117.625571,True,False,whisper_raw_greedy_20s
+Development,Whisper large-v3-turbo,hard_025,1,19,1,48,2190,1010,603,1047,2660,121.461187,True,False,whisper_hard025_greedy_19s
+Development,Whisper large-v3-turbo,raw_all_03,5,19,1,48,2190,897,651,935,2483,113.378995,True,False,raw_all_03_beam5_19s

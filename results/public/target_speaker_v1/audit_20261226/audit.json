@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-26",
+  "absence": [
+    {
+      "method": "cosine_original",
+      "label": "Hard 0.20",
+      "tasks": 48,
+      "nonempty": 20,
+      "nonempty_rate": 0.4166666666666667,
+      "output_characters": 91,
+      "characters_per_clip": 1.8958333333333333,
+      "wilson95_low": 0.2884966777841157,
+      "wilson95_high": 0.5571866771602373
+    },
+    {
+      "method": "hard_025",
+      "label": "Hard 0.25",
+      "tasks": 48,
+      "nonempty": 18,
+      "nonempty_rate": 0.375,
+      "output_characters": 61,
+      "characters_per_clip": 1.2708333333333333,
+      "wilson95_low": 0.25215266760868205,
+      "wilson95_high": 0.5163723648078473
+    },
+    {
+      "method": "raw_all_03",
+      "label": "Fallback",
+      "tasks": 48,
+      "nonempty": 18,
+      "nonempty_rate": 0.375,
+      "output_characters": 61,
+      "characters_per_clip": 1.2708333333333333,
+      "wilson95_low": 0.25215266760868205,
+      "wilson95_high": 0.5163723648078473
+    },
+    {
+      "method": "vad15_all_30",
+      "label": "Sensitive",
+      "tasks": 48,
+      "nonempty": 18,
+      "nonempty_rate": 0.375,
+      "output_characters": 63,
+      "characters_per_clip": 1.3125,
+      "wilson95_low": 0.25215266760868205,
+      "wilson95_high": 0.5163723648078473
+    },
+    {
+      "method": "union",
+      "label": "Union",
+      "tasks": 48,
+      "nonempty": 18,
+      "nonempty_rate": 0.375,
+      "output_characters": 63,
+      "characters_per_clip": 1.3125,
+      "wilson95_low": 0.25215266760868205,
+      "wilson95_high": 0.5163723648078473
+    }
+  ],
+  "paired_absence": [
+    {
+      "method_a": "cosine_original",
+      "method_b": "hard_025",
+      "both_nonempty": 18,
+      "only_a_nonempty": 2,
+      "only_b_nonempty": 0,
+      "both_empty": 28
+    },
+    {
+      "method_a": "cosine_original",
+      "method_b": "raw_all_03",
+      "both_nonempty": 18,
+      "only_a_nonempty": 2,
+      "only_b_nonempty": 0,
+      "both_empty": 28
+    },
+    {
+      "method_a": "cosine_original",
+      "method_b": "vad15_all_30",
+      "both_nonempty": 18,
+      "only_a_nonempty": 2,
+      "only_b_nonempty": 0,
+      "both_empty": 28
+    },
+    {
+      "method_a": "cosine_original",
+      "method_b": "union",
+      "both_nonempty": 18,
+      "only_a_nonempty": 2,
+      "only_b_nonempty": 0,
+      "both_empty": 28
+    },
+    {
+      "method_a": "hard_025",
+      "method_b": "raw_all_03",
+      "both_nonempty": 18,
+      "only_a_nonempty": 0,
+      "only_b_nonempty": 0,
+      "both_empty": 30
+    },
+    {
+      "method_a": "hard_025",
+      "method_b": "vad15_all_30",
+      "both_nonempty": 18,
+      "only_a_nonempty": 0,
+      "only_b_nonempty": 0,
+      "both_empty": 30
+    },
+    {
+      "method_a": "hard_025",
+      "method_b": "union",
+      "both_nonempty": 18,
+      "only_a_nonempty": 0,
+      "only_b_nonempty": 0,
+      "both_empty": 30
+    },
+    {
+      "method_a": "raw_all_03",
+      "method_b": "vad15_all_30",
+      "both_nonempty": 18,
+      "only_a_nonempty": 0,
+      "only_b_nonempty": 0,
+      "both_empty": 30
+    },
+    {
+      "method_a": "raw_all_03",
+      "method_b": "union",
+      "both_nonempty": 18,
+      "only_a_nonempty": 0,
+      "only_b_nonempty": 0,
+      "both_empty": 30
+    },
+    {
+      "method_a": "vad15_all_30",
+      "method_b": "union",
+      "both_nonempty": 18,
+      "only_a_nonempty": 0,
+      "only_b_nonempty": 0,
+      "both_empty": 30
+    }
+  ],
+  "memory": [
+    {
+      "method": "cosine_original",
+      "requests": 12,
+      "allocated_min_gib": 3.2242236137390137,
+      "allocated_median_gib": 3.740633249282837,
+      "allocated_max_gib": 6.6615190505981445,
+      "reserved_max_gib": 6.849609375,
+      "peak_audio_seconds": 23.152,
+      "max_within_request_slack_mib": 2289.6611328125
+    },
+    {
+      "method": "raw_all_03",
+      "requests": 12,
+      "allocated_min_gib": 3.166304588317871,
+      "allocated_median_gib": 3.9438226222991943,
+      "allocated_max_gib": 6.661506652832031,
+      "reserved_max_gib": 6.833984375,
+      "peak_audio_seconds": 24.097,
+      "max_within_request_slack_mib": 2273.6611328125
+    },
+    {
+      "method": "hard_025",
+      "requests": 12,
+      "allocated_min_gib": 3.166304588317871,
+      "allocated_median_gib": 3.4842991828918457,
+      "allocated_max_gib": 6.661521911621094,
+      "reserved_max_gib": 6.82421875,
+      "peak_audio_seconds": 39.162,
+      "max_within_request_slack_mib": 2006.85400390625
+    },
+    {
+      "method": "vad15_all_30",
+      "requests": 12,
+      "allocated_min_gib": 3.166304588317871,
+      "allocated_median_gib": 3.4538686275482178,
+      "allocated_max_gib": 6.661506652832031,
+      "reserved_max_gib": 6.833984375,
+      "peak_audio_seconds": 24.097,
+      "max_within_request_slack_mib": 2273.6611328125
+    }
+  ],
+  "memory_phase": [
+    {
+      "method": "cosine_original",
+      "requests": 6,
+      "allocated_min_gib": 3.166304588317871,
+      "allocated_median_gib": 3.5157456398010254,
+      "allocated_max_gib": 4.613612174987793,
+      "reserved_max_gib": 6.849609375,
+      "peak_phase_counts": "extraction=6"
+    },
+    {
+      "method": "hard_025",
+      "requests": 6,
+      "allocated_min_gib": 3.166304588317871,
+      "allocated_median_gib": 3.5157456398010254,
+      "allocated_max_gib": 6.661521911621094,
+      "reserved_max_gib": 6.849609375,
+      "peak_phase_counts": "extraction=5; raw_features=1"
+    },
+    {
+      "method": "raw_all_03",
+      "requests": 6,
+      "allocated_min_gib": 3.166304588317871,
+      "allocated_median_gib": 4.064678907394409,
+      "allocated_max_gib": 6.661456108093262,
+      "reserved_max_gib": 6.849609375,
+      "peak_phase_counts": "extraction=5; fallback_embedding=1"
+    },
+    {
+      "method": "vad15_all_30",
+      "requests": 6,
+      "allocated_min_gib": 3.166304588317871,
+      "allocated_median_gib": 3.5157456398010254,
+      "allocated_max_gib": 4.613612174987793,
+      "reserved_max_gib": 6.85546875,
+      "peak_phase_counts": "extraction=6"
+    }
+  ],
+  "timing_checks": [
+    {
+      "file": "results/public/target_speaker_v1/stage5/raw_followup/end_to_end_timing.json",
+      "sha256": "a03ae994893d53c7f54776cb4ebafbce793278f5f7582cca072f9b9bf8ab2263",
+      "records": 36,
+      "summary_maxima_verified": true
+    },
+    {
+      "file": "results/public/target_speaker_v1/stage5/low_vad_followup/end_to_end_timing.json",
+      "sha256": "96d707351e989764532892b974ede88a173b0a44c3ad66e36e5e056c1c7e3c96",
+      "records": 36,
+      "summary_maxima_verified": true
+    }
+  ],
+  "local_checks": {
+    "status": "skipped",
+    "scope": "Public numeric audit only"
+  },
+  "uncertainty": "Wilson intervals treat clips as independent. Clips share sessions and speakers. Intervals are descriptive and optimistic under clustering.",
+  "memory_scope": "Historical whole-request allocator peaks with both models resident. Allocated and reserved maxima may occur at different instants. Windows sampled usage and CUDA peaks have distinct scopes.",
+  "script_sha256": "b136abac99705605722b5534ba495afde38b0412a9341f8aed9c55c1cfa09686"
+}

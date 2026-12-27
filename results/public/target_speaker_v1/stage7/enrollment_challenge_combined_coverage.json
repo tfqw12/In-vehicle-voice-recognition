@@ -1,0 +1,276 @@
+{
+  "protocol": "Frozen Stage 7 hard-0.25, raw-mixture fallback and activity-gate policies. Full-pair eligible results are combined with individually eligible targets from the eleven previously pair-excluded sessions. Same-session registration only.",
+  "coverage": {
+    "official_sessions": 36,
+    "sessions_with_at_least_one_eligible_target": 36,
+    "full_pair_eligible_sessions": 25,
+    "participant_sessions_total": 72,
+    "participant_sessions_with_enrollment": 61,
+    "participant_sessions_without_enrollment": 11,
+    "challenge_added_eligible_targets": 11,
+    "challenge_target_present_tasks": 88,
+    "challenge_target_absent_tasks": 20
+  },
+  "bootstrap": {
+    "unit": "session, sampled with replacement within Eval1 and Eval2",
+    "replicates": 50000,
+    "seed": 20261226,
+    "ci": "percentile 95%",
+    "paired": true
+  },
+  "summary": [
+    {
+      "split": "Eval1",
+      "method": "hard_025",
+      "participant_sessions": 18,
+      "target_present_tasks": 256,
+      "target_characters": 12195,
+      "substitutions": 1594,
+      "deletions": 6684,
+      "insertions": 829,
+      "cer_percent": 74.67814678146782
+    },
+    {
+      "split": "Eval1",
+      "method": "raw_all_03",
+      "participant_sessions": 18,
+      "target_present_tasks": 256,
+      "target_characters": 12195,
+      "substitutions": 1759,
+      "deletions": 6318,
+      "insertions": 963,
+      "cer_percent": 74.12874128741288
+    },
+    {
+      "split": "Eval1",
+      "method": "raw_all_03_presence_gate",
+      "participant_sessions": 18,
+      "target_present_tasks": 256,
+      "target_characters": 12195,
+      "substitutions": 1662,
+      "deletions": 6673,
+      "insertions": 942,
+      "cer_percent": 76.07216072160722
+    },
+    {
+      "split": "Eval1",
+      "method": "raw_all_03",
+      "participant_sessions": 18,
+      "target_absent_tasks": 61,
+      "nonempty_tasks": 23,
+      "nonempty_rate_percent": 37.704918032786885,
+      "output_characters": 141
+    },
+    {
+      "split": "Eval1",
+      "method": "raw_all_03_presence_gate",
+      "participant_sessions": 18,
+      "target_absent_tasks": 61,
+      "nonempty_tasks": 13,
+      "nonempty_rate_percent": 21.311475409836067,
+      "output_characters": 118
+    },
+    {
+      "split": "Eval2",
+      "method": "hard_025",
+      "participant_sessions": 18,
+      "target_present_tasks": 232,
+      "target_characters": 12623,
+      "substitutions": 1691,
+      "deletions": 6937,
+      "insertions": 293,
+      "cer_percent": 70.67258179513587
+    },
+    {
+      "split": "Eval2",
+      "method": "raw_all_03",
+      "participant_sessions": 18,
+      "target_present_tasks": 232,
+      "target_characters": 12623,
+      "substitutions": 1872,
+      "deletions": 6238,
+      "insertions": 360,
+      "cer_percent": 67.09973857244712
+    },
+    {
+      "split": "Eval2",
+      "method": "raw_all_03_presence_gate",
+      "participant_sessions": 18,
+      "target_present_tasks": 232,
+      "target_characters": 12623,
+      "substitutions": 1820,
+      "deletions": 6407,
+      "insertions": 359,
+      "cer_percent": 68.01869603105442
+    },
+    {
+      "split": "Eval2",
+      "method": "raw_all_03",
+      "participant_sessions": 18,
+      "target_absent_tasks": 56,
+      "nonempty_tasks": 12,
+      "nonempty_rate_percent": 21.428571428571427,
+      "output_characters": 27
+    },
+    {
+      "split": "Eval2",
+      "method": "raw_all_03_presence_gate",
+      "participant_sessions": 18,
+      "target_absent_tasks": 56,
+      "nonempty_tasks": 10,
+      "nonempty_rate_percent": 17.857142857142858,
+      "output_characters": 23
+    },
+    {
+      "split": "Eval1+Eval2",
+      "method": "hard_025",
+      "participant_sessions": 36,
+      "target_present_tasks": 488,
+      "target_characters": 24818,
+      "substitutions": 3285,
+      "deletions": 13621,
+      "insertions": 1122,
+      "cer_percent": 72.64082520751067
+    },
+    {
+      "split": "Eval1+Eval2",
+      "method": "raw_all_03",
+      "participant_sessions": 36,
+      "target_present_tasks": 488,
+      "target_characters": 24818,
+      "substitutions": 3631,
+      "deletions": 12556,
+      "insertions": 1323,
+      "cer_percent": 70.55363042952696
+    },
+    {
+      "split": "Eval1+Eval2",
+      "method": "raw_all_03_presence_gate",
+      "participant_sessions": 36,
+      "target_present_tasks": 488,
+      "target_characters": 24818,
+      "substitutions": 3482,
+      "deletions": 13080,
+      "insertions": 1301,
+      "cer_percent": 71.97598517205255
+    },
+    {
+      "split": "Eval1+Eval2",
+      "method": "raw_all_03",
+      "participant_sessions": 36,
+      "target_absent_tasks": 117,
+      "nonempty_tasks": 35,
+      "nonempty_rate_percent": 29.914529914529915,
+      "output_characters": 168
+    },
+    {
+      "split": "Eval1+Eval2",
+      "method": "raw_all_03_presence_gate",
+      "participant_sessions": 36,
+      "target_absent_tasks": 117,
+      "nonempty_tasks": 23,
+      "nonempty_rate_percent": 19.65811965811966,
+      "output_characters": 141
+    }
+  ],
+  "target_present_contrasts": {
+    "hard_025_to_raw_all_03": {
+      "target_present_cer_difference_ci95_pp": {
+        "Eval1": [
+          -1.4363930888406748,
+          0.3454961280881381
+        ],
+        "Eval2": [
+          -6.271715676538519,
+          -1.5095380500344229
+        ],
+        "pooled": [
+          -3.51275187542116,
+          -0.9341261778829887
+        ]
+      },
+      "session_direction": {
+        "Eval1": {
+          "lower_CER_with_method_b": 9,
+          "tie": 4,
+          "higher_CER_with_method_b": 5
+        },
+        "Eval2": {
+          "lower_CER_with_method_b": 13,
+          "tie": 2,
+          "higher_CER_with_method_b": 3
+        },
+        "Eval1+Eval2": {
+          "lower_CER_with_method_b": 22,
+          "tie": 6,
+          "higher_CER_with_method_b": 8
+        }
+      }
+    },
+    "raw_all_03_to_raw_all_03_presence_gate": {
+      "target_present_cer_difference_ci95_pp": {
+        "Eval1": [
+          0.7443031786078922,
+          3.369532615321927
+        ],
+        "Eval2": [
+          0.2150118077111473,
+          1.7991545750079307
+        ],
+        "pooled": [
+          0.7155065522930926,
+          2.239839035794748
+        ]
+      },
+      "session_direction": {
+        "Eval1": {
+          "lower_CER_with_method_b": 0,
+          "tie": 8,
+          "higher_CER_with_method_b": 10
+        },
+        "Eval2": {
+          "lower_CER_with_method_b": 0,
+          "tie": 12,
+          "higher_CER_with_method_b": 6
+        },
+        "Eval1+Eval2": {
+          "lower_CER_with_method_b": 0,
+          "tie": 20,
+          "higher_CER_with_method_b": 16
+        }
+      }
+    }
+  },
+  "target_absent_contrasts": {
+    "hard_025_to_raw_all_03": {
+      "Eval1": [
+        0.0,
+        0.0
+      ],
+      "Eval2": [
+        0.0,
+        0.0
+      ],
+      "pooled": [
+        0.0,
+        0.0
+      ]
+    },
+    "raw_all_03_to_raw_all_03_presence_gate": {
+      "Eval1": [
+        -25.806451612903224,
+        -7.8125
+      ],
+      "Eval2": [
+        -8.475477821853586,
+        0.0
+      ],
+      "pooled": [
+        -15.596330275229356,
+        -5.217391304347828
+      ]
+    }
+  },
+  "scope": "Participant-session conditional performance across all 61 targets with eligible enrollment. Eleven participant-sessions are recorded as enrollment-coverage failures.",
+  "public_rows_exclude_session_ids_and_text": true
+}

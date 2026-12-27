@@ -4,7 +4,7 @@ The local task and prediction files may contain reference text and are kept unde
 results/local. Public output contains only aggregate metrics and hashes.
 """
 from __future__ import annotations
-import argparse, csv, json, time
+import argparse, csv, hashlib, json, time
 from pathlib import Path
 import sys
 import numpy as np
@@ -58,7 +58,24 @@ def route_pair(frontend, raw, enrollment, c, hardc):
     activity=float(sum(b-a for a,b in merge_intervals(activity_intervals)))
     return hard,fallback,activity
 
+def patch_silero_jit_loader_for_windows_paths():
+    """Load Silero's packaged TorchScript file through Python I/O on Windows."""
+    import io
+    import torch
+    import silero_vad.model as silero_model
+
+    def load_from_bytes(model_path, device=torch.device('cpu')):
+        model=torch.jit.load(io.BytesIO(Path(model_path).read_bytes()),map_location=device)
+        model.eval()
+        return model
+
+    silero_model.init_jit_model=load_from_bytes
+
+
 def run(args):
+    backend=getattr(args,'asr_backend','qwen')
+    output_tag=getattr(args,'output_tag','')
+    if backend=='whisper' and not output_tag: output_tag='whisper'
     local=ROOT/'results/local/target_speaker_v1/stage7'/args.split.lower()
     tasks=json.loads((local/'tasks.json').read_text(encoding='utf-8'))
     if args.max_tasks: tasks=tasks[:args.max_tasks]
@@ -68,10 +85,11 @@ def run(args):
     tvad_threshold=float(threshold_json['methods']['target_vad']['selected'])
     import torch
     torch.set_num_threads(4); torch.backends.cudnn.benchmark=False; torch.backends.cudnn.deterministic=True
+    patch_silero_jit_loader_for_windows_paths()
     frontend=LocalFrontends(base)
     engine=None
     pending=[]; score_cache={}; route_cache={}
-    methods=('hard_025','raw_all_03','raw_all_03_presence_gate')
+    methods=('raw_all_03','raw_all_03_presence_gate') if backend=='whisper' else ('hard_025','raw_all_03','raw_all_03_presence_gate')
     for i,task in enumerate(tasks):
         raw_path=ROOT/task['audio']; wave=sf.read(raw_path,dtype='float32')[0]
         for registration,enroll_meta in task['registrations'].items():
@@ -96,29 +114,56 @@ def run(args):
                 if suppressed: out=np.zeros_like(out)
                 pending.append({'id':f"{task['source_id']}__{registration}__{method}",'task':task,'registration':registration,'method':method,'wave':out,'route_seconds':route_seconds,'activity_seconds':activity,'output_suppressed':suppressed})
         if i%10==0: print('routed',i+1,'/',len(tasks),flush=True)
-    if engine is None: engine=__import__('deployment.asr_engine',fromlist=['ASREngine']).ASREngine(root=ROOT,attention=base['asr']['attention'],max_new_tokens=base['asr']['max_new_tokens'],chunk_mode=base['asr']['chunk_mode'],chunk_seconds=base['asr']['chunk_seconds'],chunk_overlap_seconds=base['asr']['chunk_overlap_seconds'])
+    if engine is None:
+        if backend=='whisper':
+            engine=__import__('deployment.whisper_engine',fromlist=['WhisperEngine']).WhisperEngine(root=ROOT,max_new_tokens=base['asr']['max_new_tokens'])
+        else:
+            engine=__import__('deployment.asr_engine',fromlist=['ASREngine']).ASREngine(root=ROOT,attention=base['asr']['attention'],max_new_tokens=base['asr']['max_new_tokens'],chunk_mode=base['asr']['chunk_mode'],chunk_seconds=base['asr']['chunk_seconds'],chunk_overlap_seconds=base['asr']['chunk_overlap_seconds'])
     predictions={}; batch=4
-    for start in range(0,len(pending),batch):
-        group=pending[start:start+batch]; active=[x for x in group if np.any(x['wave'])]
-        if active:
-            got=engine.transcribe_batch([x['wave'] for x in active],['Chinese']*len(active),['']*len(active))
-            for x,p in zip(active,got): predictions[x['id']]=p
-        for x in group:
-            predictions.setdefault(x['id'],{'text':'','token_cap_hit':False,'batch_inference_seconds':0.0})
-        print('decoded',min(start+batch,len(pending)),'/',len(pending),flush=True)
+    if backend=='whisper':
+        unique={}; item_keys={}
+        for item in pending:
+            if np.any(item['wave']):
+                key=hashlib.sha256(np.ascontiguousarray(item['wave']).view(np.uint8)).hexdigest()
+                item_keys[item['id']]=key
+                unique.setdefault(key,item)
+            else:
+                predictions[item['id']]={'text':'','token_cap_hit':False,'batch_inference_seconds':0.0}
+        unique_items=list(unique.items())
+        by_key={}
+        for start in range(0,len(unique_items),batch):
+            group=unique_items[start:start+batch]
+            got=engine.transcribe_batch([item['wave'] for _,item in group],['Chinese']*len(group),['']*len(group))
+            for (key,_),prediction in zip(group,got): by_key[key]=prediction
+            print('decoded unique',min(start+batch,len(unique_items)),'/',len(unique_items),flush=True)
+        for item in pending:
+            if item['id'] in item_keys: predictions[item['id']]=by_key[item_keys[item['id']]]
+    else:
+        for start in range(0,len(pending),batch):
+            group=pending[start:start+batch]; active=[x for x in group if np.any(x['wave'])]
+            if active:
+                got=engine.transcribe_batch([x['wave'] for x in active],['Chinese']*len(active),['']*len(active))
+                for x,p in zip(active,got): predictions[x['id']]=p
+            for x in group:
+                predictions.setdefault(x['id'],{'text':'','token_cap_hit':False,'batch_inference_seconds':0.0})
+            print('decoded',min(start+batch,len(pending)),'/',len(pending),flush=True)
     rows=[]
     for item in pending:
         task=item['task']; pred=predictions[item['id']]; ref=canonical(task['reference']); hyp=canonical(pred['text']); counts=edit_counts(ref,hyp)
         rows.append({'source_id':task['source_id'],'session':task['session'],'speaker':task['speaker'],'kind':task['kind'],'registration':item['registration'],'method':item['method'],'duration':task['duration'],'activity_seconds':item['activity_seconds'],'output_suppressed':item['output_suppressed'],'reference_units':counts['reference_units'],'hypothesis_units':len(hyp),'substitutions':counts['substitutions'],'deletions':counts['deletions'],'insertions':counts['insertions'],'errors':counts['errors'],'route_seconds':item['route_seconds'],'asr_seconds':pred.get('batch_inference_seconds',0.0),'token_cap_hit':bool(pred.get('token_cap_hit',False))})
-    dump_json(local/f'results_{args.split.lower()}.json',{'split':args.split,'task_count':len(tasks),'method_count':len(methods),'presence_gate_seconds':GATE_SECONDS,'target_vad_threshold':tvad_threshold,'rows':rows})
+    stem=args.split.lower()+(f'_{output_tag}' if output_tag else '')
+    dump_json(local/f'results_{stem}.json',{'split':args.split,'asr_backend':backend,'task_count':len(tasks),'method_count':len(methods),'presence_gate_seconds':GATE_SECONDS,'target_vad_threshold':tvad_threshold,'rows':rows})
     public=ROOT/'results/public/target_speaker_v1/stage7'; public.mkdir(parents=True,exist_ok=True)
     summary=summarize(rows)
-    with (public/f'{args.split.lower()}_metrics.csv').open('w',newline='',encoding='utf-8') as f:
+    with (public/f'{stem}_metrics.csv').open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=list(summary[0]) if summary else ['method']);w.writeheader();w.writerows(summary)
-    report={'version':'stage7_benchmark_v1','split':args.split,'task_count':len(tasks),'methods':list(methods),'presence_gate_seconds':GATE_SECONDS,'target_vad_threshold':tvad_threshold,'task_manifest_sha256':file_hash(local/'tasks.json'),'summary':summary,'public_rows_exclude_text':True}
-    dump_json(public/f'{args.split.lower()}_report.json',report)
+    report={'version':'stage7_benchmark_v1','split':args.split,'asr_backend':backend,'task_count':len(tasks),'methods':list(methods),'presence_gate_seconds':GATE_SECONDS,'target_vad_threshold':tvad_threshold,'task_manifest_sha256':file_hash(local/'tasks.json'),'summary':summary,'public_rows_exclude_text':True}
+    if backend=='whisper':
+        whisper=__import__('deployment.whisper_engine',fromlist=['MODEL_ID','MODEL_REVISION'])
+        report.update(asr_model=whisper.MODEL_ID,asr_model_revision=whisper.MODEL_REVISION)
+    dump_json(public/f'{stem}_report.json',report)
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser();ap.add_argument('--split',required=True,choices=['Eval1','Eval2']);ap.add_argument('--max-tasks',type=int,default=0);args=ap.parse_args();run(args)
+    ap=argparse.ArgumentParser();ap.add_argument('--split',required=True,choices=['Eval1','Eval2']);ap.add_argument('--max-tasks',type=int,default=0);ap.add_argument('--asr-backend',choices=['qwen','whisper'],default='qwen');ap.add_argument('--output-tag',default='');args=ap.parse_args();run(args)
 

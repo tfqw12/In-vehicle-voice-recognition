@@ -1,0 +1,59 @@
+{
+  "analysis": "Annotation-time composition of exact nonzero samples added by the frozen raw-all-0.30 route over the hard-0.25 parent.",
+  "population": "Same-session registration, target-present conversation tasks from eligible Eval1 and Eval2 sessions.",
+  "counting": "An added sample is a sample where the hard parent is exactly zero and the fallback waveform is nonzero. Categories use target and competitor annotation intervals relative to the original window. Overlap and unannotated samples are kept separate.",
+  "interpretation_limit": "Speaker labels describe annotation-time occupancy. A mono mixture sample during target-only or competitor-only annotation does not measure that speaker’s acoustic energy. Overlap samples cannot be assigned to one speaker. No character-level attribution is made.",
+  "tasks": 400,
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "source_signature": "d32a88a1a093951110a3de5d7c4893b47a8dac065844d5fbdd14768cc78dba0a",
+  "input_sha256": {
+    "Eval1_tasks": "2fbf5f40affd5771d913aa49de52ec499eb93bfaaf010dd16b2454efab00d1fc",
+    "Eval2_tasks": "c80510a37aabea291719b59c8b9eb6d2fa95056192ddfa909dcd190caa46cd0d"
+  },
+  "summary": {
+    "Eval1": {
+      "conversation_tasks": 224,
+      "added_nonzero_samples": 1577105,
+      "added_seconds": 98.5690625,
+      "target_only_seconds": 36.5171875,
+      "competitor_only_seconds": 44.2331875,
+      "overlap_seconds": 11.8865625,
+      "unannotated_seconds": 5.932125,
+      "target_only_percent_of_added": 37.04731137115157,
+      "competitor_only_percent_of_added": 44.875325358806165,
+      "overlap_percent_of_added": 12.059120984335221,
+      "unannotated_percent_of_added": 6.018242285707039,
+      "task_count_with_added_samples": 83
+    },
+    "Eval2": {
+      "conversation_tasks": 176,
+      "added_nonzero_samples": 1750802,
+      "added_seconds": 109.425125,
+      "target_only_seconds": 70.7869375,
+      "competitor_only_seconds": 20.25275,
+      "overlap_seconds": 11.0944375,
+      "unannotated_seconds": 7.291,
+      "target_only_percent_of_added": 64.68983928508192,
+      "competitor_only_percent_of_added": 18.508317902309912,
+      "overlap_percent_of_added": 10.138839229107575,
+      "unannotated_percent_of_added": 6.66300358350059,
+      "task_count_with_added_samples": 79
+    },
+    "Eval1+Eval2": {
+      "conversation_tasks": 400,
+      "added_nonzero_samples": 3327907,
+      "added_seconds": 207.9941875,
+      "target_only_seconds": 107.304125,
+      "competitor_only_seconds": 64.4859375,
+      "overlap_seconds": 22.981,
+      "unannotated_seconds": 13.223125,
+      "target_only_percent_of_added": 51.589963301258116,
+      "competitor_only_percent_of_added": 31.003720957346463,
+      "overlap_percent_of_added": 11.048866449693456,
+      "unannotated_percent_of_added": 6.357449291701962,
+      "task_count_with_added_samples": 162
+    }
+  },
+  "csv": "fallback_added_sample_source_summary.csv",
+  "memory_note": "Peak reserved values accumulated caching-allocator reservations across requests, so they are omitted as per-request peaks. Peak allocated values are retained only in the local audit file."
+}
