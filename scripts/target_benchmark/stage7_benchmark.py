@@ -37,7 +37,7 @@ def activity_score(frontend,wave,enroll):
     intervals=gate_intervals(feat,score_features(feat,emb,'frame'),0.1,'frame')
     return float(sum(b-a for a,b in merge_intervals(intervals))), intervals
 
-def route_pair(frontend, raw, enrollment, c, hardc):
+def route_pair(frontend, raw, enrollment, c, hardc, *, details=None):
     """Compute hard_025 and raw_all_03 from one extraction/features pass."""
     ew=frontend.extract(raw,enrollment)[0]
     rf,_=frontend.features(raw,use_cache=True,representation='frame')
@@ -56,6 +56,8 @@ def route_pair(frontend, raw, enrollment, c, hardc):
     fallback,gain=raw_wave(raw,hard,ew,islands,raw_variant,c)
     activity_intervals=gate_intervals(rf,score_features(rf,emb,'frame'),0.1,'frame')
     activity=float(sum(b-a for a,b in merge_intervals(activity_intervals)))
+    if details is not None:
+        details.update(extracted=ew, islands=islands, vad=float(sum(b-a for a,b in rf['vad'])))
     return hard,fallback,activity
 
 def patch_silero_jit_loader_for_windows_paths():

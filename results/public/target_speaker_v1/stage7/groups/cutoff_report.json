@@ -1,0 +1,22 @@
+{
+  "protocol": "cutoff_replay",
+  "manifest_sha256": "426317246f8249316b5cc3da00b0aa00e2bb16315b800edc6631740224b68011",
+  "base_config": "25eb3a0367ed05db6bd5661e6a306b5b52a1c995a2407418b6e83f958ce77bb0",
+  "hard_config": "6dc005ce29940be1b5d311d43654b1a3eac3dde84be98a97782bfd578af2251a",
+  "selection": null,
+  "cutoffs": [
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4
+  ],
+  "tasks": 497,
+  "route_jobs": 594,
+  "distinct_nonzero_decodes": 1021,
+  "token_cap_hits": 0,
+  "route_peak_allocated_mib": 6574.11376953125,
+  "route_peak_reserved_mib": 21010.0,
+  "decode_peak_allocated_mib": 1981.607421875,
+  "decode_peak_reserved_mib": 2820.0
+}

@@ -1,0 +1,90 @@
+{
+  "protocol": "pair_extension",
+  "manifest_sha256": "fa9a57d46e337355b6890fc18490965ef264f96c3cbefaa260b8ae4f098c51c2",
+  "base_config": "25eb3a0367ed05db6bd5661e6a306b5b52a1c995a2407418b6e83f958ce77bb0",
+  "hard_config": "6dc005ce29940be1b5d311d43654b1a3eac3dde84be98a97782bfd578af2251a",
+  "selection": "63780593ac1737f7b13bbb5197e52b7f13f48b8afc3bfdabe71c4fec91f3ec1a",
+  "cutoffs": [
+    0.3
+  ],
+  "tasks": 239,
+  "route_jobs": 478,
+  "distinct_nonzero_decodes": 230,
+  "token_cap_hits": 0,
+  "route_peak_allocated_mib": 6574.509765625,
+  "route_peak_reserved_mib": 13896.0,
+  "decode_peak_allocated_mib": 1981.5205078125,
+  "decode_peak_reserved_mib": 2644.0,
+  "used_pairs": 12,
+  "prior_ids_excluded": 18,
+  "distinct_participants": 24,
+  "screening": [
+    {
+      "position": 1,
+      "reason": "included"
+    },
+    {
+      "position": 2,
+      "reason": "included"
+    },
+    {
+      "position": 3,
+      "reason": "speaker_roster",
+      "speakers": 4
+    },
+    {
+      "position": 4,
+      "reason": "included"
+    },
+    {
+      "position": 5,
+      "reason": "included"
+    },
+    {
+      "position": 6,
+      "reason": "insufficient_enrollment"
+    },
+    {
+      "position": 7,
+      "reason": "included"
+    },
+    {
+      "position": 8,
+      "reason": "included"
+    },
+    {
+      "position": 9,
+      "reason": "included"
+    },
+    {
+      "position": 10,
+      "reason": "included"
+    },
+    {
+      "position": 11,
+      "reason": "included"
+    },
+    {
+      "position": 12,
+      "reason": "repeated_identity"
+    },
+    {
+      "position": 13,
+      "reason": "included"
+    },
+    {
+      "position": 14,
+      "reason": "insufficient_enrollment"
+    },
+    {
+      "position": 15,
+      "reason": "included"
+    },
+    {
+      "position": 16,
+      "reason": "included"
+    }
+  ],
+  "common_decode_for_identical_waves": true,
+  "audit_note": "Archive position 3 contained four occupants. This corrects a channel-count exclusion label. The retained roster and outcomes are unchanged."
+}

@@ -1,0 +1,27 @@
+{
+  "name": "AISHELL-5 additional speaker-pair evaluation",
+  "source": "OpenSLR 159 train.tar.gz",
+  "archive_bytes": 54598541447,
+  "rule": "First complete eligible session for each mutually disjoint pair, in archive order, with no speaker ID in any Dev/Eval1/Eval2 session",
+  "limit_sessions": 48,
+  "limit_pairs": 12,
+  "channel": "DX01C01",
+  "enroll_s": 1,
+  "reserve_s": 90,
+  "min_segment_s": 0.5,
+  "guard_s": 0.1,
+  "windows_per_target": 8,
+  "controls_per_target_max": 2,
+  "minimum_controls_per_target": 1,
+  "primary": "Equal-weight mean of per-pair same-session conversation CER differences (fallback minus hard_025, percentage points)",
+  "secondary": [
+    "character-weighted CER difference",
+    "pair omission",
+    "wrong enrollment",
+    "frozen release on cached transcripts",
+    "nonempty control counts"
+  ],
+  "exclusions": "Incomplete channels or labels, other than two talkers, previously seen speakers, insufficient enrollment, incomplete conversation tasks, fewer than one control per target, or zero reference characters for the pair",
+  "inference": "Resample whole pairs 50000 times with seed 271226. Exploratory, separate from original Eval sets. Report identities only as anonymous cluster labels.",
+  "timing": "Specified before additional pair decoding. No model fitting or tuning on this partition."
+}

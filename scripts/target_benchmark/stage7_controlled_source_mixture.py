@@ -17,6 +17,7 @@ import re
 import sys
 import time
 from collections import defaultdict
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -206,6 +207,58 @@ def pair_sources(pool: list[dict]):
         yield t, c
 
 
+
+def use_far_field():
+    """Isolate the matched far-field replication from the original checkpoints."""
+    global LOCAL, PUBLIC, ROUTE_DIR, MANIFEST, ROUTES, PREDICTIONS
+    LOCAL = LOCAL.with_name("dx01_matched_v1")
+    PUBLIC = PUBLIC.with_name("controlled_far_field")
+    ROUTE_DIR = LOCAL / "routed"
+    MANIFEST = LOCAL / "manifest.json"
+    ROUTES = LOCAL / "routes.json"
+    PREDICTIONS = LOCAL / "predictions.json"
+
+
+def far_field_rows(rows):
+    """Retain whole pairs only when BOTH far-field counterparts pass before routing."""
+    @lru_cache(None)
+    def inspect_file(path):
+        grid = path.with_suffix(".TextGrid")
+        return (parse_textgrid(grid.read_text(encoding="utf-8-sig")),
+                file_hash(path), file_hash(grid), sf.info(path).duration)
+
+    @lru_cache(None)
+    def candidate(source, speaker, a, b):
+        path = (ROOT / source).with_name("DX01C01.wav")
+        labels, digest, grid_hash, duration = inspect_file(path)
+        own = [z for z in labels if z["speaker"] == speaker and canonical(z["text"])
+               and abs(z["start"] - a) < .001 and abs(z["end"] - b) < .001]
+        other = any(z["speaker"] != speaker and z["text"].strip()
+                    and z["start"] < b + .1 and z["end"] > a - .1 for z in labels)
+        valid = b <= duration and rms(read_slice(path, a, b)) >= 1e-6
+        if len(own) != 1 or other or not valid:
+            return None
+        near = parse_textgrid((ROOT/source).with_suffix(".TextGrid").read_text(encoding="utf-8-sig"))
+        original, = [z for z in near if z["speaker"] == speaker and z["start"] == a and z["end"] == b]
+        if canonical(own[0]["text"]) != canonical(original["text"]):
+            return None
+        return path.relative_to(ROOT).as_posix(), digest, grid_hash
+
+    result = []
+    for original in rows:
+        row = original.copy()
+        for role in ("target", "competitor"):
+            match = candidate(row[role+"_source"], row[role+"_speaker"], *row[role+"_interval"])
+            if match is None:
+                break
+            row[role+"_source"], row[role+"_source_sha256"], row[role+"_grid_sha256"] = match
+        else:
+            result.append(row)
+    if not result or len(result) != len(CONDITIONS)*len({x["pair_id"] for x in result}):
+        raise ValueError("Incomplete far-field cohorts")
+    return result
+
+
 def build_manifest() -> list[dict]:
     rows = []
     for split in ("Eval1", "Eval2"):
@@ -229,10 +282,13 @@ def build_manifest() -> list[dict]:
                     for key in ("session", "speaker", "interval", "source", "source_sha256"):
                         row[f"{name}_{key}"] = item[key]
                 rows.append(row)
+    far = LOCAL.name == "dx01_matched_v1"
+    if far:
+        rows = far_field_rows(rows)
     LOCAL.mkdir(parents=True, exist_ok=True)
     manifest = {
         "protocol": {
-            "version": 2,
+            "version": 3 if far else 2,
             "rate": RATE,
             "conditions": list(CONDITIONS),
             "base": file_hash(BASE_CONFIG),
@@ -771,6 +827,11 @@ def publish(rows: list[dict], route_data: dict, pred_data: dict) -> None:
         "task_metrics": "controlled_source_task_metrics.csv",
         "summary": "controlled_source_summary.csv",
     }
+    if LOCAL.name == "dx01_matched_v1":
+        report["analysis"] = "Matched DX01C01 far-field remix v3"
+        report["protocol"] += (" Keep source pairs with matching far-field labels, speaker, boundaries"
+                               " within 1 ms, 100 ms solo guard and RMS >= 1e-6 for each DX01C01 excerpt."
+                               " Both recorded noise tracks enter the mix. Enrollment stays near-field.")
     dump_json(PUBLIC / "controlled_source_report.json", report)
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
@@ -780,7 +841,10 @@ def main() -> None:
     ap.add_argument("--phase", choices=("manifest", "route", "decode", "publish", "all"), default="all")
     ap.add_argument("--max-examples", type=int, default=0)
     ap.add_argument("--batch-size", type=int, default=4)
+    ap.add_argument("--far-field", action="store_true", help="Run matched DX01C01 replication in its own directory")
     args = ap.parse_args()
+    if args.far_field:
+        use_far_field()
     rows = build_manifest()
     if args.batch_size <= 0 or args.max_examples < 0:
         ap.error("Invalid batch size or example limit")

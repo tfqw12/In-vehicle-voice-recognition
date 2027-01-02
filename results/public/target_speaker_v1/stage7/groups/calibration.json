@@ -1,0 +1,17 @@
+{
+  "Dev": {
+    "activity": 0.1,
+    "energy": -36.17783379448484,
+    "vad": 0.32000000000000006
+  },
+  "Eval1": {
+    "activity": 0.1,
+    "energy": -46.44089305648719,
+    "vad": 0.9099999999999999
+  },
+  "scope": "First ascending calibration cutoff at or below the same-enrollment nonempty count of conditioned release. Transfer unchanged to both arms.",
+  "dev_controls": 12,
+  "dev_count": 1,
+  "eval1_controls": 54,
+  "eval1_count": 11
+}

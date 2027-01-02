@@ -6,3 +6,6 @@
 
 /scripts/target_benchmark/stage6*.py -text whitespace=cr-at-eol
 /manuscript/*.py text eol=lf
+
+# Preserve the additional-cohort selection manifest's byte-level signature.
+/configs/target_speaker_pair_extension.json -text whitespace=cr-at-eol
